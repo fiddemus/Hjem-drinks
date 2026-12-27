@@ -8651,5 +8651,132 @@
    "Isterninger"
   ],
   "m": "Bland Faxe Kondi, ananasjuice og citronsaft i en stor kande. Tilsæt ginger beer og is. Pynt med skiver af citron og agurk."
+ },
+ {
+  "n": "Lyserød Bamse",
+  "c": "Vodka",
+  "d": "Lyserød, sød og syrlig med kirsebær. Efter Jack The Bartender.",
+  "i": [
+   "6 cl hvid tranebærjuice",
+   "3 cl grenadine",
+   "3 cl citronsaft",
+   "4,5 cl kirsebærvodka",
+   "Isterninger",
+   "Blåt surt slik"
+  ],
+  "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et glas med frisk is. Pynt med blåt surt slik."
+ },
+ {
+  "n": "Ildræven",
+  "c": "Tequila",
+  "d": "Gylden med passionsfrugt og ingefær. Efter Jack The Bartender.",
+  "i": [
+   "6 cl appelsinjuice",
+   "2 cl passionsfrugtpuré",
+   "1,5 tsk ingefærpuré",
+   "2 cl citronsaft",
+   "4,5 cl tequila eller hvid rom",
+   "Isterninger"
+  ],
+  "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et glas med frisk is."
+ },
+ {
+  "n": "Blå Flagermus",
+  "c": "Vodka",
+  "d": "Knaldblå og syrlig. Efter Jack The Bartender.",
+  "i": [
+   "6 cl hvid tranebærjuice",
+   "3 cl blue curaçao-sirup",
+   "3 cl limesaft",
+   "4,5 cl vodka eller tequila",
+   "Isterninger"
+  ],
+  "m": "Ryst tranebærjuice, blue curaçao-sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas."
+ },
+ {
+  "n": "Hvid Cosmopolitan",
+  "c": "Vodka",
+  "d": "Lys cosmo med appelsin og tranebær. Efter Jack The Bartender.",
+  "i": [
+   "6 cl hvid tranebærjuice",
+   "3 cl appelsinsirup",
+   "3 cl limesaft",
+   "4,5 cl vodka",
+   "Isterninger",
+   "Friske tranebær"
+  ],
+  "m": "Ryst tranebærjuice, appelsinsirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas. Pynt med friske tranebær."
+ },
+ {
+  "n": "Vintermojito",
+  "c": "Rom",
+  "d": "Cremet mojito med kokos og tranebær. Efter Jack The Bartender.",
+  "i": [
+   "1 håndfuld mynte",
+   "1 håndfuld tranebær",
+   "6 cl hvid rom",
+   "3 cl kokosfløde",
+   "3 cl limesaft",
+   "3 cl peppermint-sirup",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Kom mynte og tranebær i en shaker. Tilsæt rom, kokosfløde, limesaft, peppermint-sirup og is. Brug 3 cl hvid te i stedet for rom, hvis den skal være alkoholfri. Ryst hårdt. Si over i et højt glas med is, og top med danskvand."
+ },
+ {
+  "n": "Blå Habanero",
+  "c": "Alkoholfri",
+  "d": "Sød, syrlig og stærk. Bitteren kan have lidt alkohol. Efter Jack The Bartender.",
+  "i": [
+   "1,5 cl yuzujuice",
+   "1,5 cl limesaft",
+   "1 stænk habanero-bitter",
+   "3 cl blå candyfloss-sirup",
+   "Ginger beer",
+   "Isterninger"
+  ],
+  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss-sirup i, og rør. Top med ginger beer."
+ },
+ {
+  "n": "Alkoholfri Espresso Martini",
+  "c": "Alkoholfri",
+  "d": "Kaffe og kakao. Bitteren kan have lidt alkohol. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl kold espresso",
+   "4,5 cl alkoholfri hvid rom",
+   "3 cl espressosirup",
+   "1,5 cl sukkersirup",
+   "2 stænk kakaobitter",
+   "Isterninger"
+  ],
+  "m": "Ryst espresso, alkoholfri rom, espressosirup, sukkersirup og kakaobitter hårdt med is. Rommen kan udelades. Brug kun 3 cl espresso, hvis den er friskbrygget. Si over i et koldt cocktailglas."
+ },
+ {
+  "n": "Candyfloss-spiren",
+  "c": "Vodka",
+  "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl hindbærvodka",
+   "3 cl blå candyfloss-sirup",
+   "3 cl limesaft",
+   "1,5 cl litchipuré",
+   "Candyfloss-sodavand",
+   "Isterninger"
+  ],
+  "m": "Ryst hindbærvodka, candyfloss-sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand."
+ },
+ {
+  "n": "Junglekongen",
+  "c": "Gin",
+  "d": "Syrlig og lagdelt med grønt æble. Efter Jack The Bartender.",
+  "i": [
+   "3 cl gin",
+   "2 cl blue curaçao",
+   "3 cl yuzujuice",
+   "3 cl hvid tranebærjuice",
+   "Grøn æblelikør",
+   "Isterninger"
+  ],
+  "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst."
  }
 ]
