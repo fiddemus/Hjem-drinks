@@ -1,0 +1,97 @@
+# navn | glas | farver fra top til bund | pynt (adskilt af mellemrum) | valg: is, knust, brus, skum, lag
+Stiv Kondiløber | hoej | d9b25a b98a35 | | is brus
+Beruset Kondiløber | hoej | ecd58a d3b04e | | is brus
+Græsplæne | hoej | a5e05a 3fa63a | | is brus
+Astronaut med vodka | hoej | eef3c8 f3c98a e8433f b3122a | | is brus
+Vodka Exotica | hoej | ffd36b f59a2e | appelsin mynte | is brus
+Click Mix | hoej | b5682d 4a1d10 | | is brus
+Big Lick Slush Ice | shake | f7a6d0 e2559f | | knust
+Faxe Kondi Punch | kande | f8ec9a efcf4e | citron agurk | is brus
+Lyserød Bamse | lav | ff9fc0 ec5a8c | slik | is
+Ildræven | lav | ffb43c ef6a1c | | is
+Blå Flagermus | coupe | 3fb4ff 1450c8 | |
+Hvid Cosmopolitan | mart | fdf3e6 f6dcd0 | tranebaer |
+Vintermojito | hoej | ffffff e9f2ea | mynte tranebaer | is brus
+Blå Habanero | lav | 7fd8ff 2a86e0 | | is brus
+Alkoholfri Espresso Martini | mart | 5a3118 1d0d06 | boenner | skum
+Candyfloss-spiren | hoej | a9dcff 6f8cf0 | | is brus
+Junglekongen | lav | 9be04a 58c89a 2b78d8 | | is lag
+Kobraen | lav | 4a4fc8 a58fe0 f4efc4 | blod | is lag
+Rævekilling | coupe | f2a65a c56a28 | appelsin |
+Piña Colada uden rom | shake | fffbe8 fdeeb4 | ananas baer | skum
+Bananacolada | shake | fff4c0 fbdc78 | ananas | skum
+Alkoholfri Gin & Tonic | hoej | f4fbff d5e9f2 | lime | is brus
+Blå Dronning | lav | 58c8d8 1c7fb8 | ananas | is
+Efterårsæble | lav | f0b04c b8651f | citron | is brus
+Blå Pigge | lav | 8fdcff 3a9af0 | baer | is brus
+Alkoholfri Peach Bourbon Smash | lav | f8bd6e d98232 | mynte | is brus
+Litchimusen | coupe | b5e6f0 5ab6dc | slik |
+Alkoholfri Long Island Iced Tea | hoej | c47a34 6a2d10 | lime | is brus
+Vaniljepindsvin | shake | fff1c4 ffd070 | mandler | skum
+Alkoholfri Cosmopolitan | mart | f57a90 d42a50 | lime |
+Sandmusen | lav | ffc84a f59422 | aeble | is
+Alkoholfri Negroni | lav | dc3a22 96140f | skalorange | is
+Alkoholfri Hugo | vin | f6f7d2 e4ecae | mynte | is brus
+Tordenhale | lav | ffe06a fbb240 | skalcitron | is
+Alkoholfri French 75 | coupe | fbf3bc f0dc84 | citron | brus
+Lynmusen | lav | ffe23c fdb813 | baer | is brus
+Violslangen | coupe | a868d8 5a2a9c | skalcitron |
+Grøn Helt | lav | 8fdc5c 2f9a4c | ananas | is brus
+Hindbær og enebær | hoej | ff9fae dc3a5e | melon | is brus
+Røghøgen | coupe | e06a3a a02c18 | blod |
+Alkoholfri Honey Deuce | hoej | e23a62 f6a0a4 f8f0b8 | melon | is
+Påskekylling | hoej | fff08a fdd23c | | is brus
+Alkoholfri Campari Spritz | vin | ff7a3c e23a20 | blod | is brus
+Alkoholfri Champagnecocktail | floejte | fbe6a0 e8b850 | sukker | brus
+Alkoholfri Whiskey Sour | lav | f6c868 dd942e | baer | is skum
+Spirefrø | lav | 6cdcc0 1f9a94 | mynte | is
+Ildhalen | lav | ffbe3a f07a1c | skalorange | is brus
+Chiliøglen | coupe | ff9a3a e0402c | | brus
+Ferskendragen | lav | f4a45c c8642c | chilikant | is
+Blå Skildpadde | lav | 8cd4f4 3490d8 | kiwi | is brus
+Bærskildpadden | lav | b48ae8 6a3cb4 | kiwi | is brus
+Skildpaddeshake | shake | c8f0fa 72c4ea | kiwi | knust
+Matchalarven | lav | 9cc458 587f28 | skalorange | is
+Kiwipuppen | coupe | c4e46c 82b834 | skallime | brus
+Solbærsommerfugl | lav | 9a3c94 521458 | hindbaer | is
+Lavendellarven | coupe | c49ae0 8a50b4 | | brus
+Tamarindpuppen | lav | b4682c 6c3414 | | is
+Bistikket | lav | ffd45c f8a83c | baer | is brus
+Agurkefuglen | lav | e4f4c8 b0d890 | lavendel | is
+Ferskenfuglen | lav | f8b46c dc8238 | | is
+Jasminfuglen | coupe | fbf4dc f0dcb0 | blod | brus
+Lilla Rotte | lav | b05cc4 6c2488 | | is
+Røgrotten | coupe | c07c3c 7c4418 | |
+Efterårsspurven | coupe | f0c86c cc8c34 | skalroed |
+Lilla Pigge | lav | c49cf0 8058cc | floss | is brus
+Violhornet | lav | 9c8cf0 5448c0 | slik | is
+Lilla Konge | lav | e09cdc a454b8 | aeble | is brus
+Månefeen | lav | ffa49c f0646c | baer | is
+Brombærfeen | lav | d4487c 84184c | brombaer | is
+Blåbærnæbdyret | lav | 8ca4f0 4454b8 | skalorange | is brus
+Lille Grøn | coupe | d0ec5c 8cc82c | brombaer | brus
+Alkoholfri Dirty Martini | mart | eef0d0 d0d4a0 | oliven |
+Tranebærmargarita | lav | ec4860 b01838 | rosmarin tranebaer | is
+Alkoholfri Gimlet | coupe | ecf6c8 cce498 | lime |
+Græskarrullen | coupe | fcc478 ec9440 | sukkerkant | skum
+Yuzu og Hylde | lav | fbf2a8 f0da68 | citron | is
+Alkoholfri Bramble | lav | f8f0e4 dc9cb8 7c1c50 | brombaer | knust
+Røget Ananas | lav | ecc05c b87c2c | ananas | is
+Alkoholfri Margarita | lav | f2f4b4 d8e07c | lime | is
+Alkoholfri Pornstar Martini | coupe | ffc43c f08c14 | | skum
+Alkoholfri Bellini | floejte | ffd8a8 f89c6c | | brus
+Alkoholfri Brandy Alexander | coupe | fff4e4 a8683c 5c2c14 | pulver | lag
+Mojito uden rom | hoej | f0f6d4 d0e4a0 | mynte lime | is brus
+Pærespritz | vin | f8f4c0 e4dc80 | | is brus
+Karameløl uden alkohol | krus | fff6e4 e8a848 b46c1c | pulver | lag brus
+Alkoholfri Sex on the Beach | hoej | ffb03c f4743c dc2c4c | | is
+Alkoholfri Manhattan | mart | b84420 6c1810 | baer |
+Alkoholfri Old Fashioned | lav | d8883c 9c4c14 | skalorange | is
+Alkoholfri Jungle Bird | lav | f0644c b42c2c | blod | is
+Mango Mezcal | lav | ffc848 f89820 | chilikant | is brus
+Tiramisudrink | coupe | fff2dc 6c3c1c 2c1408 | pulver | lag
+Vandmelonmojito | hoej | ff9c9c f0545c | mynte | is brus
+Regnbuen | hoej | a8dcff 8cdc54 ffdc48 f0445c | | lag
+Blåbær og Rosmarin | hoej | a088e0 4c3498 | rosmarin blaabaer | is brus
+Efterårsingefær | lav | dc9440 984c18 | citron | is
+Alkoholfri Syllabub | vin | fffaf0 fbecc8 | pulver | skum

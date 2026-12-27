@@ -53,6 +53,8 @@ Ret `drinks.json` og lav en pull request. Tjek, at filen stadig er gyldig JSON.
 
 Billederne ligger i `billeder/`. Læg en ny som JPG (højst ca. 360 px og 70 kB), og skriv stien i `g`.
 
+Har du intet foto, kan en drink tegnes: tilføj en linje i `tegn/drinks.txt` (glas, farver, pynt), og kør `node tegn/tegn.cjs`. Det kræver Playwright.
+
 ### Hvor billederne kommer fra
 
 | Kilde | Billeder |
@@ -60,7 +62,7 @@ Billederne ligger i `billeder/`. Læg en ny som JPG (højst ca. 360 px og 70 kB)
 | Folderne (Råstoff, CUBA, Pure Shots, BARMIX, Harlegin, Små Shots) | 109 |
 | [TheCocktailDB](https://www.thecocktaildb.com), brugt med tilladelse | 379 |
 | [Wikimedia Commons](https://commons.wikimedia.org), fri licens (se listen herunder) | 101 |
-| Tegnet til Hjem | 96 |
+| Tegnet til Hjem | 192 |
 
 Billederne fra TheCocktailDB og Wikimedia Commons er beskåret og skaleret ned til 288 x 360 px.
 

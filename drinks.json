@@ -8559,7 +8559,8 @@
    "Faxe Kondi",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka, Jägermeister og rom i, og fyld op med Faxe Kondi. Rør let."
+  "m": "Fyld et højt glas med is. Hæld vodka, Jägermeister og rom i, og fyld op med Faxe Kondi. Rør let.",
+  "g": "billeder/stiv-kondiloeber.jpg"
  },
  {
   "n": "Beruset Kondiløber",
@@ -8571,7 +8572,8 @@
    "Faxe Kondi",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka og Jägermeister i, og fyld op med Faxe Kondi."
+  "m": "Fyld et højt glas med is. Hæld vodka og Jägermeister i, og fyld op med Faxe Kondi.",
+  "g": "billeder/beruset-kondiloeber.jpg"
  },
  {
   "n": "Græsplæne",
@@ -8583,7 +8585,8 @@
    "8 cl Faxe Kondi eller Sprite",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka og Pisang Ambon i, og top med Faxe Kondi. Rør forsigtigt, til farven er jævnt grøn."
+  "m": "Fyld et højt glas med is. Hæld vodka og Pisang Ambon i, og top med Faxe Kondi. Rør forsigtigt, til farven er jævnt grøn.",
+  "g": "billeder/graesplaene.jpg"
  },
  {
   "n": "Astronaut med vodka",
@@ -8596,7 +8599,8 @@
    "1,5 cl grenadine",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka og limesaft i, og fyld op med Faxe Kondi. Hæld grenadine langsomt i til sidst, så den lægger sig i bunden. Rør, lige før du drikker."
+  "m": "Fyld et højt glas med is. Hæld vodka og limesaft i, og fyld op med Faxe Kondi. Hæld grenadine langsomt i til sidst, så den lægger sig i bunden. Rør, lige før du drikker.",
+  "g": "billeder/astronaut-med-vodka.jpg"
  },
  {
   "n": "Vodka Exotica",
@@ -8610,7 +8614,8 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka og multijuice i, og top med Faxe Kondi. Pynt med mynte og en appelsinskive."
+  "m": "Fyld et højt glas med is. Hæld vodka og multijuice i, og top med Faxe Kondi. Pynt med mynte og en appelsinskive.",
+  "g": "billeder/vodka-exotica.jpg"
  },
  {
   "n": "Click Mix",
@@ -8626,7 +8631,8 @@
    "Cola",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld Jägermeister, Passoa, Safari, Pisang Ambon og vodka i. Fyld op med lige dele Faxe Kondi og cola."
+  "m": "Fyld et højt glas med is. Hæld Jägermeister, Passoa, Safari, Pisang Ambon og vodka i. Fyld op med lige dele Faxe Kondi og cola.",
+  "g": "billeder/click-mix.jpg"
  },
  {
   "n": "Big Lick Slush Ice",
@@ -8637,7 +8643,8 @@
    "Faxe Kondi",
    "Big Lick"
   ],
-  "m": "Frys Faxe Kondi til isterninger dagen før. Blend isterningerne af Faxe Kondi med vodka og Big Lick. Server med det samme."
+  "m": "Frys Faxe Kondi til isterninger dagen før. Blend isterningerne af Faxe Kondi med vodka og Big Lick. Server med det samme.",
+  "g": "billeder/big-lick-slush-ice.jpg"
  },
  {
   "n": "Faxe Kondi Punch",
@@ -8650,7 +8657,8 @@
    "5 dl ginger beer",
    "Isterninger"
   ],
-  "m": "Bland Faxe Kondi, ananasjuice og citronsaft i en stor kande. Tilsæt ginger beer og is. Pynt med skiver af citron og agurk."
+  "m": "Bland Faxe Kondi, ananasjuice og citronsaft i en stor kande. Tilsæt ginger beer og is. Pynt med skiver af citron og agurk.",
+  "g": "billeder/faxe-kondi-punch.jpg"
  },
  {
   "n": "Lyserød Bamse",
@@ -8664,7 +8672,8 @@
    "Isterninger",
    "evt. blåt surt slik"
   ],
-  "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et glas med frisk is. Pynt med blåt surt slik."
+  "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et glas med frisk is. Pynt med blåt surt slik.",
+  "g": "billeder/lyseroed-bamse.jpg"
  },
  {
   "n": "Ildræven",
@@ -8678,7 +8687,8 @@
    "4,5 cl tequila eller hvid rom",
    "Isterninger"
   ],
-  "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et glas med frisk is."
+  "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et glas med frisk is.",
+  "g": "billeder/ildraeven.jpg"
  },
  {
   "n": "Blå Flagermus",
@@ -8691,7 +8701,8 @@
    "4,5 cl vodka eller tequila",
    "Isterninger"
   ],
-  "m": "Ryst tranebærjuice, blue curaçao sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas."
+  "m": "Ryst tranebærjuice, blue curaçao sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas.",
+  "g": "billeder/blaa-flagermus.jpg"
  },
  {
   "n": "Hvid Cosmopolitan",
@@ -8705,7 +8716,8 @@
    "Isterninger",
    "evt. friske tranebær"
   ],
-  "m": "Ryst tranebærjuice, appelsinsirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas. Pynt med friske tranebær."
+  "m": "Ryst tranebærjuice, appelsinsirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas. Pynt med friske tranebær.",
+  "g": "billeder/hvid-cosmopolitan.jpg"
  },
  {
   "n": "Vintermojito",
@@ -8721,7 +8733,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Kom mynte og tranebær i en shaker. Tilsæt rom, kokosfløde, limesaft, peppermint sirup og is. Brug 3 cl hvid te i stedet for rom, hvis den skal være alkoholfri. Ryst hårdt. Si over i et højt glas med is, og top med danskvand."
+  "m": "Kom mynte og tranebær i en shaker. Tilsæt rom, kokosfløde, limesaft, peppermint sirup og is. Brug 3 cl hvid te i stedet for rom, hvis den skal være alkoholfri. Ryst hårdt. Si over i et højt glas med is, og top med danskvand.",
+  "g": "billeder/vintermojito.jpg"
  },
  {
   "n": "Blå Habanero",
@@ -8735,7 +8748,8 @@
    "Ginger beer",
    "Isterninger"
   ],
-  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss sirup i, og rør. Top med ginger beer."
+  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss sirup i, og rør. Top med ginger beer.",
+  "g": "billeder/blaa-habanero.jpg"
  },
  {
   "n": "Alkoholfri Espresso Martini",
@@ -8749,7 +8763,8 @@
    "2 stænk kakaobitter",
    "Isterninger"
   ],
-  "m": "Ryst espresso, alkoholfri rom, espressosirup, sukkersirup og kakaobitter hårdt med is. Rommen kan udelades. Brug kun 3 cl espresso, hvis den er friskbrygget. Si over i et koldt cocktailglas."
+  "m": "Ryst espresso, alkoholfri rom, espressosirup, sukkersirup og kakaobitter hårdt med is. Rommen kan udelades. Brug kun 3 cl espresso, hvis den er friskbrygget. Si over i et koldt cocktailglas.",
+  "g": "billeder/alkoholfri-espresso-martini.jpg"
  },
  {
   "n": "Candyfloss-spiren",
@@ -8763,7 +8778,8 @@
    "Candyfloss-sodavand",
    "Isterninger"
   ],
-  "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand."
+  "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand.",
+  "g": "billeder/candyfloss-spiren.jpg"
  },
  {
   "n": "Junglekongen",
@@ -8777,7 +8793,8 @@
    "Grøn æblelikør",
    "Isterninger"
   ],
-  "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst."
+  "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst.",
+  "g": "billeder/junglekongen.jpg"
  },
  {
   "n": "Kobraen",
@@ -8791,7 +8808,8 @@
    "Blå ærteblomst-te",
    "evt. tørret blodappelsin"
   ],
-  "m": "Ryst lemonade, limesaft og litchisirup med is. Brug også 6 cl gin eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ærteblomst-te. Pynt med tørret blodappelsin."
+  "m": "Ryst lemonade, limesaft og litchisirup med is. Brug også 6 cl gin eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ærteblomst-te. Pynt med tørret blodappelsin.",
+  "g": "billeder/kobraen.jpg"
  },
  {
   "n": "Rævekilling",
@@ -8804,7 +8822,8 @@
    "Isterninger",
    "evt. tørret appelsin"
   ],
-  "m": "Ryst røget lapsang souchong-te, ferskenpuré og citronsaft med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret appelsin."
+  "m": "Ryst røget lapsang souchong-te, ferskenpuré og citronsaft med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret appelsin.",
+  "g": "billeder/raevekilling.jpg"
  },
  {
   "n": "Piña Colada uden rom",
@@ -8816,7 +8835,8 @@
    "Isterninger",
    "evt. ananasskive"
   ],
-  "m": "Blend ananasjuice og kokoscreme med rigeligt is. Hæld op i et glas. Pynt med en ananasskive."
+  "m": "Blend ananasjuice og kokoscreme med rigeligt is. Hæld op i et glas. Pynt med en ananasskive.",
+  "g": "billeder/pina-colada-uden-rom.jpg"
  },
  {
   "n": "Bananacolada",
@@ -8830,7 +8850,8 @@
    "Isterninger",
    "evt. ananasskive"
   ],
-  "m": "Blend ananasjuice, kokoscreme, bananpuré og citronsaft med is. Hæld op i et glas. Pynt med en ananasskive."
+  "m": "Blend ananasjuice, kokoscreme, bananpuré og citronsaft med is. Hæld op i et glas. Pynt med en ananasskive.",
+  "g": "billeder/bananacolada.jpg"
  },
  {
   "n": "Alkoholfri Gin & Tonic",
@@ -8842,7 +8863,8 @@
    "Isterninger",
    "evt. tørret limeskive"
   ],
-  "m": "Fyld et glas med is. Hæld alkoholfri gin i, og top med tonic. Pynt med en limeskive."
+  "m": "Fyld et glas med is. Hæld alkoholfri gin i, og top med tonic. Pynt med en limeskive.",
+  "g": "billeder/alkoholfri-gin-tonic.jpg"
  },
  {
   "n": "Blå Dronning",
@@ -8855,7 +8877,8 @@
    "Isterninger",
    "evt. tørret ananas"
   ],
-  "m": "Ryst æblejuice, blue Curaçao sirup og citronsaft med is. Brug også vodka, tequila eller hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med tørret ananas."
+  "m": "Ryst æblejuice, blue Curaçao sirup og citronsaft med is. Brug også vodka, tequila eller hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med tørret ananas.",
+  "g": "billeder/blaa-dronning.jpg"
  },
  {
   "n": "Efterårsæble",
@@ -8870,7 +8893,8 @@
    "Ginger beer",
    "evt. tørret citronskive"
   ],
-  "m": "Ryst karamel-æblesirup, citronsaft, æblemost og angostura med is. Brug også bourbon eller krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med en citronskive."
+  "m": "Ryst karamel-æblesirup, citronsaft, æblemost og angostura med is. Brug også bourbon eller krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med en citronskive.",
+  "g": "billeder/efteraarsaeble.jpg"
  },
  {
   "n": "Blå Pigge",
@@ -8884,7 +8908,8 @@
    "Sprite eller Faxe Kondi",
    "evt. cocktailbær"
   ],
-  "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær."
+  "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær.",
+  "g": "billeder/blaa-pigge.jpg"
  },
  {
   "n": "Alkoholfri Peach Bourbon Smash",
@@ -8899,7 +8924,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let i en shaker sammen med alkoholfri bourbon. Tilsæt daddelsirup, citronsaft, ferskenpuré og is. Ryst godt. Hæld over i et lavt glas. Top med danskvand."
+  "m": "Mos mynte let i en shaker sammen med alkoholfri bourbon. Tilsæt daddelsirup, citronsaft, ferskenpuré og is. Ryst godt. Hæld over i et lavt glas. Top med danskvand.",
+  "g": "billeder/alkoholfri-peach-bourbon-smash.jpg"
  },
  {
   "n": "Litchimusen",
@@ -8913,7 +8939,8 @@
    "Isterninger",
    "evt. blåt surt slik"
   ],
-  "m": "Ryst kold litchite, litchisirup, blue Curaçao sirup og limesaft med is. Brug også hindbærvodka, gin eller hvid rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med blåt surt slik."
+  "m": "Ryst kold litchite, litchisirup, blue Curaçao sirup og limesaft med is. Brug også hindbærvodka, gin eller hvid rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med blåt surt slik.",
+  "g": "billeder/litchimusen.jpg"
  },
  {
   "n": "Alkoholfri Long Island Iced Tea",
@@ -8930,7 +8957,8 @@
    "Cola",
    "evt. limeskive"
   ],
-  "m": "Ryst alkoholfri gin, alkoholfri tequila, alkoholfri rom, alkoholfri triple sec, sukkersirup og citronsaft med is. Hæld over i et højt glas. Top med cola, og rør. Pynt med en limeskive."
+  "m": "Ryst alkoholfri gin, alkoholfri tequila, alkoholfri rom, alkoholfri triple sec, sukkersirup og citronsaft med is. Hæld over i et højt glas. Top med cola, og rør. Pynt med en limeskive.",
+  "g": "billeder/alkoholfri-long-island-iced-tea.jpg"
  },
  {
   "n": "Vaniljepindsvin",
@@ -8942,7 +8970,8 @@
    "2 kugler vaniljeis",
    "evt. mandler"
   ],
-  "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et glas. Pynt med mandler."
+  "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et glas. Pynt med mandler.",
+  "g": "billeder/vaniljepindsvin.jpg"
  },
  {
   "n": "Alkoholfri Cosmopolitan",
@@ -8958,7 +8987,8 @@
    "Isterninger",
    "evt. tørret limeskive"
   ],
-  "m": "Ryst alkoholfri gin, lemon-bitter, appelsinsirup, orange bitter, limesaft og tranebærjuice med is. Si over i et koldt cocktailglas. Pynt med en limeskive."
+  "m": "Ryst alkoholfri gin, lemon-bitter, appelsinsirup, orange bitter, limesaft og tranebærjuice med is. Si over i et koldt cocktailglas. Pynt med en limeskive.",
+  "g": "billeder/alkoholfri-cosmopolitan.jpg"
  },
  {
   "n": "Sandmusen",
@@ -8971,7 +9001,8 @@
    "Isterninger",
    "evt. æbleskiver"
   ],
-  "m": "Ryst appelsinjuice, passionsfrugtpuré og citronsaft med is. Brug også lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med æbleskiver."
+  "m": "Ryst appelsinjuice, passionsfrugtpuré og citronsaft med is. Brug også lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med æbleskiver.",
+  "g": "billeder/sandmusen.jpg"
  },
  {
   "n": "Alkoholfri Negroni",
@@ -8986,7 +9017,8 @@
    "Isterninger",
    "evt. appelsinskal"
   ],
-  "m": "Rør alkoholfri gin, alkoholfri campari, alkoholfri rødvin, sukkersirup og angostura med is. Si over i et lavt glas med frisk is. Pynt med appelsinskal."
+  "m": "Rør alkoholfri gin, alkoholfri campari, alkoholfri rødvin, sukkersirup og angostura med is. Si over i et lavt glas med frisk is. Pynt med appelsinskal.",
+  "g": "billeder/alkoholfri-negroni.jpg"
  },
  {
   "n": "Alkoholfri Hugo",
@@ -8999,7 +9031,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med hyldeblomstsirup i et vinglas. Fyld glasset med is. Top med lige dele alkoholfri prosecco og danskvand."
+  "m": "Mos mynte let med hyldeblomstsirup i et vinglas. Fyld glasset med is. Top med lige dele alkoholfri prosecco og danskvand.",
+  "g": "billeder/alkoholfri-hugo.jpg"
  },
  {
   "n": "Tordenhale",
@@ -9012,7 +9045,8 @@
    "Isterninger",
    "evt. citronskal"
   ],
-  "m": "Ryst ananasjuice, ferskenpuré og citronsaft med is. Brug også 6 cl lys eller mørk rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med citronskal."
+  "m": "Ryst ananasjuice, ferskenpuré og citronsaft med is. Brug også 6 cl lys eller mørk rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med citronskal.",
+  "g": "billeder/tordenhale.jpg"
  },
  {
   "n": "Alkoholfri French 75",
@@ -9026,7 +9060,8 @@
    "Alkoholfri prosecco",
    "evt. tørret citronskive"
   ],
-  "m": "Ryst alkoholfri gin, sukkersirup og citronsaft med is. Si over i et koldt cocktailglas. Top med alkoholfri prosecco. Pynt med en citronskive."
+  "m": "Ryst alkoholfri gin, sukkersirup og citronsaft med is. Si over i et koldt cocktailglas. Top med alkoholfri prosecco. Pynt med en citronskive.",
+  "g": "billeder/alkoholfri-french-75.jpg"
  },
  {
   "n": "Lynmusen",
@@ -9040,7 +9075,8 @@
    "Gul energidrik",
    "evt. cocktailbær"
   ],
-  "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med gul energidrik. Pynt med et cocktailbær."
+  "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med gul energidrik. Pynt med et cocktailbær.",
+  "g": "billeder/lynmusen.jpg"
  },
  {
   "n": "Violslangen",
@@ -9054,7 +9090,8 @@
    "Isterninger",
    "evt. citronskal"
   ],
-  "m": "Ryst tranebærjuice, alkoholfri blue curaçao, violsirup og yuzujuice med is. Brug også hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med citronskal."
+  "m": "Ryst tranebærjuice, alkoholfri blue curaçao, violsirup og yuzujuice med is. Brug også hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med citronskal.",
+  "g": "billeder/violslangen.jpg"
  },
  {
   "n": "Grøn Helt",
@@ -9069,7 +9106,8 @@
    "Sprite eller Faxe Kondi",
    "evt. tørret ananas"
   ],
-  "m": "Ryst ananasjuice, blue Curaçao sirup, grøn æblesirup og citronsaft med is. Brug også citronvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med tørret ananas."
+  "m": "Ryst ananasjuice, blue Curaçao sirup, grøn æblesirup og citronsaft med is. Brug også citronvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med tørret ananas.",
+  "g": "billeder/groen-helt.jpg"
  },
  {
   "n": "Hindbær og enebær",
@@ -9084,7 +9122,8 @@
    "Grapesodavand",
    "evt. melonkugler"
   ],
-  "m": "Ryst kold enebærte, hindbærpuré, hyldeblomstsirup og citronsaft med is. Brug gin i stedet for te, hvis den skal have alkohol. Hæld over i et højt glas. Top med grapesodavand. Pynt med melonkugler."
+  "m": "Ryst kold enebærte, hindbærpuré, hyldeblomstsirup og citronsaft med is. Brug gin i stedet for te, hvis den skal have alkohol. Hæld over i et højt glas. Top med grapesodavand. Pynt med melonkugler.",
+  "g": "billeder/hindbaer-og-enebaer.jpg"
  },
  {
   "n": "Røghøgen",
@@ -9098,7 +9137,8 @@
    "Isterninger",
    "evt. tørret blodappelsin"
   ],
-  "m": "Ryst røget lapsang souchong-te, farinsirup, limesaft og alkoholfri campari med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret blodappelsin."
+  "m": "Ryst røget lapsang souchong-te, farinsirup, limesaft og alkoholfri campari med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret blodappelsin.",
+  "g": "billeder/roeghoegen.jpg"
  },
  {
   "n": "Alkoholfri Honey Deuce",
@@ -9110,7 +9150,8 @@
    "Isterninger",
    "evt. melonkugler"
   ],
-  "m": "Fyld et højt glas med is. Hæld lemonade i, til det er næsten fuldt. Hæld hindbærpuré ovenpå. Pynt med melonkugler."
+  "m": "Fyld et højt glas med is. Hæld lemonade i, til det er næsten fuldt. Hæld hindbærpuré ovenpå. Pynt med melonkugler.",
+  "g": "billeder/alkoholfri-honey-deuce.jpg"
  },
  {
   "n": "Påskekylling",
@@ -9123,7 +9164,8 @@
    "Isterninger",
    "Sprite eller Faxe Kondi"
   ],
-  "m": "Ryst ananaspuré, citronsaft og honningsirup med is. Si over i et glas. Top med Sprite eller Faxe Kondi."
+  "m": "Ryst ananaspuré, citronsaft og honningsirup med is. Si over i et glas. Top med Sprite eller Faxe Kondi.",
+  "g": "billeder/paaskekylling.jpg"
  },
  {
   "n": "Alkoholfri Campari Spritz",
@@ -9136,7 +9178,8 @@
    "Isterninger",
    "evt. tørret blodappelsin"
   ],
-  "m": "Fyld et vinglas med is. Hæld alkoholfri campari i. Top med lige dele alkoholfri prosecco og danskvand. Pynt med tørret blodappelsin."
+  "m": "Fyld et vinglas med is. Hæld alkoholfri campari i. Top med lige dele alkoholfri prosecco og danskvand. Pynt med tørret blodappelsin.",
+  "g": "billeder/alkoholfri-campari-spritz.jpg"
  },
  {
   "n": "Alkoholfri Champagnecocktail",
@@ -9147,7 +9190,8 @@
    "1 sukkerknald",
    "Angostura"
   ],
-  "m": "Fyld et champagneglas næsten op med alkoholfri prosecco. Gennemblød en sukkerknald med angostura. Læg sukkerknalden i glasset."
+  "m": "Fyld et champagneglas næsten op med alkoholfri prosecco. Gennemblød en sukkerknald med angostura. Læg sukkerknalden i glasset.",
+  "g": "billeder/alkoholfri-champagnecocktail.jpg"
  },
  {
   "n": "Alkoholfri Whiskey Sour",
@@ -9161,7 +9205,8 @@
    "Isterninger",
    "evt. cocktailbær"
   ],
-  "m": "Ryst alkoholfri bourbon, citronsaft, sukkersirup og æggehvide med is. Brug lige meget citronsaft og sukkersirup. Hæld over i et lavt glas. Pynt med et cocktailbær."
+  "m": "Ryst alkoholfri bourbon, citronsaft, sukkersirup og æggehvide med is. Brug lige meget citronsaft og sukkersirup. Hæld over i et lavt glas. Pynt med et cocktailbær.",
+  "g": "billeder/alkoholfri-whiskey-sour.jpg"
  },
  {
   "n": "Spirefrø",
@@ -9174,7 +9219,8 @@
    "Isterninger",
    "evt. mynte"
   ],
-  "m": "Ryst ananasjuice, alkoholfri blue curaçao og limesaft med is. Brug også 3 cl vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med mynte."
+  "m": "Ryst ananasjuice, alkoholfri blue curaçao og limesaft med is. Brug også 3 cl vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med mynte.",
+  "g": "billeder/spirefroe.jpg"
  },
  {
   "n": "Ildhalen",
@@ -9189,7 +9235,8 @@
    "Ginger beer",
    "evt. appelsinskal"
   ],
-  "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med appelsinskal."
+  "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med appelsinskal.",
+  "g": "billeder/ildhalen.jpg"
  },
  {
   "n": "Chiliøglen",
@@ -9202,7 +9249,8 @@
    "Isterninger",
    "Granatæble-appelsinsodavand"
   ],
-  "m": "Ryst passionsfrugtpuré, citronsaft og habanerosirup med is. Brug også 4,5 cl hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med granatæble-appelsinsodavand."
+  "m": "Ryst passionsfrugtpuré, citronsaft og habanerosirup med is. Brug også 4,5 cl hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med granatæble-appelsinsodavand.",
+  "g": "billeder/chilioeglen.jpg"
  },
  {
   "n": "Ferskendragen",
@@ -9216,7 +9264,8 @@
    "Isterninger",
    "evt. chilisaltkant"
   ],
-  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst ferskenpuré, kold sort te, citronsaft og appelsinjuice med is. Brug bourbon i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas."
+  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst ferskenpuré, kold sort te, citronsaft og appelsinjuice med is. Brug bourbon i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas.",
+  "g": "billeder/ferskendragen.jpg"
  },
  {
   "n": "Blå Skildpadde",
@@ -9231,7 +9280,8 @@
    "Tonic",
    "evt. kiwi"
   ],
-  "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med en halv kiwi."
+  "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med en halv kiwi.",
+  "g": "billeder/blaa-skildpadde.jpg"
  },
  {
   "n": "Bærskildpadden",
@@ -9246,7 +9296,8 @@
    "Candyfloss-sodavand",
    "evt. kiwi"
   ],
-  "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med candyfloss-sodavand. Pynt med en halv kiwi."
+  "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med candyfloss-sodavand. Pynt med en halv kiwi.",
+  "g": "billeder/baerskildpadden.jpg"
  },
  {
   "n": "Skildpaddeshake",
@@ -9260,7 +9311,8 @@
    "Isterninger",
    "evt. kiwi"
   ],
-  "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et stort glas. Pynt med kiwi."
+  "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et stort glas. Pynt med kiwi.",
+  "g": "billeder/skildpaddeshake.jpg"
  },
  {
   "n": "Matchalarven",
@@ -9274,7 +9326,8 @@
    "Isterninger",
    "evt. appelsinskal"
   ],
-  "m": "Ryst matcha, pandansirup, limesaft og tamarindsirup med is. Brug også rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med appelsinskal."
+  "m": "Ryst matcha, pandansirup, limesaft og tamarindsirup med is. Brug også rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med appelsinskal.",
+  "g": "billeder/matchalarven.jpg"
  },
  {
   "n": "Kiwipuppen",
@@ -9290,7 +9343,8 @@
    "Danskvand",
    "evt. limeskal"
   ],
-  "m": "Ryst kiwipuré, hyldeblomstsirup, limesaft, pærejuice og mint-bitter med is. Brug også vodka eller gin, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med danskvand. Pynt med limeskal."
+  "m": "Ryst kiwipuré, hyldeblomstsirup, limesaft, pærejuice og mint-bitter med is. Brug også vodka eller gin, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med danskvand. Pynt med limeskal.",
+  "g": "billeder/kiwipuppen.jpg"
  },
  {
   "n": "Solbærsommerfugl",
@@ -9304,7 +9358,8 @@
    "Isterninger",
    "evt. hindbær og litchi"
   ],
-  "m": "Ryst litchijuice, solbærsirup, limesaft og violsirup med is. Brug også hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med hindbær og litchi."
+  "m": "Ryst litchijuice, solbærsirup, limesaft og violsirup med is. Brug også hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med hindbær og litchi.",
+  "g": "billeder/solbaersommerfugl.jpg"
  },
  {
   "n": "Lavendellarven",
@@ -9318,7 +9373,8 @@
    "Lemonade med brus",
    "Isterninger"
   ],
-  "m": "Mos mynte let i en shaker med brombærsirup, citronsaft og lavendelsirup. Brug også vodka, gin, hvid rom eller tequila, hvis den skal have alkohol. Tilsæt is, og ryst. Si over i et koldt cocktailglas. Top med lemonade med brus."
+  "m": "Mos mynte let i en shaker med brombærsirup, citronsaft og lavendelsirup. Brug også vodka, gin, hvid rom eller tequila, hvis den skal have alkohol. Tilsæt is, og ryst. Si over i et koldt cocktailglas. Top med lemonade med brus.",
+  "g": "billeder/lavendellarven.jpg"
  },
  {
   "n": "Tamarindpuppen",
@@ -9331,7 +9387,8 @@
    "Ingefærpuré",
    "Isterninger"
   ],
-  "m": "Ryst røget lapsang souchong-te, citronsaft, tamarind og ingefærpuré med is. Brug scotch eller mezcal i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas."
+  "m": "Ryst røget lapsang souchong-te, citronsaft, tamarind og ingefærpuré med is. Brug scotch eller mezcal i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas.",
+  "g": "billeder/tamarindpuppen.jpg"
  },
  {
   "n": "Bistikket",
@@ -9346,7 +9403,8 @@
    "Ferskensodavand",
    "evt. cocktailbær"
   ],
-  "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ferskensodavand. Pynt med cocktailbær."
+  "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ferskensodavand. Pynt med cocktailbær.",
+  "g": "billeder/bistikket.jpg"
  },
  {
   "n": "Agurkefuglen",
@@ -9361,7 +9419,8 @@
    "Isterninger",
    "evt. lavendel"
   ],
-  "m": "Ryst kokosekstrakt, ferskensirup, agurkesirup, habanerosirup og limesaft med is. Brug også tequila, lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med lavendel."
+  "m": "Ryst kokosekstrakt, ferskensirup, agurkesirup, habanerosirup og limesaft med is. Brug også tequila, lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med lavendel.",
+  "g": "billeder/agurkefuglen.jpg"
  },
  {
   "n": "Ferskenfuglen",
@@ -9373,7 +9432,8 @@
    "Citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst kold ferskente, ingefærsirup og citronsaft med is. Brug også 4,5 cl ferskenvodka og 1,5 cl amaretto, hvis den skal have alkohol. Hæld over i et lavt glas."
+  "m": "Ryst kold ferskente, ingefærsirup og citronsaft med is. Brug også 4,5 cl ferskenvodka og 1,5 cl amaretto, hvis den skal have alkohol. Hæld over i et lavt glas.",
+  "g": "billeder/ferskenfuglen.jpg"
  },
  {
   "n": "Jasminfuglen",
@@ -9388,7 +9448,8 @@
    "Litchisodavand",
    "evt. tørret blodappelsin"
   ],
-  "m": "Ryst kold jasminte, litchipuré, orgeat og limesaft med is. Brug lys rom eller gin i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med litchisodavand. Pynt med tørret blodappelsin."
+  "m": "Ryst kold jasminte, litchipuré, orgeat og limesaft med is. Brug lys rom eller gin i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med litchisodavand. Pynt med tørret blodappelsin.",
+  "g": "billeder/jasminfuglen.jpg"
  },
  {
   "n": "Lilla Rotte",
@@ -9401,7 +9462,8 @@
    "Citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst hvid tranebærjuice, violsirup, brombærsirup og citronsaft med is. Hæld over i et lavt glas."
+  "m": "Ryst hvid tranebærjuice, violsirup, brombærsirup og citronsaft med is. Hæld over i et lavt glas.",
+  "g": "billeder/lilla-rotte.jpg"
  },
  {
   "n": "Røgrotten",
@@ -9414,7 +9476,8 @@
    "Citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst røget lapsang souchong-te, daddelsirup, ingefærpuré og citronsaft med is. Brug scotch eller bourbon i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas."
+  "m": "Ryst røget lapsang souchong-te, daddelsirup, ingefærpuré og citronsaft med is. Brug scotch eller bourbon i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas.",
+  "g": "billeder/roegrotten.jpg"
  },
  {
   "n": "Efterårsspurven",
@@ -9428,7 +9491,8 @@
    "Isterninger",
    "evt. æbleskal"
   ],
-  "m": "Ryst pærejuice, karamel-æblesirup, citronsaft og angostura med is. Brug også krydret rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med æbleskal."
+  "m": "Ryst pærejuice, karamel-æblesirup, citronsaft og angostura med is. Brug også krydret rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med æbleskal.",
+  "g": "billeder/efteraarsspurven.jpg"
  },
  {
   "n": "Lilla Pigge",
@@ -9443,7 +9507,8 @@
    "Tonic",
    "evt. candyfloss"
   ],
-  "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med candyfloss."
+  "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med candyfloss.",
+  "g": "billeder/lilla-pigge.jpg"
  },
  {
   "n": "Violhornet",
@@ -9457,7 +9522,8 @@
    "Isterninger",
    "evt. blåt surt slik"
   ],
-  "m": "Ryst hvid druejuice, violsirup, blue Curaçao sirup og citronsaft med is. Brug også 6 cl gin, tequila, rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med blåt surt slik."
+  "m": "Ryst hvid druejuice, violsirup, blue Curaçao sirup og citronsaft med is. Brug også 6 cl gin, tequila, rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med blåt surt slik.",
+  "g": "billeder/violhornet.jpg"
  },
  {
   "n": "Lilla Konge",
@@ -9472,7 +9538,8 @@
    "Tonic",
    "evt. æblestykker"
   ],
-  "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med æblestykker."
+  "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med æblestykker.",
+  "g": "billeder/lilla-konge.jpg"
  },
  {
   "n": "Månefeen",
@@ -9485,7 +9552,8 @@
    "Isterninger",
    "evt. cocktailbær"
   ],
-  "m": "Ryst ananasjuice, jordbærsirup og citronsaft med is. Brug også 4,5-6 cl lys spiritus, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med cocktailbær."
+  "m": "Ryst ananasjuice, jordbærsirup og citronsaft med is. Brug også 4,5-6 cl lys spiritus, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med cocktailbær.",
+  "g": "billeder/maanefeen.jpg"
  },
  {
   "n": "Brombærfeen",
@@ -9499,7 +9567,8 @@
    "Isterninger",
    "evt. brombær"
   ],
-  "m": "Ryst lemonade, limesaft, hindbærpuré og brombærsirup med is. Brug også vodka, hvid rom, gin eller tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med brombær."
+  "m": "Ryst lemonade, limesaft, hindbærpuré og brombærsirup med is. Brug også vodka, hvid rom, gin eller tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med brombær.",
+  "g": "billeder/brombaerfeen.jpg"
  },
  {
   "n": "Blåbærnæbdyret",
@@ -9514,7 +9583,8 @@
    "Lemonade med brus",
    "evt. appelsinskal"
   ],
-  "m": "Ryst hvid tranebærjuice, blå candyfloss sirup, blåbærsirup og citronsaft med is. Hæld over i et lavt glas. Top med lemonade med brus. Pynt med appelsinskal."
+  "m": "Ryst hvid tranebærjuice, blå candyfloss sirup, blåbærsirup og citronsaft med is. Hæld over i et lavt glas. Top med lemonade med brus. Pynt med appelsinskal.",
+  "g": "billeder/blaabaernaebdyret.jpg"
  },
  {
   "n": "Lille Grøn",
@@ -9529,7 +9599,8 @@
    "Mountain Dew",
    "evt. brombær"
   ],
-  "m": "Ryst kold enebærte, kiwipuré, hyldeblomstsirup og limesaft med is. Brug gin eller vodka i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med Mountain Dew. Pynt med brombær."
+  "m": "Ryst kold enebærte, kiwipuré, hyldeblomstsirup og limesaft med is. Brug gin eller vodka i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med Mountain Dew. Pynt med brombær.",
+  "g": "billeder/lille-groen.jpg"
  },
  {
   "n": "Alkoholfri Dirty Martini",
@@ -9543,7 +9614,8 @@
    "Isterninger",
    "evt. oliven"
   ],
-  "m": "Rør hvid te, olivenlage, selleribitter og et par dråber saltvand med is. Si over i et koldt cocktailglas. Pynt med oliven."
+  "m": "Rør hvid te, olivenlage, selleribitter og et par dråber saltvand med is. Si over i et koldt cocktailglas. Pynt med oliven.",
+  "g": "billeder/alkoholfri-dirty-martini.jpg"
  },
  {
   "n": "Tranebærmargarita",
@@ -9557,7 +9629,8 @@
    "Isterninger",
    "evt. rosmarin"
   ],
-  "m": "Ryst alkoholfri tequila, tranebærjuice, appelsinsirup og limesaft med is. Brug almindelig tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med rosmarin."
+  "m": "Ryst alkoholfri tequila, tranebærjuice, appelsinsirup og limesaft med is. Brug almindelig tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med rosmarin.",
+  "g": "billeder/tranebaermargarita.jpg"
  },
  {
   "n": "Alkoholfri Gimlet",
@@ -9570,7 +9643,8 @@
    "Isterninger",
    "evt. limeskive"
   ],
-  "m": "Ryst alkoholfri gin, sukkersirup og limesaft med is. Brug lige meget sukkersirup og limesaft. Si over i et koldt cocktailglas. Pynt med en limeskive."
+  "m": "Ryst alkoholfri gin, sukkersirup og limesaft med is. Brug lige meget sukkersirup og limesaft. Si over i et koldt cocktailglas. Pynt med en limeskive.",
+  "g": "billeder/alkoholfri-gimlet.jpg"
  },
  {
   "n": "Græskarrullen",
@@ -9587,7 +9661,8 @@
    "Isterninger",
    "evt. kanelsukkerkant"
   ],
-  "m": "Fugt kanten af glasset, og dyp den i kanelsukker. Ryst fløde, mælk, græskarsirup, gurkemejesirup, vaniljesirup, flødeost og evt. salt med is. Si over i et koldt cocktailglas."
+  "m": "Fugt kanten af glasset, og dyp den i kanelsukker. Ryst fløde, mælk, græskarsirup, gurkemejesirup, vaniljesirup, flødeost og evt. salt med is. Si over i et koldt cocktailglas.",
+  "g": "billeder/graeskarrullen.jpg"
  },
  {
   "n": "Yuzu og Hylde",
@@ -9602,7 +9677,8 @@
    "Isterninger",
    "evt. tørret citronskive"
   ],
-  "m": "Ryst alkoholfri gin, yuzumarmelade, hyldeblomstsirup, rosmarinsirup og yuzujuice med is. Si over i et lavt glas med is. Pynt med en citronskive."
+  "m": "Ryst alkoholfri gin, yuzumarmelade, hyldeblomstsirup, rosmarinsirup og yuzujuice med is. Si over i et lavt glas med is. Pynt med en citronskive.",
+  "g": "billeder/yuzu-og-hylde.jpg"
  },
  {
   "n": "Alkoholfri Bramble",
@@ -9616,7 +9692,8 @@
    "Knust is",
    "evt. brombær"
   ],
-  "m": "Ryst alkoholfri gin, citronsaft og sukkersirup med is. Si over i et glas med knust is. Hæld brombærsirup ovenpå. Pynt med brombær."
+  "m": "Ryst alkoholfri gin, citronsaft og sukkersirup med is. Si over i et glas med knust is. Hæld brombærsirup ovenpå. Pynt med brombær.",
+  "g": "billeder/alkoholfri-bramble.jpg"
  },
  {
   "n": "Røget Ananas",
@@ -9631,7 +9708,8 @@
    "Isterninger",
    "evt. tørret ananas"
   ],
-  "m": "Ryst røget lapsang souchong-te, ananasjuice, orgeat, mandelbitter og citronsaft med is. Hæld over i et lavt glas. Pynt med tørret ananas."
+  "m": "Ryst røget lapsang souchong-te, ananasjuice, orgeat, mandelbitter og citronsaft med is. Hæld over i et lavt glas. Pynt med tørret ananas.",
+  "g": "billeder/roeget-ananas.jpg"
  },
  {
   "n": "Alkoholfri Margarita",
@@ -9646,7 +9724,8 @@
    "Isterninger",
    "evt. limeskive"
   ],
-  "m": "Ryst alkoholfri tequila, appelsinsirup, orange bitter, limesaft og evt. agavesirup med is. Hæld over i et lavt glas. Pynt med en limeskive."
+  "m": "Ryst alkoholfri tequila, appelsinsirup, orange bitter, limesaft og evt. agavesirup med is. Hæld over i et lavt glas. Pynt med en limeskive.",
+  "g": "billeder/alkoholfri-margarita.jpg"
  },
  {
   "n": "Alkoholfri Pornstar Martini",
@@ -9659,7 +9738,8 @@
    "Limesaft",
    "Isterninger"
   ],
-  "m": "Ryst vaniljesirup, passionsfrugtpuré, passionsfrugtjuice og limesaft med is. Si over i et koldt cocktailglas."
+  "m": "Ryst vaniljesirup, passionsfrugtpuré, passionsfrugtjuice og limesaft med is. Si over i et koldt cocktailglas.",
+  "g": "billeder/alkoholfri-pornstar-martini.jpg"
  },
  {
   "n": "Alkoholfri Bellini",
@@ -9669,7 +9749,8 @@
    "Ferskenpuré",
    "Alkoholfri prosecco"
   ],
-  "m": "Kom ferskenpuré i et champagneglas. Top med alkoholfri prosecco. Rør forsigtigt fra bunden."
+  "m": "Kom ferskenpuré i et champagneglas. Top med alkoholfri prosecco. Rør forsigtigt fra bunden.",
+  "g": "billeder/alkoholfri-bellini.jpg"
  },
  {
   "n": "Alkoholfri Brandy Alexander",
@@ -9684,7 +9765,8 @@
    "Isterninger",
    "evt. muskatnød"
   ],
-  "m": "Ryst alkoholfri brandy, chokoladesauce, lidt vand og chokoladebitter med is. Si over i et koldt cocktailglas. Hæld fløde langsomt ovenpå. Drys med muskatnød."
+  "m": "Ryst alkoholfri brandy, chokoladesauce, lidt vand og chokoladebitter med is. Si over i et koldt cocktailglas. Hæld fløde langsomt ovenpå. Drys med muskatnød.",
+  "g": "billeder/alkoholfri-brandy-alexander.jpg"
  },
  {
   "n": "Mojito uden rom",
@@ -9701,7 +9783,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med limesaft i et glas. Tilsæt hvid te, falernum-sirup, ananaspuré, angostura og sukkersirup. Fyld op med is. Top med danskvand, og rør."
+  "m": "Mos mynte let med limesaft i et glas. Tilsæt hvid te, falernum-sirup, ananaspuré, angostura og sukkersirup. Fyld op med is. Top med danskvand, og rør.",
+  "g": "billeder/mojito-uden-rom.jpg"
  },
  {
   "n": "Pærespritz",
@@ -9716,7 +9799,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Ryst pæremarmelade, hyldeblomstsirup, ingefærpuré og yuzujuice med is. Si over i et vinglas. Top med alkoholfri prosecco og danskvand."
+  "m": "Ryst pæremarmelade, hyldeblomstsirup, ingefærpuré og yuzujuice med is. Si over i et vinglas. Top med alkoholfri prosecco og danskvand.",
+  "g": "billeder/paerespritz.jpg"
  },
  {
   "n": "Karameløl uden alkohol",
@@ -9729,7 +9813,8 @@
    "Karamelsauce",
    "evt. muskatnød"
   ],
-  "m": "Hæld karamelsirup i et ølkrus. Fyld næsten op med vaniljesodavand. Pisk fløde let med karamelsauce. Hæld fløden langsomt ovenpå over en ske. Drys med muskatnød."
+  "m": "Hæld karamelsirup i et ølkrus. Fyld næsten op med vaniljesodavand. Pisk fløde let med karamelsauce. Hæld fløden langsomt ovenpå over en ske. Drys med muskatnød.",
+  "g": "billeder/karameloel-uden-alkohol.jpg"
  },
  {
   "n": "Alkoholfri Sex on the Beach",
@@ -9741,7 +9826,8 @@
    "Ferskensirup",
    "Isterninger"
   ],
-  "m": "Ryst tranebærjuice, appelsinjuice og ferskensirup med is. Brug lige meget tranebærjuice og appelsinjuice. Si over i et højt glas med is."
+  "m": "Ryst tranebærjuice, appelsinjuice og ferskensirup med is. Brug lige meget tranebærjuice og appelsinjuice. Si over i et højt glas med is.",
+  "g": "billeder/alkoholfri-sex-on-the-beach.jpg"
  },
  {
   "n": "Alkoholfri Manhattan",
@@ -9756,7 +9842,8 @@
    "Isterninger",
    "evt. cocktailbær"
   ],
-  "m": "Rør alkoholfri bourbon, alkoholfri rødvin, sukkersirup, angostura og kirsebærbitter med is. Si over i et koldt cocktailglas. Pynt med et cocktailbær."
+  "m": "Rør alkoholfri bourbon, alkoholfri rødvin, sukkersirup, angostura og kirsebærbitter med is. Si over i et koldt cocktailglas. Pynt med et cocktailbær.",
+  "g": "billeder/alkoholfri-manhattan.jpg"
  },
  {
   "n": "Alkoholfri Old Fashioned",
@@ -9770,7 +9857,8 @@
    "Isterninger",
    "evt. appelsinskal"
   ],
-  "m": "Rør alkoholfri bourbon, røget sort te, angostura og sukkersirup med is. Si over i et lavt glas med is. Pynt med appelsinskal."
+  "m": "Rør alkoholfri bourbon, røget sort te, angostura og sukkersirup med is. Si over i et lavt glas med is. Pynt med appelsinskal.",
+  "g": "billeder/alkoholfri-old-fashioned.jpg"
  },
  {
   "n": "Alkoholfri Jungle Bird",
@@ -9785,7 +9873,8 @@
    "Isterninger",
    "evt. tørret blodappelsin"
   ],
-  "m": "Ryst alkoholfri krydret rom, alkoholfri campari, ananasjuice, figensirup og limesaft med is. Hæld over i et lavt glas. Pynt med tørret blodappelsin."
+  "m": "Ryst alkoholfri krydret rom, alkoholfri campari, ananasjuice, figensirup og limesaft med is. Hæld over i et lavt glas. Pynt med tørret blodappelsin.",
+  "g": "billeder/alkoholfri-jungle-bird.jpg"
  },
  {
   "n": "Mango Mezcal",
@@ -9801,7 +9890,8 @@
    "Mangosodavand",
    "evt. chilisaltkant"
   ],
-  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst alkoholfri mezcal, mangopuré, agavesirup, ingefær og limesaft med is. Brug almindelig mezcal, hvis den skal have alkohol. Si over i et lavt glas med is. Top med mangosodavand."
+  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst alkoholfri mezcal, mangopuré, agavesirup, ingefær og limesaft med is. Brug almindelig mezcal, hvis den skal have alkohol. Si over i et lavt glas med is. Top med mangosodavand.",
+  "g": "billeder/mango-mezcal.jpg"
  },
  {
   "n": "Tiramisudrink",
@@ -9820,7 +9910,8 @@
    "Isterninger",
    "evt. kakaopulver"
   ],
-  "m": "Pisk kaffefløde, mascarpone og vaniljesirup sammen. Ryst espresso, espressosirup, alkoholfri krydret rom, chokoladesirup, kakaobitter og valnøddebitter med is. Si over i et koldt cocktailglas. Hæld flødeblandingen langsomt ovenpå. Drys med kakaopulver."
+  "m": "Pisk kaffefløde, mascarpone og vaniljesirup sammen. Ryst espresso, espressosirup, alkoholfri krydret rom, chokoladesirup, kakaobitter og valnøddebitter med is. Si over i et koldt cocktailglas. Hæld flødeblandingen langsomt ovenpå. Drys med kakaopulver.",
+  "g": "billeder/tiramisudrink.jpg"
  },
  {
   "n": "Vandmelonmojito",
@@ -9834,7 +9925,8 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med limesaft i et glas. Tilsæt lige meget vandmelonsirup og alkoholfri tequila. Brug 6 cl tequila eller hvid rom, hvis den skal have alkohol. Fyld op med is. Top med danskvand, og rør."
+  "m": "Mos mynte let med limesaft i et glas. Tilsæt lige meget vandmelonsirup og alkoholfri tequila. Brug 6 cl tequila eller hvid rom, hvis den skal have alkohol. Fyld op med is. Top med danskvand, og rør.",
+  "g": "billeder/vandmelonmojito.jpg"
  },
  {
   "n": "Regnbuen",
@@ -9847,7 +9939,8 @@
    "Grøn æblesirup",
    "Candyfloss-sodavand"
   ],
-  "m": "Kom jordbærpuré i bunden af et højt glas. Bland ananasjuice og ananaspuré, og hæld det langsomt ovenpå over en ske. Hæld grøn æblesirup langsomt ovenpå. Slut med candyfloss-sodavand."
+  "m": "Kom jordbærpuré i bunden af et højt glas. Bland ananasjuice og ananaspuré, og hæld det langsomt ovenpå over en ske. Hæld grøn æblesirup langsomt ovenpå. Slut med candyfloss-sodavand.",
+  "g": "billeder/regnbuen.jpg"
  },
  {
   "n": "Blåbær og Rosmarin",
@@ -9864,7 +9957,8 @@
    "Danskvand",
    "Tonic"
   ],
-  "m": "Ryst alkoholfri gin, blåbær, blåbærsirup, citronsaft, hyldeblomstsirup og rosmarinsirup med is. Si over i et højt glas med is. Top med danskvand og tonic."
+  "m": "Ryst alkoholfri gin, blåbær, blåbærsirup, citronsaft, hyldeblomstsirup og rosmarinsirup med is. Si over i et højt glas med is. Top med danskvand og tonic.",
+  "g": "billeder/blaabaer-og-rosmarin.jpg"
  },
  {
   "n": "Efterårsingefær",
@@ -9879,7 +9973,8 @@
    "Isterninger",
    "evt. tørret citronskive"
   ],
-  "m": "Ryst røget lapsang souchong-te, æble-krydderisirup, ingefærpuré, citronsaft og angostura med is. Brug også 4,5-6 cl whisky, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med en citronskive."
+  "m": "Ryst røget lapsang souchong-te, æble-krydderisirup, ingefærpuré, citronsaft og angostura med is. Brug også 4,5-6 cl whisky, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med en citronskive.",
+  "g": "billeder/efteraarsingefaer.jpg"
  },
  {
   "n": "Alkoholfri Syllabub",
@@ -9895,6 +9990,7 @@
    "evt. orangeblomstvand",
    "evt. muskatnød"
   ],
-  "m": "Pisk fløde og flormelis let. Tilsæt citronsaft, appelsinjuice, alkoholfri moscato, citronskal og orangeblomstvand. Pisk det sammen. Hæld op i et glas. Drys med muskatnød."
+  "m": "Pisk fløde og flormelis let. Tilsæt citronsaft, appelsinjuice, alkoholfri moscato, citronskal og orangeblomstvand. Pisk det sammen. Hæld op i et glas. Drys med muskatnød.",
+  "g": "billeder/alkoholfri-syllabub.jpg"
  }
 ]
