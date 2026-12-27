@@ -8662,7 +8662,7 @@
    "3 cl citronsaft",
    "4,5 cl kirsebærvodka",
    "Isterninger",
-   "Blåt surt slik"
+   "evt. blåt surt slik"
   ],
   "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et glas med frisk is. Pynt med blåt surt slik."
  },
@@ -8686,12 +8686,12 @@
   "d": "Knaldblå og syrlig. Efter Jack The Bartender.",
   "i": [
    "6 cl hvid tranebærjuice",
-   "3 cl blue curaçao-sirup",
+   "3 cl blue curaçao sirup",
    "3 cl limesaft",
    "4,5 cl vodka eller tequila",
    "Isterninger"
   ],
-  "m": "Ryst tranebærjuice, blue curaçao-sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas."
+  "m": "Ryst tranebærjuice, blue curaçao sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas."
  },
  {
   "n": "Hvid Cosmopolitan",
@@ -8703,7 +8703,7 @@
    "3 cl limesaft",
    "4,5 cl vodka",
    "Isterninger",
-   "Friske tranebær"
+   "evt. friske tranebær"
   ],
   "m": "Ryst tranebærjuice, appelsinsirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas. Pynt med friske tranebær."
  },
@@ -8717,11 +8717,11 @@
    "6 cl hvid rom",
    "3 cl kokosfløde",
    "3 cl limesaft",
-   "3 cl peppermint-sirup",
+   "3 cl peppermint sirup",
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Kom mynte og tranebær i en shaker. Tilsæt rom, kokosfløde, limesaft, peppermint-sirup og is. Brug 3 cl hvid te i stedet for rom, hvis den skal være alkoholfri. Ryst hårdt. Si over i et højt glas med is, og top med danskvand."
+  "m": "Kom mynte og tranebær i en shaker. Tilsæt rom, kokosfløde, limesaft, peppermint sirup og is. Brug 3 cl hvid te i stedet for rom, hvis den skal være alkoholfri. Ryst hårdt. Si over i et højt glas med is, og top med danskvand."
  },
  {
   "n": "Blå Habanero",
@@ -8731,11 +8731,11 @@
    "1,5 cl yuzujuice",
    "1,5 cl limesaft",
    "1 stænk habanero-bitter",
-   "3 cl blå candyfloss-sirup",
+   "3 cl blå candyfloss sirup",
    "Ginger beer",
    "Isterninger"
   ],
-  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss-sirup i, og rør. Top med ginger beer."
+  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss sirup i, og rør. Top med ginger beer."
  },
  {
   "n": "Alkoholfri Espresso Martini",
@@ -8757,13 +8757,13 @@
   "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender.",
   "i": [
    "4,5 cl hindbærvodka",
-   "3 cl blå candyfloss-sirup",
+   "3 cl blå candyfloss sirup",
    "3 cl limesaft",
    "1,5 cl litchipuré",
    "Candyfloss-sodavand",
    "Isterninger"
   ],
-  "m": "Ryst hindbærvodka, candyfloss-sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand."
+  "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand."
  },
  {
   "n": "Junglekongen",
