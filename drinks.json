@@ -8547,5 +8547,109 @@
   ],
   "m": "Rør det hele med is, og si over i et cocktailglas. Pynt med en jordbærskive.",
   "g": "billeder/9-1-2-weeks.jpg"
+ },
+ {
+  "n": "Stiv Kondiløber",
+  "c": "Vodka",
+  "d": "Kraftig, med urter og citrus",
+  "i": [
+   "2 cl vodka",
+   "2 cl Jägermeister",
+   "2 cl rom",
+   "Faxe Kondi",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld vodka, Jägermeister og rom i, og fyld op med Faxe Kondi. Rør let."
+ },
+ {
+  "n": "Beruset Kondiløber",
+  "c": "Vodka",
+  "d": "Den lette udgave af Stiv Kondiløber",
+  "i": [
+   "2 cl vodka",
+   "2 cl Jägermeister",
+   "Faxe Kondi",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld vodka og Jägermeister i, og fyld op med Faxe Kondi."
+ },
+ {
+  "n": "Græsplæne",
+  "c": "Vodka",
+  "d": "Grøn og sød med banan",
+  "i": [
+   "2 cl vodka",
+   "3 cl Pisang Ambon",
+   "8 cl Faxe Kondi eller Sprite",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld vodka og Pisang Ambon i, og top med Faxe Kondi. Rør forsigtigt, til farven er jævnt grøn."
+ },
+ {
+  "n": "Astronaut med vodka",
+  "c": "Vodka",
+  "d": "Lagdelt og sød, smager som isen",
+  "i": [
+   "3 cl vodka",
+   "1 cl limesaft",
+   "20 cl Faxe Kondi eller Sprite",
+   "1,5 cl grenadine",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld vodka og limesaft i, og fyld op med Faxe Kondi. Hæld grenadine langsomt i til sidst, så den lægger sig i bunden. Rør, lige før du drikker."
+ },
+ {
+  "n": "Vodka Exotica",
+  "c": "Vodka",
+  "d": "Frugtig og nem",
+  "i": [
+   "4 cl vodka",
+   "10 cl multijuice",
+   "Faxe Kondi",
+   "Mynteblade",
+   "Appelsinskive",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld vodka og multijuice i, og top med Faxe Kondi. Pynt med mynte og en appelsinskive."
+ },
+ {
+  "n": "Click Mix",
+  "c": "Likør",
+  "d": "Smager som slikposen. Stærk",
+  "i": [
+   "2 cl Jägermeister",
+   "2 cl Passoa likør",
+   "2 cl Safari likør",
+   "2 cl Pisang Ambon",
+   "2 cl vodka",
+   "Faxe Kondi eller Sprite",
+   "Cola",
+   "Isterninger"
+  ],
+  "m": "Fyld et højt glas med is. Hæld Jägermeister, Passoa, Safari, Pisang Ambon og vodka i. Fyld op med lige dele Faxe Kondi og cola."
+ },
+ {
+  "n": "Big Lick Slush Ice",
+  "c": "Vodka",
+  "d": "Iskold slush med slik",
+  "i": [
+   "3 cl vodka",
+   "Faxe Kondi",
+   "Big Lick"
+  ],
+  "m": "Frys Faxe Kondi til isterninger dagen før. Blend isterningerne af Faxe Kondi med vodka og Big Lick. Server med det samme."
+ },
+ {
+  "n": "Faxe Kondi Punch",
+  "c": "Alkoholfri",
+  "d": "Til en kande, ca. 2 liter",
+  "i": [
+   "1 liter Faxe Kondi",
+   "5 dl ananasjuice",
+   "1 dl citronsaft (ca. 2 citroner)",
+   "5 dl ginger beer",
+   "Isterninger"
+  ],
+  "m": "Bland Faxe Kondi, ananasjuice og citronsaft i en stor kande. Tilsæt ginger beer og is. Pynt med skiver af citron og agurk."
  }
 ]
