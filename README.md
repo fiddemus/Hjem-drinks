@@ -1,6 +1,6 @@
 # Hjem drinks
 
-Drinksopskrifter til cocktailkortet i Hjem, mit eget Home Assistant-dashboard. 702 drinks på dansk, næsten alle med billede. 310 af dem kommer fra [TheCocktailDB](https://www.thecocktaildb.com) og er oversat til dansk. Se [Billeder](#billeder) for, hvor billederne kommer fra.
+Drinksopskrifter til cocktailkortet i Hjem, mit eget Home Assistant-dashboard. 781 drinks på dansk, næsten alle med billede. 310 af dem kommer fra [TheCocktailDB](https://www.thecocktaildb.com) og er oversat til dansk. Se [Billeder](#billeder) for, hvor billederne kommer fra.
 
 Hjem henter listen herfra og viser den som standardmenu. "Hvad kan jeg lave?" i appen søger i den ud fra det, du har i skabet.
 
@@ -12,7 +12,7 @@ Hjem henter listen herfra og viser den som standardmenu. "Hvad kan jeg lave?" i 
 | Rom | 101 |
 | Vodka | 98 |
 | Likør | 78 |
-| Alkoholfri | 61 |
+| Alkoholfri | 140 |
 | Små Shots | 54 |
 | Kaffe & dessert | 54 |
 | Whisky | 49 |

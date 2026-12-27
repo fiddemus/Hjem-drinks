@@ -8778,5 +8778,1123 @@
    "Isterninger"
   ],
   "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst."
+ },
+ {
+  "n": "Kobraen",
+  "c": "Alkoholfri",
+  "d": "Litchi og citrus med blå te på toppen. Efter Jack The Bartender.",
+  "i": [
+   "6 cl lemonade",
+   "1,5 cl limesaft",
+   "3 cl litchisirup",
+   "Isterninger",
+   "Blå ærteblomst-te",
+   "evt. tørret blodappelsin"
+  ],
+  "m": "Ryst lemonade, limesaft og litchisirup med is. Brug også 6 cl gin eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ærteblomst-te. Pynt med tørret blodappelsin."
+ },
+ {
+  "n": "Rævekilling",
+  "c": "Alkoholfri",
+  "d": "Røget te med fersken og citron. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl røget lapsang souchong-te",
+   "3 cl ferskenpuré",
+   "3 cl citronsaft",
+   "Isterninger",
+   "evt. tørret appelsin"
+  ],
+  "m": "Ryst røget lapsang souchong-te, ferskenpuré og citronsaft med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret appelsin."
+ },
+ {
+  "n": "Piña Colada uden rom",
+  "c": "Alkoholfri",
+  "d": "Klassisk og cremet. Efter Jack The Bartender.",
+  "i": [
+   "10,5 cl ananasjuice",
+   "5 cl kokoscreme",
+   "Isterninger",
+   "evt. ananasskive"
+  ],
+  "m": "Blend ananasjuice og kokoscreme med rigeligt is. Hæld op i et glas. Pynt med en ananasskive."
+ },
+ {
+  "n": "Bananacolada",
+  "c": "Alkoholfri",
+  "d": "Piña colada med banan og citron. Efter Jack The Bartender.",
+  "i": [
+   "9 cl ananasjuice",
+   "6 cl kokoscreme",
+   "2 cl bananpuré",
+   "1,5 cl citronsaft",
+   "Isterninger",
+   "evt. ananasskive"
+  ],
+  "m": "Blend ananasjuice, kokoscreme, bananpuré og citronsaft med is. Hæld op i et glas. Pynt med en ananasskive."
+ },
+ {
+  "n": "Alkoholfri Gin & Tonic",
+  "c": "Alkoholfri",
+  "d": "Med gin uden alkohol. Efter Jack The Bartender.",
+  "i": [
+   "6 cl alkoholfri gin",
+   "Tonic",
+   "Isterninger",
+   "evt. tørret limeskive"
+  ],
+  "m": "Fyld et glas med is. Hæld alkoholfri gin i, og top med tonic. Pynt med en limeskive."
+ },
+ {
+  "n": "Blå Dronning",
+  "c": "Alkoholfri",
+  "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl æblejuice",
+   "1,5 cl blue Curaçao sirup",
+   "2 cl citronsaft",
+   "Isterninger",
+   "evt. tørret ananas"
+  ],
+  "m": "Ryst æblejuice, blue Curaçao sirup og citronsaft med is. Brug også vodka, tequila eller hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med tørret ananas."
+ },
+ {
+  "n": "Efterårsæble",
+  "c": "Alkoholfri",
+  "d": "Karamel, æble og ingefær. Efter Jack The Bartender.",
+  "i": [
+   "3 cl karamel-æblesirup",
+   "3 cl citronsaft",
+   "4,5 cl æblemost",
+   "1 stænk angostura",
+   "Isterninger",
+   "Ginger beer",
+   "evt. tørret citronskive"
+  ],
+  "m": "Ryst karamel-æblesirup, citronsaft, æblemost og angostura med is. Brug også bourbon eller krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med en citronskive."
+ },
+ {
+  "n": "Blå Pigge",
+  "c": "Alkoholfri",
+  "d": "Sød, blå og med brus. Efter Jack The Bartender.",
+  "i": [
+   "3 cl blå candyfloss sirup",
+   "3 cl limesaft",
+   "4,5 cl lemonade",
+   "Isterninger",
+   "Sprite eller Faxe Kondi",
+   "evt. cocktailbær"
+  ],
+  "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær."
+ },
+ {
+  "n": "Alkoholfri Peach Bourbon Smash",
+  "c": "Alkoholfri",
+  "d": "Fersken og mynte. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl alkoholfri bourbon",
+   "1 håndfuld mynte",
+   "1,5 cl daddelsirup",
+   "1,5 cl citronsaft",
+   "3 cl ferskenpuré",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Mos mynte let i en shaker sammen med alkoholfri bourbon. Tilsæt daddelsirup, citronsaft, ferskenpuré og is. Ryst godt. Hæld over i et lavt glas. Top med danskvand."
+ },
+ {
+  "n": "Litchimusen",
+  "c": "Alkoholfri",
+  "d": "Litchi, lime og te. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl kold litchite",
+   "2 cl litchisirup",
+   "1,5 tsk blue Curaçao sirup",
+   "2 cl limesaft",
+   "Isterninger",
+   "evt. blåt surt slik"
+  ],
+  "m": "Ryst kold litchite, litchisirup, blue Curaçao sirup og limesaft med is. Brug også hindbærvodka, gin eller hvid rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med blåt surt slik."
+ },
+ {
+  "n": "Alkoholfri Long Island Iced Tea",
+  "c": "Alkoholfri",
+  "d": "Fire slags spiritus uden alkohol. Efter Jack The Bartender.",
+  "i": [
+   "1,5 cl alkoholfri gin",
+   "1,5 cl alkoholfri tequila",
+   "1,5 cl alkoholfri rom",
+   "1,5 cl alkoholfri triple sec",
+   "3 cl sukkersirup",
+   "3 cl citronsaft",
+   "Isterninger",
+   "Cola",
+   "evt. limeskive"
+  ],
+  "m": "Ryst alkoholfri gin, alkoholfri tequila, alkoholfri rom, alkoholfri triple sec, sukkersirup og citronsaft med is. Hæld over i et højt glas. Top med cola, og rør. Pynt med en limeskive."
+ },
+ {
+  "n": "Vaniljepindsvin",
+  "c": "Alkoholfri",
+  "d": "Milkshake med passionsfrugt. Efter Jack The Bartender.",
+  "i": [
+   "7,5 cl lemonade",
+   "3 cl passionsfrugtpuré",
+   "2 kugler vaniljeis",
+   "evt. mandler"
+  ],
+  "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et glas. Pynt med mandler."
+ },
+ {
+  "n": "Alkoholfri Cosmopolitan",
+  "c": "Alkoholfri",
+  "d": "Tør og syrlig. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl alkoholfri gin",
+   "2 stænk lemon-bitter",
+   "2 cl appelsinsirup",
+   "2 stænk orange bitter",
+   "2 cl limesaft",
+   "1,5 cl tranebærjuice",
+   "Isterninger",
+   "evt. tørret limeskive"
+  ],
+  "m": "Ryst alkoholfri gin, lemon-bitter, appelsinsirup, orange bitter, limesaft og tranebærjuice med is. Si over i et koldt cocktailglas. Pynt med en limeskive."
+ },
+ {
+  "n": "Sandmusen",
+  "c": "Alkoholfri",
+  "d": "Tropisk med appelsin. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl appelsinjuice",
+   "3 cl passionsfrugtpuré",
+   "3 cl citronsaft",
+   "Isterninger",
+   "evt. æbleskiver"
+  ],
+  "m": "Ryst appelsinjuice, passionsfrugtpuré og citronsaft med is. Brug også lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med æbleskiver."
+ },
+ {
+  "n": "Alkoholfri Negroni",
+  "c": "Alkoholfri",
+  "d": "Bitter og kraftig. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl alkoholfri gin",
+   "4,5 cl alkoholfri campari",
+   "3 cl alkoholfri rødvin",
+   "1,5 cl sukkersirup",
+   "1 stænk angostura",
+   "Isterninger",
+   "evt. appelsinskal"
+  ],
+  "m": "Rør alkoholfri gin, alkoholfri campari, alkoholfri rødvin, sukkersirup og angostura med is. Si over i et lavt glas med frisk is. Pynt med appelsinskal."
+ },
+ {
+  "n": "Alkoholfri Hugo",
+  "c": "Alkoholfri",
+  "d": "Hyldeblomst, mynte og bobler. Efter Jack The Bartender.",
+  "i": [
+   "1 håndfuld mynte",
+   "4,5 cl hyldeblomstsirup",
+   "Alkoholfri prosecco",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Mos mynte let med hyldeblomstsirup i et vinglas. Fyld glasset med is. Top med lige dele alkoholfri prosecco og danskvand."
+ },
+ {
+  "n": "Tordenhale",
+  "c": "Alkoholfri",
+  "d": "Ananas og fersken. Efter Jack The Bartender.",
+  "i": [
+   "6 cl ananasjuice",
+   "3 cl ferskenpuré",
+   "3 cl citronsaft",
+   "Isterninger",
+   "evt. citronskal"
+  ],
+  "m": "Ryst ananasjuice, ferskenpuré og citronsaft med is. Brug også 6 cl lys eller mørk rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med citronskal."
+ },
+ {
+  "n": "Alkoholfri French 75",
+  "c": "Alkoholfri",
+  "d": "Frisk med bobler. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl alkoholfri gin",
+   "2 cl sukkersirup",
+   "2 cl citronsaft",
+   "Isterninger",
+   "Alkoholfri prosecco",
+   "evt. tørret citronskive"
+  ],
+  "m": "Ryst alkoholfri gin, sukkersirup og citronsaft med is. Si over i et koldt cocktailglas. Top med alkoholfri prosecco. Pynt med en citronskive."
+ },
+ {
+  "n": "Lynmusen",
+  "c": "Alkoholfri",
+  "d": "Mango, ananas og energi. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl ananasjuice",
+   "3 cl mangopuré",
+   "2 cl citronsaft",
+   "Isterninger",
+   "Gul energidrik",
+   "evt. cocktailbær"
+  ],
+  "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med gul energidrik. Pynt med et cocktailbær."
+ },
+ {
+  "n": "Violslangen",
+  "c": "Alkoholfri",
+  "d": "Syrlig med viol og yuzu. Efter Jack The Bartender.",
+  "i": [
+   "3 cl tranebærjuice",
+   "1,5 cl alkoholfri blue curaçao",
+   "3 cl violsirup",
+   "2 cl yuzujuice",
+   "Isterninger",
+   "evt. citronskal"
+  ],
+  "m": "Ryst tranebærjuice, alkoholfri blue curaçao, violsirup og yuzujuice med is. Brug også hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med citronskal."
+ },
+ {
+  "n": "Grøn Helt",
+  "c": "Alkoholfri",
+  "d": "Ananas og grønt æble med brus. Efter Jack The Bartender.",
+  "i": [
+   "7,5 cl ananasjuice",
+   "1,5 cl blue Curaçao sirup",
+   "3 cl grøn æblesirup",
+   "1,5 cl citronsaft",
+   "Isterninger",
+   "Sprite eller Faxe Kondi",
+   "evt. tørret ananas"
+  ],
+  "m": "Ryst ananasjuice, blue Curaçao sirup, grøn æblesirup og citronsaft med is. Brug også citronvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med tørret ananas."
+ },
+ {
+  "n": "Hindbær og enebær",
+  "c": "Alkoholfri",
+  "d": "Urtet hindbærlemonade. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl kold enebærte",
+   "2 cl hindbærpuré",
+   "1,5 cl hyldeblomstsirup",
+   "3 cl citronsaft",
+   "Isterninger",
+   "Grapesodavand",
+   "evt. melonkugler"
+  ],
+  "m": "Ryst kold enebærte, hindbærpuré, hyldeblomstsirup og citronsaft med is. Brug gin i stedet for te, hvis den skal have alkohol. Hæld over i et højt glas. Top med grapesodavand. Pynt med melonkugler."
+ },
+ {
+  "n": "Røghøgen",
+  "c": "Alkoholfri",
+  "d": "Røget, bitter og syrlig. Efter Jack The Bartender.",
+  "i": [
+   "6 cl røget lapsang souchong-te",
+   "1,5 cl farinsirup",
+   "3 cl limesaft",
+   "1,5 cl alkoholfri campari",
+   "Isterninger",
+   "evt. tørret blodappelsin"
+  ],
+  "m": "Ryst røget lapsang souchong-te, farinsirup, limesaft og alkoholfri campari med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret blodappelsin."
+ },
+ {
+  "n": "Alkoholfri Honey Deuce",
+  "c": "Alkoholfri",
+  "d": "Hindbær og lemonade. Efter Jack The Bartender.",
+  "i": [
+   "2 cl hindbærpuré",
+   "Lemonade",
+   "Isterninger",
+   "evt. melonkugler"
+  ],
+  "m": "Fyld et højt glas med is. Hæld lemonade i, til det er næsten fuldt. Hæld hindbærpuré ovenpå. Pynt med melonkugler."
+ },
+ {
+  "n": "Påskekylling",
+  "c": "Alkoholfri",
+  "d": "Ananas og honning med brus. Efter Jack The Bartender.",
+  "i": [
+   "4,5 cl ananaspuré",
+   "3 cl citronsaft",
+   "1,5 cl honningsirup",
+   "Isterninger",
+   "Sprite eller Faxe Kondi"
+  ],
+  "m": "Ryst ananaspuré, citronsaft og honningsirup med is. Si over i et glas. Top med Sprite eller Faxe Kondi."
+ },
+ {
+  "n": "Alkoholfri Campari Spritz",
+  "c": "Alkoholfri",
+  "d": "Bitter med bobler. Efter Jack The Bartender.",
+  "i": [
+   "6 cl alkoholfri campari",
+   "Alkoholfri prosecco",
+   "Danskvand",
+   "Isterninger",
+   "evt. tørret blodappelsin"
+  ],
+  "m": "Fyld et vinglas med is. Hæld alkoholfri campari i. Top med lige dele alkoholfri prosecco og danskvand. Pynt med tørret blodappelsin."
+ },
+ {
+  "n": "Alkoholfri Champagnecocktail",
+  "c": "Alkoholfri",
+  "d": "Bobler med bitter sukkerknald. Efter Jack The Bartender.",
+  "i": [
+   "Alkoholfri prosecco",
+   "1 sukkerknald",
+   "Angostura"
+  ],
+  "m": "Fyld et champagneglas næsten op med alkoholfri prosecco. Gennemblød en sukkerknald med angostura. Læg sukkerknalden i glasset."
+ },
+ {
+  "n": "Alkoholfri Whiskey Sour",
+  "c": "Alkoholfri",
+  "d": "Med æggehvide og lige dele surt og sødt. Efter Jack The Bartender.",
+  "i": [
+   "6 cl alkoholfri bourbon",
+   "Citronsaft",
+   "Sukkersirup",
+   "1 æggehvide",
+   "Isterninger",
+   "evt. cocktailbær"
+  ],
+  "m": "Ryst alkoholfri bourbon, citronsaft, sukkersirup og æggehvide med is. Brug lige meget citronsaft og sukkersirup. Hæld over i et lavt glas. Pynt med et cocktailbær."
+ },
+ {
+  "n": "Spirefrø",
+  "c": "Alkoholfri",
+  "d": "Ananas og lime, blågrøn. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Ananasjuice",
+   "Alkoholfri blue curaçao",
+   "Limesaft",
+   "Isterninger",
+   "evt. mynte"
+  ],
+  "m": "Ryst ananasjuice, alkoholfri blue curaçao og limesaft med is. Brug også 3 cl vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med mynte."
+ },
+ {
+  "n": "Ildhalen",
+  "c": "Alkoholfri",
+  "d": "Mango, ananas og ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Mangopuré",
+   "Ananasjuice",
+   "Ingefærsirup",
+   "Citronsaft",
+   "Isterninger",
+   "Ginger beer",
+   "evt. appelsinskal"
+  ],
+  "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med appelsinskal."
+ },
+ {
+  "n": "Chiliøglen",
+  "c": "Alkoholfri",
+  "d": "Passionsfrugt med styrke. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Passionsfrugtpuré",
+   "Citronsaft",
+   "1,5 tsk habanerosirup",
+   "Isterninger",
+   "Granatæble-appelsinsodavand"
+  ],
+  "m": "Ryst passionsfrugtpuré, citronsaft og habanerosirup med is. Brug også 4,5 cl hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med granatæble-appelsinsodavand."
+ },
+ {
+  "n": "Ferskendragen",
+  "c": "Alkoholfri",
+  "d": "Fersken, te og appelsin. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Ferskenpuré",
+   "Kold sort te",
+   "Citronsaft",
+   "Appelsinjuice",
+   "Isterninger",
+   "evt. chilisaltkant"
+  ],
+  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst ferskenpuré, kold sort te, citronsaft og appelsinjuice med is. Brug bourbon i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas."
+ },
+ {
+  "n": "Blå Skildpadde",
+  "c": "Alkoholfri",
+  "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri gin",
+   "Blue Curaçao sirup",
+   "Hyldeblomstsirup",
+   "Citronsaft",
+   "Isterninger",
+   "Tonic",
+   "evt. kiwi"
+  ],
+  "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med en halv kiwi."
+ },
+ {
+  "n": "Bærskildpadden",
+  "c": "Alkoholfri",
+  "d": "Blåbær, hindbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri hvid rom",
+   "Blåbærsirup",
+   "Hindbærsirup",
+   "Citronsaft",
+   "Isterninger",
+   "Candyfloss-sodavand",
+   "evt. kiwi"
+  ],
+  "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med candyfloss-sodavand. Pynt med en halv kiwi."
+ },
+ {
+  "n": "Skildpaddeshake",
+  "c": "Alkoholfri",
+  "d": "Isshake med litchi og kokos. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Blå is",
+   "Kokosvand",
+   "Litchipuré",
+   "3 stænk blommebitter",
+   "Isterninger",
+   "evt. kiwi"
+  ],
+  "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et stort glas. Pynt med kiwi."
+ },
+ {
+  "n": "Matchalarven",
+  "c": "Alkoholfri",
+  "d": "Matcha, pandan og tamarind. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Matcha",
+   "Pandansirup",
+   "Limesaft",
+   "Tamarindsirup",
+   "Isterninger",
+   "evt. appelsinskal"
+  ],
+  "m": "Ryst matcha, pandansirup, limesaft og tamarindsirup med is. Brug også rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med appelsinskal."
+ },
+ {
+  "n": "Kiwipuppen",
+  "c": "Alkoholfri",
+  "d": "Kiwi, pære og hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Kiwipuré",
+   "Hyldeblomstsirup",
+   "Limesaft",
+   "Pærejuice",
+   "2 stænk mint-bitter",
+   "Isterninger",
+   "Danskvand",
+   "evt. limeskal"
+  ],
+  "m": "Ryst kiwipuré, hyldeblomstsirup, limesaft, pærejuice og mint-bitter med is. Brug også vodka eller gin, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med danskvand. Pynt med limeskal."
+ },
+ {
+  "n": "Solbærsommerfugl",
+  "c": "Alkoholfri",
+  "d": "Litchi, solbær og viol. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Litchijuice",
+   "Solbærsirup",
+   "Limesaft",
+   "Violsirup",
+   "Isterninger",
+   "evt. hindbær og litchi"
+  ],
+  "m": "Ryst litchijuice, solbærsirup, limesaft og violsirup med is. Brug også hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med hindbær og litchi."
+ },
+ {
+  "n": "Lavendellarven",
+  "c": "Alkoholfri",
+  "d": "Brombær, lavendel og mynte. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Brombærsirup",
+   "Citronsaft",
+   "Lavendelsirup",
+   "Mynte",
+   "Lemonade med brus",
+   "Isterninger"
+  ],
+  "m": "Mos mynte let i en shaker med brombærsirup, citronsaft og lavendelsirup. Brug også vodka, gin, hvid rom eller tequila, hvis den skal have alkohol. Tilsæt is, og ryst. Si over i et koldt cocktailglas. Top med lemonade med brus."
+ },
+ {
+  "n": "Tamarindpuppen",
+  "c": "Alkoholfri",
+  "d": "Røget te med ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Røget lapsang souchong-te",
+   "Citronsaft",
+   "Tamarind",
+   "Ingefærpuré",
+   "Isterninger"
+  ],
+  "m": "Ryst røget lapsang souchong-te, citronsaft, tamarind og ingefærpuré med is. Brug scotch eller mezcal i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas."
+ },
+ {
+  "n": "Bistikket",
+  "c": "Alkoholfri",
+  "d": "Ananas, fersken og ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Ananasjuice",
+   "Ferskensirup",
+   "Citronsaft",
+   "Ingefærpuré",
+   "Isterninger",
+   "Ferskensodavand",
+   "evt. cocktailbær"
+  ],
+  "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ferskensodavand. Pynt med cocktailbær."
+ },
+ {
+  "n": "Agurkefuglen",
+  "c": "Alkoholfri",
+  "d": "Kokos, fersken og agurk. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Kokosekstrakt",
+   "Ferskensirup",
+   "Agurkesirup",
+   "Habanerosirup",
+   "Limesaft",
+   "Isterninger",
+   "evt. lavendel"
+  ],
+  "m": "Ryst kokosekstrakt, ferskensirup, agurkesirup, habanerosirup og limesaft med is. Brug også tequila, lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med lavendel."
+ },
+ {
+  "n": "Ferskenfuglen",
+  "c": "Alkoholfri",
+  "d": "Ferskente med ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Kold ferskente",
+   "Ingefærsirup",
+   "Citronsaft",
+   "Isterninger"
+  ],
+  "m": "Ryst kold ferskente, ingefærsirup og citronsaft med is. Brug også 4,5 cl ferskenvodka og 1,5 cl amaretto, hvis den skal have alkohol. Hæld over i et lavt glas."
+ },
+ {
+  "n": "Jasminfuglen",
+  "c": "Alkoholfri",
+  "d": "Blomstret med litchi og mandel. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Kold jasminte",
+   "Litchipuré",
+   "Orgeat",
+   "Limesaft",
+   "Isterninger",
+   "Litchisodavand",
+   "evt. tørret blodappelsin"
+  ],
+  "m": "Ryst kold jasminte, litchipuré, orgeat og limesaft med is. Brug lys rom eller gin i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med litchisodavand. Pynt med tørret blodappelsin."
+ },
+ {
+  "n": "Lilla Rotte",
+  "c": "Alkoholfri",
+  "d": "Viol, brombær og tranebær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Hvid tranebærjuice",
+   "Violsirup",
+   "Brombærsirup",
+   "Citronsaft",
+   "Isterninger"
+  ],
+  "m": "Ryst hvid tranebærjuice, violsirup, brombærsirup og citronsaft med is. Hæld over i et lavt glas."
+ },
+ {
+  "n": "Røgrotten",
+  "c": "Alkoholfri",
+  "d": "Røget te med dadler. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Røget lapsang souchong-te",
+   "Daddelsirup",
+   "Ingefærpuré",
+   "Citronsaft",
+   "Isterninger"
+  ],
+  "m": "Ryst røget lapsang souchong-te, daddelsirup, ingefærpuré og citronsaft med is. Brug scotch eller bourbon i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas."
+ },
+ {
+  "n": "Efterårsspurven",
+  "c": "Alkoholfri",
+  "d": "Pære, æble og karamel. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Pærejuice",
+   "Karamel-æblesirup",
+   "Citronsaft",
+   "1 stænk angostura",
+   "Isterninger",
+   "evt. æbleskal"
+  ],
+  "m": "Ryst pærejuice, karamel-æblesirup, citronsaft og angostura med is. Brug også krydret rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med æbleskal."
+ },
+ {
+  "n": "Lilla Pigge",
+  "c": "Alkoholfri",
+  "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Blå candyfloss sirup",
+   "Tranebærjuice",
+   "Hvid te",
+   "Citronsaft",
+   "Isterninger",
+   "Tonic",
+   "evt. candyfloss"
+  ],
+  "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med candyfloss."
+ },
+ {
+  "n": "Violhornet",
+  "c": "Alkoholfri",
+  "d": "Drue, viol og appelsin. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Hvid druejuice",
+   "Violsirup",
+   "Blue Curaçao sirup",
+   "Citronsaft",
+   "Isterninger",
+   "evt. blåt surt slik"
+  ],
+  "m": "Ryst hvid druejuice, violsirup, blue Curaçao sirup og citronsaft med is. Brug også 6 cl gin, tequila, rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med blåt surt slik."
+ },
+ {
+  "n": "Lilla Konge",
+  "c": "Alkoholfri",
+  "d": "Tyggegummi og jordbær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Lemonade",
+   "Tyggegummisirup",
+   "Jordbærsirup",
+   "Limesaft",
+   "Isterninger",
+   "Tonic",
+   "evt. æblestykker"
+  ],
+  "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med æblestykker."
+ },
+ {
+  "n": "Månefeen",
+  "c": "Alkoholfri",
+  "d": "Ananas og jordbær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Ananasjuice",
+   "Jordbærsirup",
+   "Citronsaft",
+   "Isterninger",
+   "evt. cocktailbær"
+  ],
+  "m": "Ryst ananasjuice, jordbærsirup og citronsaft med is. Brug også 4,5-6 cl lys spiritus, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med cocktailbær."
+ },
+ {
+  "n": "Brombærfeen",
+  "c": "Alkoholfri",
+  "d": "Hindbær, brombær og citrus. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Lemonade",
+   "Limesaft",
+   "Hindbærpuré",
+   "Brombærsirup",
+   "Isterninger",
+   "evt. brombær"
+  ],
+  "m": "Ryst lemonade, limesaft, hindbærpuré og brombærsirup med is. Brug også vodka, hvid rom, gin eller tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med brombær."
+ },
+ {
+  "n": "Blåbærnæbdyret",
+  "c": "Alkoholfri",
+  "d": "Blåbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Hvid tranebærjuice",
+   "Blå candyfloss sirup",
+   "Blåbærsirup",
+   "Citronsaft",
+   "Isterninger",
+   "Lemonade med brus",
+   "evt. appelsinskal"
+  ],
+  "m": "Ryst hvid tranebærjuice, blå candyfloss sirup, blåbærsirup og citronsaft med is. Hæld over i et lavt glas. Top med lemonade med brus. Pynt med appelsinskal."
+ },
+ {
+  "n": "Lille Grøn",
+  "c": "Alkoholfri",
+  "d": "Kiwi, hyldeblomst og brus. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Kold enebærte",
+   "Kiwipuré",
+   "Hyldeblomstsirup",
+   "Limesaft",
+   "Isterninger",
+   "Mountain Dew",
+   "evt. brombær"
+  ],
+  "m": "Ryst kold enebærte, kiwipuré, hyldeblomstsirup og limesaft med is. Brug gin eller vodka i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med Mountain Dew. Pynt med brombær."
+ },
+ {
+  "n": "Alkoholfri Dirty Martini",
+  "c": "Alkoholfri",
+  "d": "Salt og oliven. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Hvid te",
+   "Olivenlage",
+   "Selleribitter",
+   "Saltvand",
+   "Isterninger",
+   "evt. oliven"
+  ],
+  "m": "Rør hvid te, olivenlage, selleribitter og et par dråber saltvand med is. Si over i et koldt cocktailglas. Pynt med oliven."
+ },
+ {
+  "n": "Tranebærmargarita",
+  "c": "Alkoholfri",
+  "d": "Julemargarita. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri tequila",
+   "Tranebærjuice",
+   "Appelsinsirup",
+   "Limesaft",
+   "Isterninger",
+   "evt. rosmarin"
+  ],
+  "m": "Ryst alkoholfri tequila, tranebærjuice, appelsinsirup og limesaft med is. Brug almindelig tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med rosmarin."
+ },
+ {
+  "n": "Alkoholfri Gimlet",
+  "c": "Alkoholfri",
+  "d": "Gin og lime. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri gin",
+   "Sukkersirup",
+   "Limesaft",
+   "Isterninger",
+   "evt. limeskive"
+  ],
+  "m": "Ryst alkoholfri gin, sukkersirup og limesaft med is. Brug lige meget sukkersirup og limesaft. Si over i et koldt cocktailglas. Pynt med en limeskive."
+ },
+ {
+  "n": "Græskarrullen",
+  "c": "Alkoholfri",
+  "d": "Dessert med flødeost og krydderi. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Fløde",
+   "Mælk",
+   "Græskarsirup",
+   "Gurkemejesirup",
+   "Vaniljesirup",
+   "Flødeost",
+   "evt. salt",
+   "Isterninger",
+   "evt. kanelsukkerkant"
+  ],
+  "m": "Fugt kanten af glasset, og dyp den i kanelsukker. Ryst fløde, mælk, græskarsirup, gurkemejesirup, vaniljesirup, flødeost og evt. salt med is. Si over i et koldt cocktailglas."
+ },
+ {
+  "n": "Yuzu og Hylde",
+  "c": "Alkoholfri",
+  "d": "Syrlig og urtet. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri gin",
+   "Yuzumarmelade",
+   "Hyldeblomstsirup",
+   "Rosmarinsirup",
+   "Yuzujuice",
+   "Isterninger",
+   "evt. tørret citronskive"
+  ],
+  "m": "Ryst alkoholfri gin, yuzumarmelade, hyldeblomstsirup, rosmarinsirup og yuzujuice med is. Si over i et lavt glas med is. Pynt med en citronskive."
+ },
+ {
+  "n": "Alkoholfri Bramble",
+  "c": "Alkoholfri",
+  "d": "Citron og brombær over knust is. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri gin",
+   "Citronsaft",
+   "Sukkersirup",
+   "Brombærsirup",
+   "Knust is",
+   "evt. brombær"
+  ],
+  "m": "Ryst alkoholfri gin, citronsaft og sukkersirup med is. Si over i et glas med knust is. Hæld brombærsirup ovenpå. Pynt med brombær."
+ },
+ {
+  "n": "Røget Ananas",
+  "c": "Alkoholfri",
+  "d": "Tikidrink med mandel. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Røget lapsang souchong-te",
+   "Ananasjuice",
+   "Orgeat",
+   "1 stænk mandelbitter",
+   "Citronsaft",
+   "Isterninger",
+   "evt. tørret ananas"
+  ],
+  "m": "Ryst røget lapsang souchong-te, ananasjuice, orgeat, mandelbitter og citronsaft med is. Hæld over i et lavt glas. Pynt med tørret ananas."
+ },
+ {
+  "n": "Alkoholfri Margarita",
+  "c": "Alkoholfri",
+  "d": "Med appelsin og agave. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri tequila",
+   "Appelsinsirup",
+   "2 stænk orange bitter",
+   "Limesaft",
+   "evt. agavesirup",
+   "Isterninger",
+   "evt. limeskive"
+  ],
+  "m": "Ryst alkoholfri tequila, appelsinsirup, orange bitter, limesaft og evt. agavesirup med is. Hæld over i et lavt glas. Pynt med en limeskive."
+ },
+ {
+  "n": "Alkoholfri Pornstar Martini",
+  "c": "Alkoholfri",
+  "d": "Passionsfrugt og vanilje. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "2 cl vaniljesirup",
+   "Passionsfrugtpuré",
+   "Passionsfrugtjuice",
+   "Limesaft",
+   "Isterninger"
+  ],
+  "m": "Ryst vaniljesirup, passionsfrugtpuré, passionsfrugtjuice og limesaft med is. Si over i et koldt cocktailglas."
+ },
+ {
+  "n": "Alkoholfri Bellini",
+  "c": "Alkoholfri",
+  "d": "Fersken og bobler. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Ferskenpuré",
+   "Alkoholfri prosecco"
+  ],
+  "m": "Kom ferskenpuré i et champagneglas. Top med alkoholfri prosecco. Rør forsigtigt fra bunden."
+ },
+ {
+  "n": "Alkoholfri Brandy Alexander",
+  "c": "Alkoholfri",
+  "d": "Chokolade og kirsebær med fløde. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri brandy",
+   "Chokoladesauce",
+   "Vand",
+   "Chokoladebitter",
+   "Fløde",
+   "Isterninger",
+   "evt. muskatnød"
+  ],
+  "m": "Ryst alkoholfri brandy, chokoladesauce, lidt vand og chokoladebitter med is. Si over i et koldt cocktailglas. Hæld fløde langsomt ovenpå. Drys med muskatnød."
+ },
+ {
+  "n": "Mojito uden rom",
+  "c": "Alkoholfri",
+  "d": "Mynte, lime og ananas. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Limesaft",
+   "Mynte",
+   "Hvid te",
+   "Falernum-sirup",
+   "Ananaspuré",
+   "Angostura",
+   "Sukkersirup",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Mos mynte let med limesaft i et glas. Tilsæt hvid te, falernum-sirup, ananaspuré, angostura og sukkersirup. Fyld op med is. Top med danskvand, og rør."
+ },
+ {
+  "n": "Pærespritz",
+  "c": "Alkoholfri",
+  "d": "Pære, ingefær og bobler. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "1 spsk pæremarmelade",
+   "Hyldeblomstsirup",
+   "Ingefærpuré",
+   "Yuzujuice eller citronsaft",
+   "Alkoholfri prosecco",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Ryst pæremarmelade, hyldeblomstsirup, ingefærpuré og yuzujuice med is. Si over i et vinglas. Top med alkoholfri prosecco og danskvand."
+ },
+ {
+  "n": "Karameløl uden alkohol",
+  "c": "Alkoholfri",
+  "d": "Varm efterårssmag med flødetop. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Karamelsirup",
+   "Vaniljesodavand",
+   "Fløde",
+   "Karamelsauce",
+   "evt. muskatnød"
+  ],
+  "m": "Hæld karamelsirup i et ølkrus. Fyld næsten op med vaniljesodavand. Pisk fløde let med karamelsauce. Hæld fløden langsomt ovenpå over en ske. Drys med muskatnød."
+ },
+ {
+  "n": "Alkoholfri Sex on the Beach",
+  "c": "Alkoholfri",
+  "d": "Tranebær, appelsin og fersken. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Tranebærjuice",
+   "Appelsinjuice",
+   "Ferskensirup",
+   "Isterninger"
+  ],
+  "m": "Ryst tranebærjuice, appelsinjuice og ferskensirup med is. Brug lige meget tranebærjuice og appelsinjuice. Si over i et højt glas med is."
+ },
+ {
+  "n": "Alkoholfri Manhattan",
+  "c": "Alkoholfri",
+  "d": "Bourbon og rødvin uden alkohol. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri bourbon",
+   "Alkoholfri rødvin",
+   "Sukkersirup",
+   "2 stænk angostura",
+   "1 stænk kirsebærbitter",
+   "Isterninger",
+   "evt. cocktailbær"
+  ],
+  "m": "Rør alkoholfri bourbon, alkoholfri rødvin, sukkersirup, angostura og kirsebærbitter med is. Si over i et koldt cocktailglas. Pynt med et cocktailbær."
+ },
+ {
+  "n": "Alkoholfri Old Fashioned",
+  "c": "Alkoholfri",
+  "d": "Bourbon uden alkohol og sort te. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri bourbon",
+   "Røget sort te",
+   "Angostura",
+   "Sukkersirup",
+   "Isterninger",
+   "evt. appelsinskal"
+  ],
+  "m": "Rør alkoholfri bourbon, røget sort te, angostura og sukkersirup med is. Si over i et lavt glas med is. Pynt med appelsinskal."
+ },
+ {
+  "n": "Alkoholfri Jungle Bird",
+  "c": "Alkoholfri",
+  "d": "Bitter, sød og tropisk. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri krydret rom",
+   "Alkoholfri campari",
+   "Ananasjuice",
+   "Figensirup",
+   "Limesaft",
+   "Isterninger",
+   "evt. tørret blodappelsin"
+  ],
+  "m": "Ryst alkoholfri krydret rom, alkoholfri campari, ananasjuice, figensirup og limesaft med is. Hæld over i et lavt glas. Pynt med tørret blodappelsin."
+ },
+ {
+  "n": "Mango Mezcal",
+  "c": "Alkoholfri",
+  "d": "Mango, ingefær og lime. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri mezcal",
+   "Mangopuré",
+   "Agavesirup",
+   "Ingefær",
+   "Limesaft",
+   "Isterninger",
+   "Mangosodavand",
+   "evt. chilisaltkant"
+  ],
+  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst alkoholfri mezcal, mangopuré, agavesirup, ingefær og limesaft med is. Brug almindelig mezcal, hvis den skal have alkohol. Si over i et lavt glas med is. Top med mangosodavand."
+ },
+ {
+  "n": "Tiramisudrink",
+  "c": "Alkoholfri",
+  "d": "Kaffe nederst og mascarpone på toppen. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Espresso",
+   "Espressosirup",
+   "Alkoholfri krydret rom",
+   "Chokoladesirup",
+   "2 stænk kakaobitter",
+   "1 stænk valnøddebitter",
+   "Kaffefløde",
+   "Mascarpone",
+   "Vaniljesirup",
+   "Isterninger",
+   "evt. kakaopulver"
+  ],
+  "m": "Pisk kaffefløde, mascarpone og vaniljesirup sammen. Ryst espresso, espressosirup, alkoholfri krydret rom, chokoladesirup, kakaobitter og valnøddebitter med is. Si over i et koldt cocktailglas. Hæld flødeblandingen langsomt ovenpå. Drys med kakaopulver."
+ },
+ {
+  "n": "Vandmelonmojito",
+  "c": "Alkoholfri",
+  "d": "Vandmelon, mynte og lime. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Mynte",
+   "Limesaft",
+   "Vandmelonsirup",
+   "Alkoholfri tequila",
+   "Danskvand",
+   "Isterninger"
+  ],
+  "m": "Mos mynte let med limesaft i et glas. Tilsæt lige meget vandmelonsirup og alkoholfri tequila. Brug 6 cl tequila eller hvid rom, hvis den skal have alkohol. Fyld op med is. Top med danskvand, og rør."
+ },
+ {
+  "n": "Regnbuen",
+  "c": "Alkoholfri",
+  "d": "Fire farvede lag. Sød. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Jordbærpuré",
+   "Ananasjuice",
+   "Ananaspuré",
+   "Grøn æblesirup",
+   "Candyfloss-sodavand"
+  ],
+  "m": "Kom jordbærpuré i bunden af et højt glas. Bland ananasjuice og ananaspuré, og hæld det langsomt ovenpå over en ske. Hæld grøn æblesirup langsomt ovenpå. Slut med candyfloss-sodavand."
+ },
+ {
+  "n": "Blåbær og Rosmarin",
+  "c": "Alkoholfri",
+  "d": "Blåbær med urter og brus. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Alkoholfri gin",
+   "Blåbær",
+   "Blåbærsirup",
+   "Citronsaft",
+   "Hyldeblomstsirup",
+   "Rosmarinsirup",
+   "Isterninger",
+   "Danskvand",
+   "Tonic"
+  ],
+  "m": "Ryst alkoholfri gin, blåbær, blåbærsirup, citronsaft, hyldeblomstsirup og rosmarinsirup med is. Si over i et højt glas med is. Top med danskvand og tonic."
+ },
+ {
+  "n": "Efterårsingefær",
+  "c": "Alkoholfri",
+  "d": "Røget te, æble og ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Røget lapsang souchong-te",
+   "Æble-krydderisirup",
+   "Ingefærpuré",
+   "Citronsaft",
+   "2 stænk angostura",
+   "Isterninger",
+   "evt. tørret citronskive"
+  ],
+  "m": "Ryst røget lapsang souchong-te, æble-krydderisirup, ingefærpuré, citronsaft og angostura med is. Brug også 4,5-6 cl whisky, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med en citronskive."
+ },
+ {
+  "n": "Alkoholfri Syllabub",
+  "c": "Alkoholfri",
+  "d": "Gammel engelsk flødedessert. Jack The Bartender oplyser ikke mål, så smag til.",
+  "i": [
+   "Fløde",
+   "Flormelis",
+   "3 cl citronsaft",
+   "3 cl appelsinjuice",
+   "Alkoholfri moscato",
+   "evt. citronskal",
+   "evt. orangeblomstvand",
+   "evt. muskatnød"
+  ],
+  "m": "Pisk fløde og flormelis let. Tilsæt citronsaft, appelsinjuice, alkoholfri moscato, citronskal og orangeblomstvand. Pisk det sammen. Hæld op i et glas. Drys med muskatnød."
  }
 ]
