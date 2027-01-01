@@ -81,7 +81,7 @@ Fotograf og licens står herunder. Billederne er ændret (beskåret og skaleret 
 | Arnold Palmer | [My new obsession the arnold palmer!!! (5184944881).jpg](https://commons.wikimedia.org/wiki/File:My_new_obsession_the_arnold_palmer!!!_%285184944881%29.jpg) | irina slutsky from san francisco, USA | CC BY 2.0 |
 | Baby Guinness | [Baby Guinness.jpg](https://commons.wikimedia.org/wiki/File:Baby_Guinness.jpg) | Brian Child | CC BY-SA 2.0 |
 | Bacardi Cocktail | [Bacardi cocktail.jpg](https://commons.wikimedia.org/wiki/File:Bacardi_cocktail.jpg) | Luigi Manzo | CC BY 3.0 |
-| Baileys Kaffe | [Irish coffee at Emerils.jpg](https://commons.wikimedia.org/wiki/File:Irish_coffee_at_Emerils.jpg) | Coastie Wife 2008 | CC BY 2.0 |
+| Baileys-kaffe | [Irish coffee at Emerils.jpg](https://commons.wikimedia.org/wiki/File:Irish_coffee_at_Emerils.jpg) | Coastie Wife 2008 | CC BY 2.0 |
 | Baileys på is | [Baileys and ice 01.jpg](https://commons.wikimedia.org/wiki/File:Baileys_and_ice_01.jpg) | Alessio Sbarbaro User_talk:Yoggysot | GFDL / CC BY-SA 3.0 |
 | Bee's Knees | [Bee's Knees.jpg](https://commons.wikimedia.org/wiki/File:Bee's_Knees.jpg) | Will Shenton | CC BY-SA 3.0 |
 | Between the Sheets | [Between The Sheets Cocktail.jpg](https://commons.wikimedia.org/wiki/File:Between_The_Sheets_Cocktail.jpg) | Zach | CC BY-SA 4.0 |
@@ -115,21 +115,21 @@ Fotograf og licens står herunder. Billederne er ændret (beskåret og skaleret 
 | Grenadine Sunrise | [Tequila Sunrise 2013.JPG](https://commons.wikimedia.org/wiki/File:Tequila_Sunrise_2013.JPG) | stavros1 | CC BY 3.0 |
 | Hanky Panky | [Hanky Panky cocktail.jpg](https://commons.wikimedia.org/wiki/File:Hanky_Panky_cocktail.jpg) | Tim Sackton from Somerville, MA | CC BY-SA 2.0 |
 | Hemingway Daiquiri | [Hemingway Daiquiri.jpg](https://commons.wikimedia.org/wiki/File:Hemingway_Daiquiri.jpg) | Achim Schleuning (E-Mail: comander02_de@yahoo.de) | CC BY-SA 3.0 de |
-| Hindbær Lemonade | [Raspberry lemonade on a wooden table. Iced summer drink. (43108065435).jpg](https://commons.wikimedia.org/wiki/File:Raspberry_lemonade_on_a_wooden_table._Iced_summer_drink._%2843108065435%29.jpg) | Artem Beliaikin from Moscow, Russia | CC0 |
+| Hindbærlemonade | [Raspberry lemonade on a wooden table. Iced summer drink. (43108065435).jpg](https://commons.wikimedia.org/wiki/File:Raspberry_lemonade_on_a_wooden_table._Iced_summer_drink._%2843108065435%29.jpg) | Artem Beliaikin from Moscow, Russia | CC0 |
 | Hjemmelavet Lemonade | [Homemade lemonade at restaurant Visums, Riga.jpg](https://commons.wikimedia.org/wiki/File:Homemade_lemonade_at_restaurant_Visums,_Riga.jpg) | JIP | CC BY-SA 4.0 / GFDL |
 | Hot Buttered Rum | [Hot buttered rum.jpg](https://commons.wikimedia.org/wiki/File:Hot_buttered_rum.jpg) | urban.houstonian | CC BY 2.0 |
 | Hugo | [15-09-26-RalfR-WLC-0059.jpg](https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0059.jpg) | © Ralf Roletschek Ralf Roletschek (1963–) | FAL / CC BY-SA 3.0 |
 | Hurricane | [Hurricane at Pat O'Brien's.JPG](https://commons.wikimedia.org/wiki/File:Hurricane_at_Pat_O'Brien's.JPG) | NOLAskip | CC BY-SA 3.0 |
 | Hvid Sangria | [White Sangria at the Marina de Alvor (36512202173).jpg](https://commons.wikimedia.org/wiki/File:White_Sangria_at_the_Marina_de_Alvor_%2836512202173%29.jpg) | Eduard Marmet | CC BY-SA 2.0 |
 | Hvidvinsspritzer | [White wine spritzer.jpg](https://commons.wikimedia.org/wiki/File:White_wine_spritzer.jpg) | André Hofmeister | CC BY-SA 2.0 |
-| Ingefær Mule | [Sielu Mocktail - Alma, Lisbon (52740512504).jpg](https://commons.wikimedia.org/wiki/File:Sielu_Mocktail_-_Alma,_Lisbon_%2852740512504%29.jpg) | Haydn Blackey from Cardiff, Wales | CC BY-SA 2.0 |
+| Ingefærmule | [Sielu Mocktail - Alma, Lisbon (52740512504).jpg](https://commons.wikimedia.org/wiki/File:Sielu_Mocktail_-_Alma,_Lisbon_%2852740512504%29.jpg) | Haydn Blackey from Cardiff, Wales | CC BY-SA 2.0 |
 | Iskaffe | [Iced Ipoh White Coffee.jpg](https://commons.wikimedia.org/wiki/File:Iced_Ipoh_White_Coffee.jpg) | KtMystic | CC BY-SA 4.0 |
 | Jack & Cola | [Jack & Coke at Encounter Restaurant & Bar at Los Angeles International Airport (11300470795).jpg](https://commons.wikimedia.org/wiki/File:Jack_&_Coke_at_Encounter_Restaurant_&_Bar_at_Los_Angeles_International_Airport_%2811300470795%29.jpg) | Sam Howzit | CC BY 2.0 |
 | Jordbærmilkshake | [Strawberry milk shake (cropped).jpg](https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_%28cropped%29.jpg) | Renee Comet (Photographer) | Public domain |
 | Jungle Bird | [Jungle Bird.jpg](https://commons.wikimedia.org/wiki/File:Jungle_Bird.jpg) | Atlantis Tiki Bar | CC BY-SA 4.0 |
 | Jägerbomb | [Jagerbomb.jpg](https://commons.wikimedia.org/wiki/File:Jagerbomb.jpg) | ScottMacGregor1985 at English Wikipedia | Public domain |
 | Kamikaze Shot | [Shot Kamikaze.jpg](https://commons.wikimedia.org/wiki/File:Shot_Kamikaze.jpg) | pandrinkowiec | CC BY-SA 4.0 |
-| Kokos Mojito | [Coconut lime mojito (29951677011).jpg](https://commons.wikimedia.org/wiki/File:Coconut_lime_mojito_%2829951677011%29.jpg) | Lauren Topor from Phoenix | CC BY 2.0 |
+| Kokosmojito | [Coconut lime mojito (29951677011).jpg](https://commons.wikimedia.org/wiki/File:Coconut_lime_mojito_%2829951677011%29.jpg) | Lauren Topor from Phoenix | CC BY 2.0 |
 | Mango Lassi Mocktail | [Lassi de mango.JPG](https://commons.wikimedia.org/wiki/File:Lassi_de_mango.JPG) | ProtoplasmaKid | CC BY-SA 4.0 |
 | Martinez | [Martinez Cocktail.jpg](https://commons.wikimedia.org/wiki/File:Martinez_Cocktail.jpg) | Will Shenton | CC BY-SA 3.0 |
 | Midori Sour | [Midori Sour (3804267959).jpg](https://commons.wikimedia.org/wiki/File:Midori_Sour_%283804267959%29.jpg) | Shoshanah | CC BY 2.0 |
@@ -167,10 +167,10 @@ Fotograf og licens står herunder. Billederne er ændret (beskåret og skaleret 
 | Tommy's Margarita | [TommysMargarita.jpg](https://commons.wikimedia.org/wiki/File:TommysMargarita.jpg) | Rick Audet | CC BY 2.0 |
 | Toronto | [The Toronto Cocktail (13570423424).jpg](https://commons.wikimedia.org/wiki/File:The_Toronto_Cocktail_%2813570423424%29.jpg) | Farther Along | CC BY 2.0 |
 | Trinidad Sour | [VTR - Trinidad Sour (18045674468).jpg](https://commons.wikimedia.org/wiki/File:VTR_-_Trinidad_Sour_%2818045674468%29.jpg) | Edsel Little | CC BY-SA 2.0 |
-| Tropisk Punch | [Pineapple Gin Punch - Aberdeen Seafood, Brighton 2026-07-19.jpg](https://commons.wikimedia.org/wiki/File:Pineapple_Gin_Punch_-_Aberdeen_Seafood,_Brighton_2026-07-19.jpg) | Andy Li | CC0 |
-| Vandmelon Margarita | [Watermelon Margarita or Mojito (14888830500).jpg](https://commons.wikimedia.org/wiki/File:Watermelon_Margarita_or_Mojito_%2814888830500%29.jpg) | Personal Creations | CC BY 2.0 |
+| Tropisk punch | [Pineapple Gin Punch - Aberdeen Seafood, Brighton 2026-07-19.jpg](https://commons.wikimedia.org/wiki/File:Pineapple_Gin_Punch_-_Aberdeen_Seafood,_Brighton_2026-07-19.jpg) | Andy Li | CC0 |
+| Vandmelonmargarita | [Watermelon Margarita or Mojito (14888830500).jpg](https://commons.wikimedia.org/wiki/File:Watermelon_Margarita_or_Mojito_%2814888830500%29.jpg) | Personal Creations | CC BY 2.0 |
 | Vieux Carré | [Vieux Carre Cocktail.jpg](https://commons.wikimedia.org/wiki/File:Vieux_Carre_Cocktail.jpg) | Adrian Scottow | CC BY-SA 2.0 |
 | Virgin Mary | [Bloody Mary Coctail with celery stalk - Evan Swigart.jpg](https://commons.wikimedia.org/wiki/File:Bloody_Mary_Coctail_with_celery_stalk_-_Evan_Swigart.jpg) | Evan Swigart from Chicago, USA | CC BY 2.0 |
 | Ward Eight | [Ward 8 cocktail.jpg](https://commons.wikimedia.org/wiki/File:Ward_8_cocktail.jpg) | CApitol3 (talk)Jim Hood | CC BY-SA 3.0 |
 | Woo Woo | [Woo Woo.jpg](https://commons.wikimedia.org/wiki/File:Woo_Woo.jpg) | Stuart Webster from Southampton, England | CC BY 2.0 |
-| Æble Fizz | [Grape Spritzer "Mocktail" (20160909-AMS-LSC-9001).jpg](https://commons.wikimedia.org/wiki/File:Grape_Spritzer_"Mocktail"_%2820160909-AMS-LSC-9001%29.jpg) | USDAgov | Public domain |
+| Æblefizz | [Grape Spritzer "Mocktail" (20160909-AMS-LSC-9001).jpg](https://commons.wikimedia.org/wiki/File:Grape_Spritzer_"Mocktail"_%2820160909-AMS-LSC-9001%29.jpg) | USDAgov | Public domain |

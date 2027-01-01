@@ -141,7 +141,7 @@
   "n": "Gin & Tonic",
   "c": "Gin",
   "i": [
-   "4 cl Harlegin Premium gin",
+   "4 cl Harlegin Premium Gin",
    "Tonic",
    "Agurk eller rosmarin"
   ],
@@ -189,9 +189,9 @@
   "n": "Negroni",
   "c": "Gin",
   "i": [
-   "4 cl Harlegin Premium gin",
-   "4 cl Campari",
-   "4 cl rød Vermouth",
+   "4 cl Harlegin Premium Gin",
+   "4 cl campari",
+   "4 cl rød vermouth",
    "Appelsinskal"
   ],
   "m": "Rør ingredienserne med is. Pres til sidst en appelsinskal i drinken.",
@@ -216,7 +216,7 @@
    "4 cl gin",
    "2 cl BARMIX Rhubarb Sirup",
    "Saft fra ½ lime",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Hæld gin, rabarbersirup og saften fra en halv lime i et glas og rør. Tilsæt isterninger og top op med lemon soda.",
   "g": "billeder/rhubarb-gin-hass.jpg"
@@ -241,7 +241,7 @@
    "4 cl gin",
    "2 cl BARMIX Strawberry Sirup",
    "Saft fra ½ lime",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Hæld gin, jordbærsirup og limesaft i et glas. Tilsæt isterninger og top op med lemon soda.",
   "g": "billeder/strawberry-gin-hass.jpg"
@@ -274,7 +274,7 @@
   "i": [
    "4 cl vodka",
    "2 cl BARMIX Blue Curaçao Sirup",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Bland vodka og curaçao med isterninger og top op med lemon soda. Pynt med citron.",
   "g": "billeder/blue-lagoon.jpg"
@@ -389,7 +389,7 @@
    "4 cl vodka",
    "2 cl BARMIX Strawberry Sirup",
    "Saft fra ½ citron",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Hæld vodka, jordbærsirup og citronsaft over isterninger. Juster efter smag med lemon soda.",
   "g": "billeder/pink-velvet.jpg"
@@ -464,7 +464,7 @@
    "2 cl CUBA Strawberry",
    "6 cl appelsinjuice",
    "4 cl Sprite",
-   "2 tsk. flødeskum"
+   "2 tsk flødeskum"
   ],
   "m": "Hæld CUBA Strawberry, appelsinjuice og flødeskum i en shaker med knust is. Shake og hæld over i et glas. Fyld op med Sprite, og drinken bliver skummende.",
   "g": "billeder/solero.jpg"
@@ -800,7 +800,7 @@
   "c": "Likør",
   "i": [
    "4 cl Råstoff Strawberry-Rhubarb",
-   "Appelsin sodavand",
+   "Appelsinsodavand",
    "Friskpresset lime"
   ],
   "m": "Hæld Råstoff Strawberry-Rhubarb over is, pres lime i og top op med appelsin sodavand.",
@@ -931,7 +931,7 @@
   "i": [
    "4 cl Råstoff Strawberry-Rhubarb",
    "1 cl limesaft",
-   "Rabarber sodavand"
+   "Rabarbersodavand"
   ],
   "m": "Hæld Råstoff Strawberry-Rhubarb og limesaft over is og top op med rabarber sodavand.",
   "g": "billeder/rhubarbie.jpg"
@@ -942,7 +942,7 @@
   "i": [
    "4 cl Råstoff Apple-Vanilla",
    "1 cl citronsaft",
-   "Rabarber sodavand"
+   "Rabarbersodavand"
   ],
   "m": "Hæld Råstoff Apple-Vanilla og citronsaft over is og top op med rabarber sodavand.",
   "g": "billeder/sommerdroem.jpg"
@@ -977,7 +977,7 @@
   "i": [
    "2 cl Råstoff Pure Liquorice",
    "2 cl Råstoff Strawberry-Rhubarb",
-   "Appelsin sodavand"
+   "Appelsinsodavand"
   ],
   "m": "Hæld Råstoff over is og top op med appelsin sodavand.",
   "g": "billeder/vampire.jpg"
@@ -1118,7 +1118,7 @@
   "n": "Choco Dream",
   "c": "Kaffe & dessert",
   "i": [
-   "2 cl CUBA Caramel, Råstoff Salty Caramel eller Pure Shots La",
+   "2 cl CUBA Caramel, Råstoff Salty Caramel eller Pure Shots Lakrids",
    "Varm kakaomælk",
    "Flødeskum eller skumfiduser"
   ],
@@ -1210,8 +1210,8 @@
    "2 cl CUBA Caramel",
    "Mælk",
    "6 cl stærk kaffe",
-   "2 spsk. mascarpone",
-   "2 tsk. karamelsauce",
+   "2 spsk mascarpone",
+   "2 tsk karamelsauce",
    "4 cl mælk"
   ],
   "m": "Top med creme piskeflødet af mascarpone, karamelsauce og mælk.",
@@ -1256,7 +1256,7 @@
    "2 cl BARMIX Rhubarb Sirup",
    "2 cl BARMIX Strawberry Sirup",
    "1 cl BARMIX Lime Sirup",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Hæld alle tre sirupper i et glas over is og top op med lemon soda. For mere friskhed, tilsæt lidt frisk limesaft.",
   "g": "billeder/virgin-astronaut.jpg"
@@ -1267,7 +1267,7 @@
   "i": [
    "2 cl BARMIX Mango Sirup",
    "Saft fra ½ lime",
-   "Lemon soda"
+   "Lemon sodavand"
   ],
   "m": "Hæld mangosirup og saften fra en halv lime i et glas og rør. Tilsæt isterninger og top op med lemon soda. Pynt med frisk mango.",
   "g": "billeder/virgin-mango-hass.jpg"
@@ -1313,7 +1313,7 @@
   "i": [
    "6 cl bourbon",
    "1 sukkerknald",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Appelsinskræl"
   ],
   "m": "Læg sukkerknalden i et lavt glas, dryp Angostura på, og mos den. Tilsæt bourbon og en stor isterning, og rør, til glasset er koldt. Pynt med appelsinskræl.",
@@ -1496,7 +1496,7 @@
    "4,5 cl gin",
    "4,5 cl sød vermouth",
    "0,5 cl maraschino",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op i et kølet glas. Pynt med citronskal.",
@@ -1581,7 +1581,7 @@
    "12 cl ananasjuice",
    "1,5 cl limesaft",
    "1 cl grenadine",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "Isterninger"
   ],
   "m": "Ryst alt med is og si op i et højt glas med is. Pynt med ananas og kirsebær.",
@@ -1692,7 +1692,7 @@
    "9 cl tomatjuice",
    "1,5 cl citronsaft",
    "2 stænk Worcestershire sauce",
-   "2 stænk Tabasco",
+   "2 stænk tabasco",
    "Salt og peber",
    "Isterninger"
   ],
@@ -1705,7 +1705,7 @@
   "d": "Bittersød og lyserød",
   "i": [
    "4,5 cl gin",
-   "1,5 cl Campari",
+   "1,5 cl campari",
    "1,5 cl triple sec",
    "2 cl citronsaft",
    "Isterninger"
@@ -1778,7 +1778,7 @@
    "9 cl tomatjuice",
    "1,5 cl citronsaft",
    "3 stænk Worcestershire sauce",
-   "2 stænk Tabasco",
+   "2 stænk tabasco",
    "Salt og peber",
    "Isterninger"
   ],
@@ -2078,7 +2078,7 @@
   "g": "billeder/watermelon-vodka-cooler.jpg"
  },
  {
-  "n": "Kirsebær Fizz",
+  "n": "Kirsebærfizz",
   "c": "Vodka",
   "d": "Kirsebær og danskvand",
   "i": [
@@ -2172,7 +2172,7 @@
    "2 cl limesaft",
    "1,5 cl grenadine",
    "3 cl ananasjuice",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "Knust is"
   ],
   "m": "Ryst med is og hæld over knust is i et højt glas.",
@@ -2204,7 +2204,7 @@
    "3 cl ananasjuice",
    "1,5 cl limesaft",
    "1 cl grenadine",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "Isterninger"
   ],
   "m": "Ryst med is og si over is i et højt glas.",
@@ -2290,7 +2290,7 @@
   "d": "Rom, Campari og ananas",
   "i": [
    "4,5 cl mørk rom",
-   "2 cl Campari",
+   "2 cl campari",
    "4,5 cl ananasjuice",
    "1,5 cl limesaft",
    "1,5 cl sukkersirup",
@@ -2319,7 +2319,7 @@
   "i": [
    "6 cl mørk rom",
    "0,5 cl sukkersirup",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Appelsinskal",
    "Isterninger"
   ],
@@ -2357,7 +2357,7 @@
   "g": "billeder/navy-grog.jpg"
  },
  {
-  "n": "Kokos Mojito",
+  "n": "Kokosmojito",
   "c": "Rom",
   "d": "Mojito med kokosrom",
   "i": [
@@ -2407,7 +2407,7 @@
    "2 cl ananasjuice",
    "2 cl appelsinjuice",
    "1 cl sukkersirup",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Knust is"
   ],
   "m": "Rør det hele med knust is i et højt glas, til glasset dugger.",
@@ -2668,7 +2668,7 @@
    "4,5 cl tequila",
    "1,5 cl mezcal",
    "0,5 cl agavesirup",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Appelsinskal",
    "Isterninger"
   ],
@@ -2681,7 +2681,7 @@
   "d": "Negroni med røg",
   "i": [
    "3 cl mezcal",
-   "3 cl Campari",
+   "3 cl campari",
    "3 cl sød vermouth",
    "Appelsinskive",
    "Isterninger"
@@ -2690,7 +2690,7 @@
   "g": "billeder/mezcal-negroni.jpg"
  },
  {
-  "n": "Vandmelon Margarita",
+  "n": "Vandmelonmargarita",
   "c": "Tequila",
   "d": "Sommer i et glas",
   "i": [
@@ -2726,7 +2726,7 @@
    "9 cl tomatjuice",
    "1,5 cl limesaft",
    "2 stænk Worcestershire sauce",
-   "2 stænk Tabasco",
+   "2 stænk tabasco",
    "Salt og peber",
    "Isterninger"
   ],
@@ -2752,9 +2752,9 @@
   "c": "Whisky",
   "d": "Rug, sød vermouth og bitter",
   "i": [
-   "5 cl rugwhiskey",
+   "5 cl rugwhisky",
    "2 cl sød vermouth",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Cocktailbær",
    "Isterninger"
   ],
@@ -2767,7 +2767,7 @@
   "d": "Negroni med bourbon",
   "i": [
    "4,5 cl bourbon",
-   "3 cl Campari",
+   "3 cl campari",
    "3 cl sød vermouth",
    "Isterninger"
   ],
@@ -2821,7 +2821,7 @@
   "i": [
    "5 cl skotsk whisky",
    "2,5 cl sød vermouth",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op i et kølet glas.",
@@ -2832,7 +2832,7 @@
   "c": "Whisky",
   "d": "Rug, absint og Peychaud's",
   "i": [
-   "5 cl rugwhiskey",
+   "5 cl rugwhisky",
    "0,5 cl sukkersirup",
    "3 stænk Peychaud's bitter",
    "1 stænk absint",
@@ -3006,7 +3006,7 @@
   "c": "Whisky",
   "d": "Rug, citrus og grenadine",
   "i": [
-   "5 cl rugwhiskey",
+   "5 cl rugwhisky",
    "1,5 cl citronsaft",
    "1,5 cl appelsinjuice",
    "1 cl grenadine",
@@ -3077,11 +3077,11 @@
   "c": "Cognac & brandy",
   "d": "Rug, cognac og Bénédictine",
   "i": [
-   "2,25 cl rugwhiskey",
+   "2,25 cl rugwhisky",
    "2,25 cl cognac",
    "2,25 cl sød vermouth",
    "0,5 cl Bénédictine",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si over is.",
@@ -3146,7 +3146,7 @@
   "i": [
    "6 cl cognac",
    "1,5 cl orgeat",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op.",
@@ -3188,7 +3188,7 @@
    "3 cl limesaft",
    "2 cl sukkersirup",
    "1 æggehvide",
-   "3 dråber Angostura",
+   "3 dråber angostura",
    "Isterninger"
   ],
   "m": "Ryst først uden is, så med is, og si op. Dryp bitter på skummet.",
@@ -3202,7 +3202,7 @@
    "4,5 cl cognac",
    "3 cl sød vermouth",
    "0,5 cl sukkersirup",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op i et kølet glas.",
@@ -3213,7 +3213,7 @@
   "c": "Spritz",
   "d": "Mere bitter end Aperol",
   "i": [
-   "4 cl Campari",
+   "4 cl campari",
    "9 cl prosecco",
    "3 cl danskvand",
    "Appelsinskive",
@@ -3313,7 +3313,7 @@
   "c": "Spritz",
   "d": "Campari og vermouth med bobler",
   "i": [
-   "3 cl Campari",
+   "3 cl campari",
    "3 cl sød vermouth",
    "6 cl danskvand",
    "Appelsinskive",
@@ -3327,7 +3327,7 @@
   "c": "Spritz",
   "d": "Negroni med prosecco i stedet for gin",
   "i": [
-   "3 cl Campari",
+   "3 cl campari",
    "3 cl sød vermouth",
    "6 cl prosecco",
    "Appelsinskive",
@@ -3423,7 +3423,7 @@
   "g": "billeder/hvidvinsspritzer.jpg"
  },
  {
-  "n": "Rabarber Spritz",
+  "n": "Rabarberspritz",
   "c": "Spritz",
   "d": "Rabarber og bobler",
   "i": [
@@ -3650,7 +3650,7 @@
   "g": "billeder/pimm-s-cup.jpg"
  },
  {
-  "n": "Kahlúa Mælk",
+  "n": "Kahlúa med mælk",
   "c": "Kaffe & dessert",
   "d": "Kaffelikør og mælk",
   "i": [
@@ -3698,7 +3698,7 @@
   "g": "billeder/gammel-dansk-og-tonic.jpg"
  },
  {
-  "n": "Hindbær Fizz",
+  "n": "Hindbærfizz",
   "c": "Likør",
   "d": "Hindbær og bobler",
   "i": [
@@ -3742,7 +3742,7 @@
   "c": "Likør",
   "d": "Campari og appelsinjuice",
   "i": [
-   "4 cl Campari",
+   "4 cl campari",
    "12 cl appelsinjuice",
    "Isterninger"
   ],
@@ -3874,7 +3874,7 @@
   "i": [
    "2 cl tequila",
    "2 cl tomatjuice",
-   "1 stænk Tabasco",
+   "1 stænk tabasco",
    "Salt og peber"
   ],
   "m": "Hæld tomatjuice med Tabasco i et shotglas og tequila forsigtigt ovenpå.",
@@ -3906,7 +3906,7 @@
   "g": "billeder/snyder.jpg"
  },
  {
-  "n": "Kaffe Shot",
+  "n": "Kaffeshot",
   "c": "Små Shots",
   "d": "Vodka og kaffelikør",
   "i": [
@@ -3917,7 +3917,7 @@
   "g": "billeder/kaffe-shot.jpg"
  },
  {
-  "n": "Vanilje Bomb",
+  "n": "Vaniljebombe",
   "c": "Små Shots",
   "d": "Vanilje og cola",
   "i": [
@@ -3940,7 +3940,7 @@
   "g": "billeder/carajillo.jpg"
  },
  {
-  "n": "Baileys Kaffe",
+  "n": "Baileys-kaffe",
   "c": "Kaffe & dessert",
   "d": "Kaffe med Baileys og flødeskum",
   "i": [
@@ -4020,7 +4020,7 @@
   "g": "billeder/salted-caramel-white-russian.jpg"
  },
  {
-  "n": "Varm Kakao med Rom",
+  "n": "Varm kakao med rom",
   "c": "Kaffe & dessert",
   "d": "Kakao, rom og flødeskum",
   "i": [
@@ -4088,7 +4088,7 @@
   "g": "billeder/toblerone.jpg"
  },
  {
-  "n": "Chokolade Martini",
+  "n": "Chokolademartini",
   "c": "Kaffe & dessert",
   "d": "Kakao og vodka",
   "i": [
@@ -4134,7 +4134,7 @@
    "12 cl tomatjuice",
    "1,5 cl citronsaft",
    "3 stænk Worcestershire sauce",
-   "2 stænk Tabasco",
+   "2 stænk tabasco",
    "Salt og peber",
    "Isterninger"
   ],
@@ -4155,7 +4155,7 @@
   "g": "billeder/arnold-palmer.jpg"
  },
  {
-  "n": "Hyldeblomst Fizz",
+  "n": "Hyldeblomstfizz",
   "c": "Alkoholfri",
   "d": "Hyldeblomst, citron og bobler",
   "i": [
@@ -4211,7 +4211,7 @@
   "g": "billeder/hjemmelavet-lemonade.jpg"
  },
  {
-  "n": "Jordbær Lemonade",
+  "n": "Jordbærlemonade",
   "c": "Alkoholfri",
   "d": "Lemonade med jordbær",
   "i": [
@@ -4225,7 +4225,7 @@
   "g": "billeder/jordbaer-lemonade.jpg"
  },
  {
-  "n": "Ingefær Mule",
+  "n": "Ingefærmule",
   "c": "Alkoholfri",
   "d": "Mule uden vodka",
   "i": [
@@ -4251,7 +4251,7 @@
   "g": "billeder/roy-rogers.jpg"
  },
  {
-  "n": "Agurk Tonic",
+  "n": "Agurketonic",
   "c": "Alkoholfri",
   "d": "Agurk, lime og tonic",
   "i": [
@@ -4264,7 +4264,7 @@
   "g": "billeder/agurk-tonic.jpg"
  },
  {
-  "n": "Tropisk Punch",
+  "n": "Tropisk punch",
   "c": "Alkoholfri",
   "d": "Ananas, appelsin og passion",
   "i": [
@@ -4278,7 +4278,7 @@
   "g": "billeder/tropisk-punch.jpg"
  },
  {
-  "n": "Æble Fizz",
+  "n": "Æblefizz",
   "c": "Alkoholfri",
   "d": "Æblejuice og danskvand",
   "i": [
@@ -4319,7 +4319,7 @@
   "g": "billeder/cranberry-fizz.jpg"
  },
  {
-  "n": "Hindbær Lemonade",
+  "n": "Hindbærlemonade",
   "c": "Alkoholfri",
   "d": "Hindbær og citron",
   "i": [
@@ -4523,7 +4523,7 @@
    "2 cl limesaft",
    "2 cl sukkersirup",
    "6 mynteblade",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "6 cl champagne eller prosecco",
    "Isterninger"
   ],
@@ -4553,7 +4553,7 @@
    "2,5 cl limesaft",
    "2 cl sukkersirup",
    "8 mynteblade",
-   "4 stænk Angostura",
+   "4 stænk angostura",
    "Knust is"
   ],
   "m": "Mos mynte i et højt glas, tilføj rom, lime, sirup og knust is, rør og dryp bitter ovenpå.",
@@ -4579,10 +4579,10 @@
   "c": "Whisky",
   "d": "Angostura som hovedrolle",
   "i": [
-   "4,5 cl Angostura",
+   "4,5 cl angostura",
    "3 cl orgeat",
    "2 cl citronsaft",
-   "1,5 cl rugwhiskey",
+   "1,5 cl rugwhisky",
    "Isterninger"
   ],
   "m": "Ryst med is og si op i et kølet glas.",
@@ -4593,10 +4593,10 @@
   "c": "Whisky",
   "d": "Rug, tør vermouth og maraschino",
   "i": [
-   "6 cl rugwhiskey",
+   "6 cl rugwhisky",
    "3 cl tør vermouth",
    "0,75 cl maraschino",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op.",
@@ -4607,10 +4607,10 @@
   "c": "Whisky",
   "d": "Rug med et strejf af Fernet",
   "i": [
-   "6 cl rugwhiskey",
+   "6 cl rugwhisky",
    "0,75 cl Fernet-Branca",
    "0,5 cl sukkersirup",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Rør med is og si op.",
@@ -4635,7 +4635,7 @@
   "c": "Likør",
   "d": "Campari og luftig appelsinjuice",
   "i": [
-   "4 cl Campari",
+   "4 cl campari",
    "12 cl friskpresset appelsinjuice",
    "Isterninger"
   ],
@@ -4679,7 +4679,7 @@
    "4,5 cl gin",
    "2 cl triple sec",
    "1,5 cl limesaft",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "1 stænk orange bitter",
    "Isterninger"
   ],
@@ -4709,7 +4709,7 @@
    "5 cl gin",
    "2 cl citronsaft",
    "1,5 cl orgeat",
-   "2 stænk Angostura",
+   "2 stænk angostura",
    "Isterninger"
   ],
   "m": "Ryst med is og si op.",
@@ -4761,7 +4761,7 @@
   "i": [
    "4,5 cl fino sherry",
    "4,5 cl tør vermouth",
-   "1 stænk Angostura",
+   "1 stænk angostura",
    "1 stænk orange bitter",
    "Isterninger"
   ],
@@ -4856,7 +4856,7 @@
   "c": "Gin",
   "i": [
    "7 cl gin",
-   "4 cl grand marnier",
+   "4 cl Grand Marnier",
    "1 cl citronsaft",
    "0,5 cl grenadine"
   ],
@@ -4867,9 +4867,9 @@
   "n": "ABC",
   "c": "Små Shots",
   "i": [
-   "⅓ amaretto",
-   "⅓ baileys",
-   "⅓ cognac"
+   "⅓ del amaretto",
+   "⅓ del Baileys",
+   "⅓ del cognac"
   ],
   "m": "Lag dem forsigtigt i et shotglas i den viste rækkefølge.",
   "g": "billeder/abc.jpg"
@@ -5020,7 +5020,7 @@
    "1 spsk limesaft",
    "1 tsk sukker",
    "1 æggehvide",
-   "1 mynteblade"
+   "1 mynteblad"
   ],
   "m": "Ryst det hele undtagen mynten med is, og si over i et lavt glas med is. Pynt med en mynteskud.",
   "g": "billeder/acapulco.jpg"
@@ -5111,7 +5111,7 @@
   "i": [
    "1,5 cl kaffelikør",
    "1,5 cl sambuca",
-   "1,5 cl grand marnier"
+   "1,5 cl Grand Marnier"
   ],
   "m": "Lag kaffelikør, sambuca og Grand Marnier i et shotglas i den rækkefølge.",
   "g": "billeder/b-53.jpg"
@@ -5133,7 +5133,7 @@
   "n": "Big Red",
   "c": "Små Shots",
   "i": [
-   "1,5 cl baileys",
+   "1,5 cl Baileys",
    "1,5 cl kanelsnaps"
   ],
   "m": "Hæld i et shotglas.",
@@ -5196,7 +5196,7 @@
    "4 cl overproof rom",
    "2 cl skotsk whisky",
    "3 dråber angostura",
-   "1 malurt",
+   "1 kvist malurt",
    "Isterninger"
   ],
   "m": "Fyld glasset halvt med is. Knus malurten, og læg den på isen. Hæld rom, whisky og bitter i.",
@@ -5207,7 +5207,7 @@
   "c": "Likør",
   "i": [
    "12 cl varm kakaomælk",
-   "3 cl grøn chartreuse",
+   "3 cl grøn Chartreuse",
    "3 cl kirsebærlikør"
   ],
   "m": "Bland i et varmt krus, og rør rundt.",
@@ -5276,7 +5276,7 @@
   "c": "Små Shots",
   "i": [
    "1,5 cl melonlikør",
-   "1,5 cl jägermeister",
+   "1,5 cl Jägermeister",
    "1,5 cl kanelsnaps"
   ],
   "m": "Lag forsigtigt i et shotglas.",
@@ -5286,10 +5286,10 @@
   "n": "Bubble Gum",
   "c": "Små Shots",
   "i": [
-   "¼ vodka",
-   "¼ bananlikør",
-   "¼ appelsinjuice",
-   "¼ ferskenlikør"
+   "¼ del vodka",
+   "¼ del bananlikør",
+   "¼ del appelsinjuice",
+   "¼ del ferskenlikør"
   ],
   "m": "Lag i den viste rækkefølge i et shotglas.",
   "g": "billeder/bubble-gum.jpg"
@@ -5298,7 +5298,7 @@
   "n": "Bumble Bee",
   "c": "Små Shots",
   "i": [
-   "1 cl baileys",
+   "1 cl Baileys",
    "1 cl kaffelikør",
    "1 cl sambuca"
   ],
@@ -5370,7 +5370,7 @@
   "g": "billeder/cream-soda.jpg"
  },
  {
-  "n": "Cuba Libra",
+  "n": "Cuba Libre 2",
   "c": "Rom",
   "i": [
    "4 cl mørk rom",
@@ -5393,7 +5393,7 @@
   "g": "billeder/cherry-rum.jpg"
  },
  {
-  "n": "Corn n Oil",
+  "n": "Corn 'n' Oil",
   "c": "Rom",
   "i": [
    "½ lime",
@@ -5483,7 +5483,7 @@
   "i": [
    "2 cl gin",
    "2 cl triple sec",
-   "2 cl lillet blanc",
+   "2 cl Lillet Blanc",
    "2 cl citronsaft",
    "1 stænk absint"
   ],
@@ -5625,7 +5625,7 @@
    "1,5 cl hyldeblomstlikør",
    "2 stænk angostura",
    "En knivspids peber",
-   "2 lavendel"
+   "2 kviste lavendel"
   ],
   "m": "Ryst med is, og si over i et lavt glas med en stor isterning. Pynt med lavendel.",
   "g": "billeder/duchamp-s-punch.jpg"
@@ -5648,8 +5648,8 @@
   "i": [
    "6 cl piskefløde",
    "18 cl mælk",
-   "1 kanel",
-   "1 vanilje",
+   "1 kanelstang",
+   "1 vaniljestang",
    "6 cl chokolade",
    "Flødeskum"
   ],
@@ -5681,7 +5681,7 @@
   "n": "Egg Nog #4",
   "c": "Rom",
   "i": [
-   "6 æggeblomme",
+   "6 æggeblommer",
    "0,5 dl sukker",
    "5 dl mælk",
    "1 dl hvid rom",
@@ -5689,7 +5689,7 @@
    "1 tsk vaniljeekstrakt",
    "¼ tsk salt",
    "2,5 dl piskefløde",
-   "6 æggehvide",
+   "6 æggehvider",
    "0,5 dl sukker",
    "Revet muskatnød"
   ],
@@ -5765,7 +5765,7 @@
   "n": "Frosé",
   "c": "Likør",
   "i": [
-   "75 cl rosenblade",
+   "75 cl rosévin",
    "1 dl sukker",
    "24 cl jordbær",
    "6 cl citronsaft"
@@ -5802,7 +5802,7 @@
    "6 cl vodka",
    "1 tsk honning",
    "3 figner",
-   "1 timian",
+   "1 kvist timian",
    "2 stænk angostura",
    "Top op med tonic"
   ],
@@ -5830,7 +5830,7 @@
    "2,5 dl yoghurt",
    "1 banan",
    "12 cl appelsinjuice",
-   "½ frugt",
+   "½ stykke frugt",
    "6 isterninger"
   ],
   "m": "Blend til det er glat.",
@@ -5840,7 +5840,7 @@
   "n": "Fruit Cooler",
   "c": "Alkoholfri",
   "i": [
-   "1 æblejuice",
+   "1 dåse frossen æblejuice",
    "2,5 dl jordbær",
    "2 spsk sukker",
    "1 citron",
@@ -5852,10 +5852,10 @@
   "g": "billeder/fruit-cooler.jpg"
  },
  {
-  "n": "Freddy Kruger",
+  "n": "Freddy Krueger",
   "c": "Små Shots",
   "i": [
-   "1,5 cl jägermeister",
+   "1,5 cl Jägermeister",
    "1,5 cl sambuca",
    "1,5 cl vodka"
   ],
@@ -5880,7 +5880,7 @@
   "c": "Gin",
   "i": [
    "3 cl gin",
-   "3 cl lillet blanc",
+   "3 cl Lillet Blanc",
    "3 cl sød vermouth",
    "1 appelsinskal"
   ],
@@ -5964,7 +5964,7 @@
    "3 cl kaffelikør",
    "3 cl sambuca",
    "3 cl blue curaçao",
-   "3 cl baileys"
+   "3 cl Baileys"
   ],
   "m": "Hæld sambuca og kaffelikør i et cocktailglas, og hæld baileys og blue curaçao i hvert sit shotglas ved siden af. Drik cocktailen gennem et sugerør, mens du hælder shotsene i.",
   "g": "billeder/flaming-lamborghini.jpg"
@@ -5973,8 +5973,8 @@
   "n": "Flander's Flake-Out",
   "c": "Likør",
   "i": [
-   "¼ sambuca",
-   "¾ root beer"
+   "¼ del sambuca",
+   "¾ del root beer"
   ],
   "m": "Hæld begge i et glas.",
   "g": "billeder/flander-s-flake-out.jpg"
@@ -5996,7 +5996,7 @@
   "c": "Rom",
   "i": [
    "4,5 cl hvid rom",
-   "4 ananas",
+   "4 stykker ananas",
    "1 spsk limesaft",
    "½ tsk sukker"
   ],
@@ -6038,13 +6038,13 @@
   "g": "billeder/gagliardo.jpg"
  },
  {
-  "n": "Gluehwein",
+  "n": "Glühwein",
   "c": "Spritz",
   "i": [
    "10 dl rødvin",
    "12,5 cl vand",
    "60 g sukker",
-   "1 kanel",
+   "1 kanelstang",
    "3 nelliker",
    "1 spsk citronskal"
   ],
@@ -6069,7 +6069,7 @@
   "i": [
    "6 cl gin",
    "3 cl danskvand",
-   "1 sukker",
+   "1 sukkerknald",
    "4 mynteblade",
    "1 skive appelsin",
    "1 cocktailbær"
@@ -6119,7 +6119,7 @@
    "4,5 cl gin",
    "1 tsk grenadine",
    "1 spsk flormelis",
-   "3 ananas",
+   "3 stykker ananas",
    "2 jordbær",
    "Danskvand"
   ],
@@ -6172,7 +6172,7 @@
    "3 cl triple sec",
    "3 cl ananasjuice",
    "½ tsk grenadine",
-   "1 ananas"
+   "1 stykke ananas"
   ],
   "m": "Ryst gin, triple sec, ananasjuice og grenadine med is. Hæld i et lavt glas, og pynt med ananas.",
   "g": "billeder/grass-skirt.jpg"
@@ -6204,7 +6204,7 @@
   "c": "Kaffe & dessert",
   "i": [
    "4 cl whisky",
-   "8 cl baileys",
+   "8 cl Baileys",
    "Kaffe"
   ],
   "m": "Bland whisky og baileys i et stort glas, og fyld op med kaffe.",
@@ -6222,7 +6222,7 @@
   "g": "billeder/honey-bee.jpg"
  },
  {
-  "n": "Herbal flame",
+  "n": "Herbal Flame",
   "c": "Kaffe & dessert",
   "i": [
    "20 cl kanelsnaps",
@@ -6284,7 +6284,7 @@
   "c": "Kaffe & dessert",
   "i": [
    "4 cl irsk whiskey",
-   "3 cl baileys",
+   "3 cl Baileys",
    "18 cl kaffe"
   ],
   "m": "Bland det hele i et glas.",
@@ -6326,7 +6326,7 @@
   "g": "billeder/highland-fling-cocktail.jpg"
  },
  {
-  "n": "Hot Chocolate to Die for",
+  "n": "Hot Chocolate to Die For",
   "c": "Alkoholfri",
   "i": [
    "36 cl chokolade",
@@ -6339,7 +6339,7 @@
   "g": "billeder/hot-chocolate-to-die-for.jpg"
  },
  {
-  "n": "Ipamena",
+  "n": "Ipanema",
   "c": "Alkoholfri",
   "i": [
    "Lime",
@@ -6438,7 +6438,7 @@
   "n": "Irish Curdling Cow",
   "c": "Whisky",
   "i": [
-   "2 cl baileys",
+   "2 cl Baileys",
    "2 cl bourbon",
    "2 cl vodka",
    "6 cl appelsinjuice"
@@ -6450,10 +6450,10 @@
   "n": "Jam Donut",
   "c": "Små Shots",
   "i": [
-   "2 cl baileys",
+   "2 cl Baileys",
    "1 cl hindbærlikør",
    "1 tsk sukkersirup",
-   "2 sukker"
+   "2 knivspidser sukker"
   ],
   "m": "Giv et shotglas en sukkerkant. Hæld hindbærlikør i, og lag forsigtigt baileys ovenpå.",
   "g": "billeder/jam-donut.jpg"
@@ -6462,8 +6462,8 @@
   "n": "Jitterbug",
   "c": "Gin",
   "i": [
-   "2 gin",
-   "1 vodka",
+   "9 cl gin",
+   "4,5 cl vodka",
    "3 stænk grenadine",
    "4 cl limesaft",
    "Sukker",
@@ -6537,9 +6537,9 @@
   "n": "Jamaican Coffee",
   "c": "Kaffe & dessert",
   "i": [
-   "0 rom",
-   "0 kaffe",
-   "½ vand",
+   "⅙ glas rom",
+   "⅙ glas stærk kaffe",
+   "½ glas koldt vand",
    "Flødeskum"
   ],
   "m": "Rør rom og kaffe sammen, top med flødeskum, og drys med lidt malet kaffe.",
@@ -6557,12 +6557,12 @@
   "g": "billeder/just-a-moonmint.jpg"
  },
  {
-  "n": "Jewel Of The Nile",
+  "n": "Jewel of the Nile",
   "c": "Gin",
   "i": [
    "4,5 cl gin",
-   "1,5 cl grøn chartreuse",
-   "1,5 cl gul chartreuse"
+   "1,5 cl grøn Chartreuse",
+   "1,5 cl gul Chartreuse"
   ],
   "m": "Rør alle ingredienser med is, og si over i et cocktailglas.",
   "g": "billeder/jewel-of-the-nile.jpg"
@@ -6645,7 +6645,7 @@
   "g": "billeder/kiwi-martini.jpg"
  },
  {
-  "n": "Kiss me Quick",
+  "n": "Kiss Me Quick",
   "c": "Vodka",
   "i": [
    "4 cl tranebærvodka",
@@ -6658,7 +6658,7 @@
   "g": "billeder/kiss-me-quick.jpg"
  },
  {
-  "n": "Kentucky B And B",
+  "n": "Kentucky B and B",
   "c": "Whisky",
   "i": [
    "6 cl bourbon",
@@ -6714,7 +6714,7 @@
   "g": "billeder/lemon-shot.jpg"
  },
  {
-  "n": "Long vodka",
+  "n": "Long Vodka",
   "c": "Vodka",
   "i": [
    "5 cl vodka",
@@ -6775,7 +6775,7 @@
   "g": "billeder/lassi-sweet.jpg"
  },
  {
-  "n": "Lord And Lady",
+  "n": "Lord and Lady",
   "c": "Rom",
   "i": [
    "4,5 cl mørk rom",
@@ -6933,9 +6933,9 @@
   "n": "Moranguito",
   "c": "Små Shots",
   "i": [
-   "0,5 absint",
-   "0,5 tequila",
-   "0 grenadine"
+   "2 dele absint",
+   "2 dele tequila",
+   "1 del grenadine"
   ],
   "m": "Hæld først absint, så tequila og til sidst grenadine i et shotglas.",
   "g": "billeder/moranguito.jpg"
@@ -6958,7 +6958,7 @@
    "7 dl vand",
    "2,5 dl sukker",
    "12 nelliker",
-   "2 kanel",
+   "2 kanelstænger",
    "1 citronskal",
    "75 cl rødvin",
    "0,5 dl cognac"
@@ -7010,7 +7010,7 @@
   "n": "Mojito Extra",
   "c": "Rom",
   "i": [
-   "½ mynteblade",
+   "½ håndfuld mynteblade",
    "3 cl citronsaft",
    "1 dl mørk rom",
    "1 dl danskvand",
@@ -7023,7 +7023,7 @@
   "n": "Midnight Mint",
   "c": "Likør",
   "i": [
-   "3 cl baileys",
+   "3 cl Baileys",
    "2 cl hvid crème de menthe",
    "2 cl fløde"
   ],
@@ -7045,7 +7045,7 @@
   "n": "Nutty Irishman",
   "c": "Kaffe & dessert",
   "i": [
-   "1 del baileys",
+   "1 del Baileys",
    "1 del hasselnøddelikør",
    "1 del mælk"
   ],
@@ -7071,7 +7071,7 @@
   "c": "Vodka",
   "i": [
    "6 cl citronvodka",
-   "3 cl grand marnier",
+   "3 cl Grand Marnier",
    "6 cl citronsaft",
    "3 cl danskvand"
   ],
@@ -7107,7 +7107,7 @@
   "n": "Old Pal",
   "c": "Whisky",
   "i": [
-   "6 cl rugwhiskey",
+   "6 cl rugwhisky",
    "3 cl campari",
    "3 cl tør vermouth"
   ],
@@ -7133,7 +7133,7 @@
    "12 cl appelsinjuice",
    "3 cl rom",
    "3 cl vodka",
-   "1 fløde",
+   "Fløde",
    "Isterninger"
   ],
   "m": "Hæld over is, og rør.",
@@ -7168,8 +7168,8 @@
   "i": [
    "3 cl vodka",
    "3 cl kaffelikør",
-   "3 cl baileys",
-   "2 vaniljeis",
+   "3 cl Baileys",
+   "2 scoop vaniljeis",
    "1 oreo-kiks"
   ],
   "m": "Blend vodka, kaffelikør, baileys, vaniljeis og oreo-kiks godt. Hæld i et stort koldt glas, og pynt med flødeskum og et cocktailbær.",
@@ -7180,9 +7180,9 @@
   "c": "Likør",
   "i": [
    "2 dele kaffelikør",
-   "2 dele baileys",
+   "2 dele Baileys",
    "4 dele butterscotchlikør",
-   "1 del jägermeister",
+   "1 del Jägermeister",
    "½ del kanelsnaps"
   ],
   "m": "Bland det hele. Kan drikkes som shot eller over rigeligt is.",
@@ -7221,9 +7221,9 @@
   "i": [
    "5 dl mælk",
    "12 cl chokolade",
-   "5 appelsinskal",
+   "3 stykker appelsinskal",
    "½ tsk espresso",
-   "0 tsk revet muskatnød"
+   "⅛ tsk revet muskatnød"
   ],
   "m": "Varm det hele op i en gryde under omrøring, til chokoladen er smeltet. Bring det lige i kog, og pisk det skummende.",
   "g": "billeder/orange-scented-hot-chocolate.jpg"
@@ -7275,7 +7275,7 @@
   "g": "billeder/pink-moon.jpg"
  },
  {
-  "n": "Porto flip",
+  "n": "Porto Flip",
   "c": "Cognac & brandy",
   "i": [
    "3 dele cognac",
@@ -7300,7 +7300,7 @@
   "g": "billeder/pure-passion.jpg"
  },
  {
-  "n": "Popped cherry",
+  "n": "Popped Cherry",
   "c": "Vodka",
   "i": [
    "6 cl vodka",
@@ -7349,7 +7349,7 @@
   "g": "billeder/pineapple-paloma.jpg"
  },
  {
-  "n": "Port And Starboard",
+  "n": "Port and Starboard",
   "c": "Likør",
   "i": [
    "1 spsk grenadine",
@@ -7369,7 +7369,7 @@
   "g": "billeder/port-wine-cocktail.jpg"
  },
  {
-  "n": "Pysch Vitamin Light",
+  "n": "Psych Vitamin Light",
   "c": "Alkoholfri",
   "i": [
    "1 del appelsinjuice",
@@ -7395,7 +7395,7 @@
   "n": "Pineapple Gingerale Smoothie",
   "c": "Alkoholfri",
   "i": [
-   "¼ ingefær",
+   "Et lille stykke ingefær",
    "½ ananas"
   ],
   "m": "Kom det hele i en blender, og blend det glat.",
@@ -7408,7 +7408,7 @@
    "4,5 cl mørk rom",
    "1,5 cl kaffelikør",
    "3 cl kaffefløde",
-   "0 tsk revet muskatnød"
+   "⅛ tsk revet muskatnød"
   ],
   "m": "Ryst rom, kaffelikør og fløde med is, og si over i et cocktailglas. Drys med muskatnød.",
   "g": "billeder/quentin.jpg"
@@ -7425,7 +7425,7 @@
   "g": "billeder/queen-bee.jpg"
  },
  {
-  "n": "Quick-sand",
+  "n": "Quicksand",
   "c": "Likør",
   "i": [
    "2,5 cl sort sambuca",
@@ -7472,7 +7472,7 @@
   "n": "Quarter Deck Cocktail",
   "c": "Rom",
   "i": [
-   "1½ hvid rom",
+   "4,5 cl hvid rom",
    "1 cl sherry",
    "Saft fra ½ lime"
   ],
@@ -7583,7 +7583,7 @@
   "i": [
    "6 cl gin",
    "15 cl tranebærjuice",
-   "2 grenadine"
+   "2 skvæt grenadine"
   ],
   "m": "Hæld gin og tranebærjuice i et højt glas med is. Tilsæt grenadine, og rør.",
   "g": "billeder/ruby-tuesday.jpg"
@@ -7815,7 +7815,7 @@
   "g": "billeder/sherry-flip.jpg"
  },
  {
-  "n": "Sol Y Sombra",
+  "n": "Sol y Sombra",
   "c": "Cognac & brandy",
   "i": [
    "4,5 cl cognac",
@@ -7878,7 +7878,7 @@
   "n": "Sweet Sangria",
   "c": "Spritz",
   "i": [
-   "2 rødvin",
+   "2 flasker rødvin",
    "2,5 dl sukker",
    "5 dl vand",
    "2,5 dl æble",
@@ -7920,7 +7920,7 @@
   "i": [
    "6 cl irsk whiskey",
    "3 cl sød vermouth",
-   "1,5 cl grøn chartreuse"
+   "1,5 cl grøn Chartreuse"
   ],
   "m": "Rør med is, og si over i et afkølet glas. Pres en appelsinskal over drinken.",
   "g": "billeder/tipperary.jpg"
@@ -7941,7 +7941,7 @@
   "c": "Kaffe & dessert",
   "i": [
    "1,5 cl kaffelikør",
-   "1,5 cl baileys",
+   "1,5 cl Baileys",
    "1,5 cl amaretto",
    "1,5 cl overproof rom",
    "3 cl fløde"
@@ -7964,14 +7964,14 @@
   "n": "Talos Coffee",
   "c": "Kaffe & dessert",
   "i": [
-   "3 dele grand marnier",
+   "3 dele Grand Marnier",
    "1 del kaffe"
   ],
   "m": "Hæld Grand Marnier i en kop, og fyld op med kaffe.",
   "g": "billeder/talos-coffee.jpg"
  },
  {
-  "n": "Tennesee Mud",
+  "n": "Tennessee Mud",
   "c": "Kaffe & dessert",
   "i": [
    "24 cl kaffe",
@@ -8005,7 +8005,7 @@
    "7,5 cl tonic",
    "2 både lime",
    "1 skive ingefær",
-   "1 mynteblade"
+   "1 mynteblad"
   ],
   "m": "Pres to limebåde i et stort vinglas, og tilsæt hyldeblomstsaft, gin og vermouth. Fyld med is, rør, og top med ginger ale.",
   "g": "billeder/the-laverstoke.jpg"
@@ -8295,7 +8295,7 @@
   "c": "Kaffe & dessert",
   "i": [
    "2 cl sambuca",
-   "2 cl baileys",
+   "2 cl Baileys",
    "2 cl hvid crème de menthe"
   ],
   "m": "Bland spiritussen i et krus, fyld op med sort kaffe, og top med flødeskum.",
@@ -8341,7 +8341,7 @@
   "n": "Zenmeister",
   "c": "Likør",
   "i": [
-   "1,5 cl jägermeister",
+   "1,5 cl Jägermeister",
    "1,5 cl root beer"
   ],
   "m": "Bland sammen, og nyd.",
@@ -8393,7 +8393,7 @@
   "g": "billeder/155-belmont.jpg"
  },
  {
-  "n": "110 in the shade",
+  "n": "110 in the Shade",
   "c": "Tequila",
   "i": [
    "48 cl pilsner",
@@ -8419,11 +8419,11 @@
   "g": "billeder/151-florida-bushwacker.jpg"
  },
  {
-  "n": "24k nightmare",
+  "n": "24K Nightmare",
   "c": "Små Shots",
   "i": [
    "1,5 cl kanelsnaps",
-   "1,5 cl jägermeister",
+   "1,5 cl Jägermeister",
    "1,5 cl pebermyntesnaps",
    "1,5 cl overproof rom"
   ],
@@ -8452,7 +8452,7 @@
    "1,5 cl vodka",
    "1,5 cl cola",
    "1 stænk sour mix",
-   "1 båd angostura",
+   "1 stænk angostura",
    "Citron"
   ],
   "m": "Fyld et stort glas med is og spiritus. Fyld 2/3 op med cola og resten med sour mix. Top med et stænk bitter og en citronbåd.",
@@ -8473,7 +8473,7 @@
   "c": "Vodka",
   "i": [
    "7,5 cl vaniljevodka",
-   "Et skvæt grand marnier",
+   "Et skvæt Grand Marnier",
    "Fyld op med appelsinjuice"
   ],
   "m": "Fyld et glas med knust is. Hæld vodka i, tilsæt et skvæt Grand Marnier, og fyld op med appelsinjuice.",
@@ -8518,7 +8518,7 @@
   "c": "Små Shots",
   "i": [
    "⅓ del kaffelikør",
-   "⅓ del baileys",
+   "⅓ del Baileys",
    "⅓ del hasselnøddelikør"
   ],
   "m": "Hæld kaffelikør, baileys og hasselnøddelikør i et glas uden at lagdele.",
@@ -8623,8 +8623,8 @@
   "d": "Smager som slikposen. Stærk",
   "i": [
    "2 cl Jägermeister",
-   "2 cl Passoa likør",
-   "2 cl Safari likør",
+   "2 cl Passoa",
+   "2 cl Safari",
    "2 cl Pisang Ambon",
    "2 cl vodka",
    "Faxe Kondi eller Sprite",
@@ -8696,7 +8696,7 @@
   "d": "Knaldblå og syrlig. Efter Jack The Bartender.",
   "i": [
    "6 cl hvid tranebærjuice",
-   "3 cl blue Curaçao sirup",
+   "3 cl blue Curaçao-sirup",
    "3 cl limesaft",
    "4,5 cl vodka eller tequila",
    "Isterninger"
@@ -8729,7 +8729,7 @@
    "6 cl hvid rom",
    "3 cl kokosfløde",
    "3 cl limesaft",
-   "3 cl peppermint sirup",
+   "3 cl pebermyntesirup",
    "Danskvand",
    "Isterninger"
   ],
@@ -8744,7 +8744,7 @@
    "1,5 cl yuzujuice",
    "1,5 cl limesaft",
    "1 stænk habanero-bitter",
-   "3 cl blå candyfloss sirup",
+   "3 cl blå candyfloss-sirup",
    "Ginger beer",
    "Isterninger"
   ],
@@ -8772,7 +8772,7 @@
   "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender.",
   "i": [
    "4,5 cl hindbærvodka",
-   "3 cl blå candyfloss sirup",
+   "3 cl blå candyfloss-sirup",
    "3 cl limesaft",
    "1,5 cl litchipuré",
    "Candyfloss-sodavand",
@@ -8872,7 +8872,7 @@
   "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender.",
   "i": [
    "4,5 cl æblejuice",
-   "1,5 cl blue Curaçao sirup",
+   "1,5 cl blue Curaçao-sirup",
    "2 cl citronsaft",
    "Isterninger",
    "evt. tørret ananas"
@@ -8901,7 +8901,7 @@
   "c": "Alkoholfri",
   "d": "Sød, blå og med brus. Efter Jack The Bartender.",
   "i": [
-   "3 cl blå candyfloss sirup",
+   "3 cl blå candyfloss-sirup",
    "3 cl limesaft",
    "4,5 cl lemonade",
    "Isterninger",
@@ -8934,7 +8934,7 @@
   "i": [
    "4,5 cl kold litchite",
    "2 cl litchisirup",
-   "1,5 tsk blue Curaçao sirup",
+   "1,5 tsk blue Curaçao-sirup",
    "2 cl limesaft",
    "Isterninger",
    "evt. blåt surt slik"
@@ -9099,7 +9099,7 @@
   "d": "Ananas og grønt æble med brus. Efter Jack The Bartender.",
   "i": [
    "7,5 cl ananasjuice",
-   "1,5 cl blue Curaçao sirup",
+   "1,5 cl blue Curaçao-sirup",
    "3 cl grøn æblesirup",
    "1,5 cl citronsaft",
    "Isterninger",
@@ -9273,7 +9273,7 @@
   "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til.",
   "i": [
    "Alkoholfri gin",
-   "Blue Curaçao sirup",
+   "Blue Curaçao-sirup",
    "Hyldeblomstsirup",
    "Citronsaft",
    "Isterninger",
@@ -9499,7 +9499,7 @@
   "c": "Alkoholfri",
   "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til.",
   "i": [
-   "Blå candyfloss sirup",
+   "Blå candyfloss-sirup",
    "Tranebærjuice",
    "Hvid te",
    "Citronsaft",
@@ -9517,7 +9517,7 @@
   "i": [
    "Hvid druejuice",
    "Violsirup",
-   "Blue Curaçao sirup",
+   "Blue Curaçao-sirup",
    "Citronsaft",
    "Isterninger",
    "evt. blåt surt slik"
@@ -9576,7 +9576,7 @@
   "d": "Blåbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til.",
   "i": [
    "Hvid tranebærjuice",
-   "Blå candyfloss sirup",
+   "Blå candyfloss-sirup",
    "Blåbærsirup",
    "Citronsaft",
    "Isterninger",
@@ -9994,7 +9994,7 @@
   "g": "billeder/alkoholfri-syllabub.jpg"
  },
  {
-  "n": "Marsmand Shot",
+  "n": "Marsmandshot",
   "c": "Små Shots",
   "d": "Karamel og chokolade i ét glas. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10004,10 +10004,10 @@
    "evt. chokoladedrys"
   ],
   "m": "Bland Råstoff Salty Caramel og kakaomælk i et shotglas. Slut med flødeskum. Pynt med chokoladedrys.",
-  "g": "billeder/marsmand-shot.jpg"
+  "g": "billeder/marsmandshot.jpg"
  },
  {
-  "n": "Lakridskugle Shot",
+  "n": "Lakridskugleshot",
   "c": "Små Shots",
   "d": "Smager som en chokoladeovertrukket lakridskugle. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10016,24 +10016,24 @@
    "Isterninger"
   ],
   "m": "Ryst Råstoff Pure Liquorice og kakaomælk med is. Si op i shotglas.",
-  "g": "billeder/lakridskugle-shot.jpg"
+  "g": "billeder/lakridskugleshot.jpg"
  },
  {
-  "n": "Skildpadde Shot",
+  "n": "Skildpaddeshot",
   "c": "Små Shots",
   "d": "Rom, karamel og chokoladestemning. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Salty Caramel",
-   "1 cl Rom",
+   "1 cl rom",
    "1 cl Kondenseret mælk",
    "evt. kanel",
    "Isterninger"
   ],
   "m": "Ryst Råstoff Salty Caramel, rom og kondenseret mælk med is. Si op i shotglas. Drys med kanel.",
-  "g": "billeder/skildpadde-shot.jpg"
+  "g": "billeder/skildpaddeshot.jpg"
  },
  {
-  "n": "Råstoffstang Shot",
+  "n": "Råstoffstangshot",
   "c": "Små Shots",
   "d": "Ananas og lakrids med kokoskant. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10042,20 +10042,20 @@
    "Kokosmel til kanten"
   ],
   "m": "Fugt kanten af et shotglas, og dyp den i kokosmel. Bland Råstoff Pineapple-Vanilla og Råstoff Pure Liquorice. Hæld op i glasset.",
-  "g": "billeder/raastoffstang-shot.jpg"
+  "g": "billeder/raastoffstangshot.jpg"
  },
  {
-  "n": "Risengrød Shot",
+  "n": "Risengrødsshot",
   "c": "Små Shots",
   "d": "Jul i ét glas: karamel, mælk og kanel. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Salty Caramel",
-   "2 cl Mælk",
+   "2 cl mælk",
    "evt. kanel",
    "Isterninger"
   ],
   "m": "Ryst Råstoff Salty Caramel og mælk med is. Si op i shotglas. Drys med kanel.",
-  "g": "billeder/risengroed-shot.jpg"
+  "g": "billeder/risengroedsshot.jpg"
  },
  {
   "n": "Nisseshot",
@@ -10070,7 +10070,7 @@
   "g": "billeder/nisseshot.jpg"
  },
  {
-  "n": "Brændte Mandler Shot",
+  "n": "Brændte mandler-shot",
   "c": "Små Shots",
   "d": "Mandel og salt karamel som en tur i Tivoli. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10082,7 +10082,7 @@
   "g": "billeder/braendte-mandler-shot.jpg"
  },
  {
-  "n": "Tiramisu Shot",
+  "n": "Tiramisushot",
   "c": "Små Shots",
   "d": "Kaffe, karamel og flødeskum. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10092,10 +10092,10 @@
    "evt. kakaopulver"
   ],
   "m": "Bland Råstoff Coffee Liqueur og Råstoff Salty Caramel i et shotglas. Slut med flødeskum. Drys med kakaopulver.",
-  "g": "billeder/tiramisu-shot.jpg"
+  "g": "billeder/tiramisushot.jpg"
  },
  {
-  "n": "Bismarck Shot",
+  "n": "Bismarckshot",
   "c": "Små Shots",
   "d": "Pebermynte og jordbær som en rød bismarckklump. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10103,7 +10103,7 @@
    "2 cl Råstoff Strawberry-Rhubarb"
   ],
   "m": "Bland Råstoff Peppermint og Råstoff Strawberry-Rhubarb i et shotglas.",
-  "g": "billeder/bismarck-shot.jpg"
+  "g": "billeder/bismarckshot.jpg"
  },
  {
   "n": "After 8 Shot",
@@ -10117,7 +10117,7 @@
   "g": "billeder/after-8-shot.jpg"
  },
  {
-  "n": "Marcipanbrød Shot",
+  "n": "Marcipanbrødsshot",
   "c": "Små Shots",
   "d": "Mandel og kakao som et marcipanbrød. Dansk opskrift fra Råstoff.",
   "i": [
@@ -10126,44 +10126,44 @@
    "Isterninger"
   ],
   "m": "Ryst Råstoff Amaretto og kakaomælk med is. Si op i shotglas.",
-  "g": "billeder/marcipanbroed-shot.jpg"
+  "g": "billeder/marcipanbroedsshot.jpg"
  },
  {
-  "n": "Risalamande Shot",
+  "n": "Risalamandeshot",
   "c": "Små Shots",
   "d": "Juleaftens dessert som shot. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Amaretto",
-   "2 cl Fløde",
+   "2 cl fløde",
    "Kirsebærsovs"
   ],
   "m": "Pisk Råstoff Amaretto og fløde let sammen. Hæld op i et shotglas. Slut med lidt kirsebærsovs.",
-  "g": "billeder/risalamande-shot.jpg"
+  "g": "billeder/risalamandeshot.jpg"
  },
  {
-  "n": "Romkugle Shot",
+  "n": "Romkugleshot",
   "c": "Små Shots",
   "d": "Rom, mandel og kakao. Dansk opskrift fra Råstoff.",
   "i": [
    "1 cl Råstoff Amaretto",
-   "1 cl Rom",
+   "1 cl rom",
    "2 cl Kakaomælk",
    "Isterninger"
   ],
   "m": "Ryst Råstoff Amaretto, rom og kakaomælk med is. Si op i shotglas.",
-  "g": "billeder/romkugle-shot.jpg"
+  "g": "billeder/romkugleshot.jpg"
  },
  {
-  "n": "Juleskum Shot",
+  "n": "Juleskumsshot",
   "c": "Små Shots",
   "d": "Lyserød og cremet som juleskum. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Strawberry-Rhubarb",
-   "2 cl Fløde",
+   "2 cl fløde",
    "1 cl Kondenseret mælk"
   ],
   "m": "Pisk Råstoff Strawberry-Rhubarb, fløde og kondenseret mælk sammen, til det er cremet. Hæld op i et shotglas.",
-  "g": "billeder/juleskum-shot.jpg"
+  "g": "billeder/juleskumsshot.jpg"
  },
  {
   "n": "Raw Beauty On Ice",
@@ -10298,9 +10298,9 @@
   "d": "Stærk, rød og fuld af brus. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Strawberry-Rhubarb",
-   "2 cl Vodka",
-   "2 cl Rom",
-   "2 cl Gin",
+   "2 cl vodka",
+   "2 cl rom",
+   "2 cl gin",
    "2 cl BARMIX Strawberry Sirup",
    "Faxe Kondi",
    "Isterninger"
@@ -10365,7 +10365,7 @@
   "d": "Isdrink med jordbær og appelsin. Dansk opskrift fra Råstoff.",
   "i": [
    "6 cl Råstoff Strawberry-Rhubarb",
-   "6 cl Appelsin sodavand",
+   "6 cl appelsinsodavand",
    "2 cl BARMIX Strawberry Sirup",
    "2 cl BARMIX Lime Sirup",
    "2 håndfulde isterninger"
@@ -10397,7 +10397,6 @@
    "1 spsk instant kaffe",
    "1 spsk rørsukker",
    "1 spsk kogende vand",
-   "Isterninger",
    "Isterninger"
   ],
   "m": "Pisk instant kaffe, rørsukker og kogende vand, til det er halvstift. Kom lidt af kaffeskummet i et glas. Fyld op med is. Hæld Råstoff Salty Caramel og mælk over. Rør rundt. Læg resten af kaffeskummet på toppen.",
@@ -10409,7 +10408,7 @@
   "d": "Lyserød milkshake til voksne. Dansk opskrift fra Råstoff.",
   "i": [
    "4 cl Råstoff Strawberry-Rhubarb",
-   "6 cl Mælk",
+   "6 cl mælk",
    "2 kugler vaniljeis"
   ],
   "m": "Ryst Råstoff Strawberry-Rhubarb og mælk med is. Si over i et stort glas. Læg vaniljeis i.",
@@ -10422,7 +10421,7 @@
   "i": [
    "4 cl Råstoff Pure Liquorice",
    "2 cl Råstoff Salty Caramel",
-   "10 cl Mælk",
+   "10 cl mælk",
    "Isterninger"
   ],
   "m": "Ryst Råstoff Pure Liquorice, Råstoff Salty Caramel og mælk med is. Si over i et højt glas med is.",
@@ -10470,7 +10469,7 @@
   "d": "Lakrids og appelsinbrus. Dansk opskrift fra Råstoff.",
   "i": [
    "4 cl Råstoff Raw Liquorice",
-   "Appelsin sodavand",
+   "Appelsinsodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Råstoff Raw Liquorice over. Fyld op med appelsinsodavand. Rør let.",
@@ -10508,12 +10507,11 @@
   "d": "Blendet iskaffe med karamel. Dansk opskrift fra Råstoff.",
   "i": [
    "4 cl Råstoff Salty Caramel",
-   "4 cl Espresso",
-   "4 cl Mælk",
+   "4 cl espresso",
+   "4 cl mælk",
    "Isterninger",
    "Flødeskum",
-   "evt. karamelsauce",
-   "Isterninger"
+   "evt. karamelsauce"
   ],
   "m": "Blend Råstoff Salty Caramel, espresso og mælk med isterninger. Hæld op i et stort glas. Slut med flødeskum. Pynt med karamelsauce.",
   "g": "billeder/caramel-frappuccino.jpg"
@@ -10562,9 +10560,9 @@
   "d": "White Russian med karamel og rosmarin. Dansk opskrift fra Råstoff.",
   "i": [
    "2 cl Råstoff Salty Caramel",
-   "2 cl Vodka",
-   "2 cl Mælk",
-   "2 cl Fløde",
+   "2 cl vodka",
+   "2 cl mælk",
+   "2 cl fløde",
    "evt. rosmarin",
    "Isterninger"
   ],
@@ -10730,8 +10728,8 @@
   "d": "White Russian med dansk lakrids. Dansk opskrift fra Pure Shots.",
   "i": [
    "4 cl Pure Lakrids",
-   "2 cl Vodka",
-   "8 cl Mælk",
+   "2 cl vodka",
+   "8 cl mælk",
    "evt. lakridspulver",
    "Isterninger"
   ],
@@ -10743,7 +10741,7 @@
   "c": "Vodka",
   "d": "Solbær, brombær og lime. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Kurant",
+   "2 cl CUBA Kurant",
    "2 cl Brombærsirup",
    "2 cl Limesirup",
    "Lemon sodavand",
@@ -10757,7 +10755,7 @@
   "c": "Vodka",
   "d": "To ting og is, mere skal der ikke til. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Kurant",
+   "2 cl CUBA Kurant",
    "Lemon sodavand",
    "Isterninger"
   ],
@@ -10769,7 +10767,7 @@
   "c": "Spritz",
   "d": "Hindbær og bobler. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Raspberry",
+   "2 cl CUBA Raspberry",
    "Prosecco"
   ],
   "m": "Hæld Cuba Raspberry i et champagneglas. Top med prosecco.",
@@ -10780,7 +10778,7 @@
   "c": "Vodka",
   "d": "Jordbær, citron og grenadine. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "1 stænk limesirup",
    "1 stænk grenadine",
    "Lemon sodavand",
@@ -10794,7 +10792,7 @@
   "c": "Vodka",
   "d": "Ananas i cola med lime. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Pineapple",
+   "2 cl CUBA Pineapple",
    "Cola",
    "evt. lime",
    "Isterninger"
@@ -10807,9 +10805,9 @@
   "c": "Vodka",
   "d": "Karamel, ananas og fløde. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
-   "2 cl Cuba Pineapple",
-   "2 cl Fløde",
+   "2 cl CUBA Caramel",
+   "2 cl CUBA Pineapple",
+   "2 cl fløde",
    "Ananasjuice",
    "Isterninger"
   ],
@@ -10821,8 +10819,8 @@
   "c": "Vodka",
   "d": "Vandmelon og appelsinbrus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "3 cl Cuba Watermelon",
-   "Appelsin sodavand",
+   "3 cl CUBA Watermelon",
+   "Appelsinsodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Cuba Watermelon over. Fyld op med appelsinsodavand. Rør let.",
@@ -10833,9 +10831,9 @@
   "c": "Vodka",
   "d": "Citron, solbær og tonic. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Dry Lemon",
+   "2 cl CUBA Dry Lemon",
    "1 cl Solbærsirup",
-   "8 cl Tonic",
+   "8 cl tonic",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Cuba Dry Lemon og solbærsirup over. Top med tonic. Rør let.",
@@ -10846,7 +10844,7 @@
   "c": "Vodka",
   "d": "Citronvodka og æblemost. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Dry Lemon",
+   "2 cl CUBA Dry Lemon",
    "10 cl Æblemost",
    "Isterninger"
   ],
@@ -10858,7 +10856,7 @@
   "c": "Vodka",
   "d": "Mango, solbær og ingefær. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Mango",
+   "2 cl CUBA Mango",
    "1 cl Solbærsirup",
    "8 cl Ginger beer",
    "Isterninger"
@@ -10871,7 +10869,7 @@
   "c": "Vodka",
   "d": "Mango, ananas og citronbrus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Mango",
+   "2 cl CUBA Mango",
    "4 cl Ananasjuice",
    "8 cl Lemon sodavand",
    "Isterninger"
@@ -10884,10 +10882,10 @@
   "c": "Vodka",
   "d": "Solopgang med mango og brombær. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Mango",
+   "2 cl CUBA Mango",
    "2 cl citronsaft",
    "1 cl Brombærsirup",
-   "Appelsin sodavand",
+   "Appelsinsodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Cuba Mango, citronsaft og brombærsirup over. Fyld op med appelsinsodavand. Rør let.",
@@ -10898,9 +10896,9 @@
   "c": "Vodka",
   "d": "Mango, ananas og fløde. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Mango",
-   "2 cl Cuba Pineapple",
-   "2 cl Fløde",
+   "2 cl CUBA Mango",
+   "2 cl CUBA Pineapple",
+   "2 cl fløde",
    "Ananasjuice",
    "Isterninger"
   ],
@@ -10912,7 +10910,7 @@
   "c": "Vodka",
   "d": "Jordbær og kokos med brus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "2 cl Kokoslikør",
    "Sprite",
    "Isterninger"
@@ -10925,7 +10923,7 @@
   "c": "Vodka",
   "d": "Abrikos og rød sodavand. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Apricot",
+   "2 cl CUBA Apricot",
    "Rød sodavand",
    "Isterninger"
   ],
@@ -10937,7 +10935,7 @@
   "c": "Vodka",
   "d": "Karamel og appelsin med flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "6 cl Appelsinjuice",
    "Sprite",
    "Flødeskum",
@@ -10951,9 +10949,9 @@
   "c": "Vodka",
   "d": "Frugtsalat med flødeskum, bare i glas. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Apricot",
+   "2 cl CUBA Apricot",
    "6 cl Ananasjuice",
-   "1 cl Fløde",
+   "1 cl fløde",
    "Rød sodavand",
    "Isterninger"
   ],
@@ -10965,9 +10963,9 @@
   "c": "Vodka",
   "d": "Abrikos, jordbær og to slags brus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Apricot",
-   "2 cl Cuba Strawberry",
-   "Appelsin sodavand",
+   "2 cl CUBA Apricot",
+   "2 cl CUBA Strawberry",
+   "Appelsinsodavand",
    "Sprite",
    "Isterninger"
   ],
@@ -10979,7 +10977,7 @@
   "c": "Kaffe & dessert",
   "d": "Varm kaffe med appelsin og mørk chokolade. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Orange",
+   "2 cl CUBA Orange",
    "Varm kaffe",
    "1 stykke mørk chokolade"
   ],
@@ -10991,9 +10989,9 @@
   "c": "Kaffe & dessert",
   "d": "Kaffe med karamel, mælk og flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "Varm kaffe",
-   "4 cl Mælk",
+   "4 cl mælk",
    "3 tsk Flødeskum"
   ],
   "m": "Hæld Cuba Caramel og mælk i et krus. Fyld op med varm kaffe. Slut med flødeskum.",
@@ -11004,7 +11002,7 @@
   "c": "Vodka",
   "d": "Vandmelon og tranebær. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Watermelon",
+   "2 cl CUBA Watermelon",
    "Tranebærjuice",
    "Isterninger"
   ],
@@ -11016,8 +11014,8 @@
   "c": "Vodka",
   "d": "Passionsfrugt og appelsin med fløde. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Passion",
-   "2 cl Fløde",
+   "2 cl CUBA Passion",
+   "2 cl fløde",
    "Appelsinjuice",
    "Isterninger"
   ],
@@ -11029,8 +11027,8 @@
   "c": "Vodka",
   "d": "Passionsfrugt, rom og ananas. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Passion",
-   "2 cl Rom",
+   "2 cl CUBA Passion",
+   "2 cl rom",
    "3 cl Ananasjuice",
    "Isterninger"
   ],
@@ -11042,7 +11040,7 @@
   "c": "Vodka",
   "d": "Ananas og grøn sodavand. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Pineapple",
+   "2 cl CUBA Pineapple",
    "Grøn sodavand",
    "Isterninger"
   ],
@@ -11054,8 +11052,8 @@
   "c": "Vodka",
   "d": "Lyserød ananasmælk. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Pineapple",
-   "6 cl Mælk",
+   "2 cl CUBA Pineapple",
+   "6 cl mælk",
    "1 cl grenadine",
    "Isterninger"
   ],
@@ -11067,7 +11065,7 @@
   "c": "Vodka",
   "d": "Jordbær, rød sodavand og flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "4 cl Cuba Strawberry",
+   "4 cl CUBA Strawberry",
    "2 cl Jordbærsirup",
    "Rød sodavand",
    "4 tsk Flødeskum",
@@ -11081,7 +11079,7 @@
   "c": "Vodka",
   "d": "Passionsfrugt, ingefær og friske jordbær. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Passion",
+   "2 cl CUBA Passion",
    "1 cl Jordbærsirup",
    "3 jordbær",
    "3 limebåde",
@@ -11096,7 +11094,7 @@
   "c": "Kaffe & dessert",
   "d": "Jordbær, vanilje og chokolade som isen. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "2 cl grenadine",
    "2 cl Toffeelikør",
    "10 cl Cocio",
@@ -11110,7 +11108,7 @@
   "c": "Vodka",
   "d": "Bare vodka og æblejuice. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Pure Vodka",
+   "2 cl CUBA Pure Vodka",
    "Æblejuice",
    "Isterninger"
   ],
@@ -11122,7 +11120,7 @@
   "c": "Vodka",
   "d": "Jordbær, æble og brus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "4 cl Æblejuice",
    "4 cl Sprite",
    "Isterninger"
@@ -11135,7 +11133,7 @@
   "c": "Vodka",
   "d": "Karameliseret æble i glas. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "4 cl Æblejuice",
    "4 cl Sprite",
    "Isterninger"
@@ -11148,7 +11146,7 @@
   "c": "Vodka",
   "d": "Passionsfrugt og æblemost. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Passion",
+   "2 cl CUBA Passion",
    "Æblemost",
    "Isterninger"
   ],
@@ -11160,7 +11158,7 @@
   "c": "Vodka",
   "d": "Hindbær, lime og grøn sodavand. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Raspberry",
+   "2 cl CUBA Raspberry",
    "1 cl Limesirup",
    "Grøn sodavand",
    "Isterninger"
@@ -11173,8 +11171,8 @@
   "c": "Vodka",
   "d": "Hindbær og appelsin. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Raspberry",
-   "Appelsin sodavand",
+   "2 cl CUBA Raspberry",
+   "Appelsinsodavand",
    "evt. appelsinskiver og hindbær",
    "Isterninger"
   ],
@@ -11186,7 +11184,7 @@
   "c": "Vodka",
   "d": "Vandmelon og ananas med flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Watermelon",
+   "2 cl CUBA Watermelon",
    "Ananasjuice",
    "Flødeskum",
    "Isterninger"
@@ -11199,7 +11197,7 @@
   "c": "Vodka",
   "d": "Cola med karamel og abrikos. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "1 cl Abrikossirup",
    "Cola",
    "Isterninger"
@@ -11212,7 +11210,7 @@
   "c": "Vodka",
   "d": "Cola, karamel og citron. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "2 cl citronsaft",
    "Cola",
    "Isterninger"
@@ -11225,7 +11223,7 @@
   "c": "Vodka",
   "d": "Karamel og tranebær. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "8 cl Tranebærjuice",
    "4 cl Sprite",
    "Isterninger"
@@ -11238,7 +11236,7 @@
   "c": "Små Shots",
   "d": "Varm kaffe, karamel og flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "2 cl varm kaffe",
    "1 tsk Flødeskum"
   ],
@@ -11250,7 +11248,7 @@
   "c": "Små Shots",
   "d": "Banan, karamel og chokolade. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "2 cl Bananlikør",
    "2 cl Cocio",
    "Isterninger"
@@ -11263,8 +11261,8 @@
   "c": "Vodka",
   "d": "Karamelmælk til voksne. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "4 cl Cuba Caramel",
-   "12 cl Mælk",
+   "4 cl CUBA Caramel",
+   "12 cl mælk",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Cuba Caramel over. Top med mælk. Rør let.",
@@ -11275,9 +11273,9 @@
   "c": "Vodka",
   "d": "Karamel, banan og mælk. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "1 cl Bananlikør",
-   "6 cl Mælk",
+   "6 cl mælk",
    "Isterninger"
   ],
   "m": "Ryst Cuba Caramel, bananlikør og mælk med is. Si over i et lavt glas med is.",
@@ -11288,7 +11286,7 @@
   "c": "Vodka",
   "d": "Jordbær og æble fra dansk mark. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "Æblejuice",
    "Isterninger"
   ],
@@ -11300,10 +11298,10 @@
   "c": "Vodka",
   "d": "Jordbær, citron og tonic. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "1 cl grenadine",
    "2 cl citronsaft",
-   "6 cl Tonic",
+   "6 cl tonic",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld Cuba Strawberry, grenadine og citronsaft over. Top med tonic. Rør let.",
@@ -11314,7 +11312,7 @@
   "c": "Kaffe & dessert",
   "d": "Kaffe med karamel. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "4 cl Cuba Caramel",
+   "4 cl CUBA Caramel",
    "8 cl varm kaffe",
    "2 tsk Flødeskum"
   ],
@@ -11326,7 +11324,7 @@
   "c": "Vodka",
   "d": "Karamel og appelsin med brus. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
+   "2 cl CUBA Caramel",
    "6 cl Appelsinjuice",
    "4 cl Sprite",
    "Isterninger"
@@ -11339,7 +11337,7 @@
   "c": "Vodka",
   "d": "Jordbær og ananas med flødeskum. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "10 cl Ananasjuice",
    "2 tsk Flødeskum",
    "evt. jordbær",
@@ -11353,10 +11351,10 @@
   "c": "Vodka",
   "d": "Jordbær, kokos og fløde. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Strawberry",
+   "2 cl CUBA Strawberry",
    "2 cl grenadine",
    "4 cl Kokoslikør",
-   "10 cl Fløde",
+   "10 cl fløde",
    "Sprite",
    "Isterninger"
   ],
@@ -11368,7 +11366,7 @@
   "c": "Vodka",
   "d": "Jordbær, ananas og hyldeblomst. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "3 cl Cuba Strawberry",
+   "3 cl CUBA Strawberry",
    "3 cl Ananasjuice",
    "10 cl Hyldeblomstsaft",
    "Isterninger"
@@ -11381,7 +11379,7 @@
   "c": "Vodka",
   "d": "Appelsinchokolade i flydende form. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Orange",
+   "2 cl CUBA Orange",
    "Cocio",
    "Isterninger"
   ],
@@ -11393,7 +11391,7 @@
   "c": "Vodka",
   "d": "Appelsin og ananas over is. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "4 cl Cuba Orange",
+   "4 cl CUBA Orange",
    "Ananasjuice",
    "Isterninger"
   ],
@@ -11405,8 +11403,8 @@
   "c": "Whisky",
   "d": "Karamel og whisky, lille og stærk. Dansk opskrift fra Cuba Vodka.",
   "i": [
-   "2 cl Cuba Caramel",
-   "2 cl Whisky",
+   "2 cl CUBA Caramel",
+   "2 cl whisky",
    "Isterninger"
   ],
   "m": "Fyld et lavt glas med isterninger. Hæld Cuba Caramel og whisky over.",
@@ -11458,7 +11456,7 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit med citron og blødt skum. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "4 cl Akvavit",
+   "4 cl akvavit",
    "4 cl citronsaft",
    "4 cl sukkersirup",
    "1 æggehvide",
@@ -11473,7 +11471,7 @@
   "d": "Figensnaps og tonic. Dansk opskrift fra Bornholm Spirits.",
   "i": [
    "4 cl Figensnaps",
-   "12 cl Tonic",
+   "12 cl tonic",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld figensnaps over. Top med tonic. Rør let.",
@@ -11484,8 +11482,8 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit og lyserød grape. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "4 cl Akvavit",
-   "12 cl Grape sodavand",
+   "4 cl akvavit",
+   "12 cl grapesodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld akvavit over. Top med grape sodavand. Rør let.",
@@ -11497,7 +11495,7 @@
   "d": "Figen, passionsfrugt og lime. Dansk opskrift fra Bornholm Spirits.",
   "i": [
    "4 cl Figensnaps",
-   "4 cl Passionssirup",
+   "4 cl passionsfrugtsirup",
    "4 cl limesaft",
    "4 cl Danskvand",
    "Isterninger"
@@ -11510,9 +11508,9 @@
   "c": "Kaffe & dessert",
   "d": "Som White Russian, men med rom. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "3 cl Rom",
-   "3 cl Kaffelikør",
-   "6 cl Mælk",
+   "3 cl rom",
+   "3 cl kaffelikør",
+   "6 cl mælk",
    "Isterninger"
   ],
   "m": "Fyld et lavt glas med isterninger. Hæld rom, kaffelikør og mælk over.",
@@ -11523,10 +11521,10 @@
   "c": "Kaffe & dessert",
   "d": "Kaffelikør, rom og karamel. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "3 cl Kaffelikør",
-   "3 cl Rom",
+   "3 cl kaffelikør",
+   "3 cl rom",
    "1,5 cl Karamellikør",
-   "4 cl Mælk",
+   "4 cl mælk",
    "Isterninger"
   ],
   "m": "Ryst kaffelikør, rom, karamellikør og mælk med is. Si over i et lavt glas med is.",
@@ -11537,9 +11535,9 @@
   "c": "Kaffe & dessert",
   "d": "Stærk ø-drink med kaffe og karamel. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "4,5 cl Kaffelikør",
-   "3 cl Rom",
-   "1,5 cl Vodka",
+   "4,5 cl kaffelikør",
+   "3 cl rom",
+   "1,5 cl vodka",
    "1,5 cl Karamelsirup",
    "Isterninger"
   ],
@@ -11649,7 +11647,6 @@
    "6 cl Figensnaps",
    "12 cl Danskvand",
    "Friske figner",
-   "Isterninger",
    "Isterninger"
   ],
   "m": "Hæld hyldeblomstlikør og figensnaps i en kande med isterninger. Hæld prosecco og danskvand ved. Rør let. Kom skiver af friske figner i.",
@@ -11669,7 +11666,7 @@
   "g": "billeder/little-elf.jpg"
  },
  {
-  "n": "Honning Hjerte",
+  "n": "Honninghjerte",
   "c": "Akvavit & snaps",
   "d": "Chili, honning og citron med lidt gin. Dansk opskrift fra Bornholm Spirits.",
   "i": [
@@ -11680,15 +11677,15 @@
    "Isterninger"
   ],
   "m": "Ryst chili-honningsnaps, citronsaft, honningsirup og agurkegin med is. Si op i et koldt cocktailglas.",
-  "g": "billeder/honning-hjerte.jpg"
+  "g": "billeder/honninghjerte.jpg"
  },
  {
   "n": "Snowflakes",
   "c": "Akvavit & snaps",
   "d": "Akvavit og tonic til vinteraftenen. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "5 cl Akvavit",
-   "10 cl Tonic",
+   "5 cl akvavit",
+   "10 cl tonic",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld akvavit over. Top med tonic. Rør let.",
@@ -11699,7 +11696,7 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit, lime og ginger ale. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "4 cl Akvavit",
+   "4 cl akvavit",
    "Ginger ale",
    "1 limebåd",
    "Isterninger"
@@ -11713,7 +11710,7 @@
   "d": "En rød og bitter julenegroni. Dansk opskrift fra Bornholm Spirits.",
   "i": [
    "3 cl Juleakvavit",
-   "3 cl Campari",
+   "3 cl campari",
    "3 cl Rød vermouth",
    "Isterninger"
   ],
@@ -11738,7 +11735,7 @@
   "c": "Gin",
   "d": "Gin med lavendel og citron. Dansk opskrift fra Bornholm Spirits.",
   "i": [
-   "4 cl Gin",
+   "4 cl gin",
    "2 cl Lavendelsirup",
    "10 cl citronsaft",
    "1 æggehvide",
@@ -11752,7 +11749,7 @@
   "c": "Whisky",
   "d": "Kirsebær og bourbon med ginger ale. Stor drink. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "4 cl Kirsebærlikør",
+   "4 cl kirsebærlikør",
    "8 cl Bourbon",
    "6 dråber angostura",
    "20 cl Ginger ale",
@@ -11766,7 +11763,7 @@
   "c": "Likør",
   "d": "Kirsebærlikør og tonic. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "4 cl Kirsebærlikør",
+   "4 cl kirsebærlikør",
    "Tonic",
    "evt. citronskive",
    "Isterninger"
@@ -11779,7 +11776,7 @@
   "c": "Gin",
   "d": "Gin, kirsebærvermouth og appelsin. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "4 cl Gin",
+   "4 cl gin",
    "2 cl Kirsebærvermouth",
    "2 cl Appelsinjuice",
    "Isterninger"
@@ -11792,7 +11789,7 @@
   "c": "Rom",
   "d": "Rom og cola med lollandske kirsebær. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "4 cl Kirsebærlikør",
+   "4 cl kirsebærlikør",
    "2 cl Hvid rom",
    "Cola",
    "2 limebåde",
@@ -11806,7 +11803,7 @@
   "c": "Likør",
   "d": "Kirsebær, honningwhisky og hindbær. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "1 del Kirsebærlikør",
+   "1 del kirsebærlikør",
    "1 del Honningwhisky",
    "6 dele Hindbærbrus",
    "Isterninger"
@@ -11819,8 +11816,8 @@
   "c": "Gin",
   "d": "Gin med lime og kirsebærlikør. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "2 cl Kirsebærlikør",
-   "4 cl Gin",
+   "2 cl kirsebærlikør",
+   "4 cl gin",
    "Saft fra ½ lime",
    "Danskvand",
    "Isterninger"
@@ -11833,8 +11830,8 @@
   "c": "Vodka",
   "d": "Fersken, kirsebær og appelsin. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "2 cl Kirsebærlikør",
-   "4 cl Vodka",
+   "2 cl kirsebærlikør",
+   "4 cl vodka",
    "2 cl Ferskensirup",
    "Appelsinjuice",
    "Isterninger"
@@ -11848,7 +11845,7 @@
   "d": "Kirsebærvermouth og tonic. Dansk opskrift fra Frederiksdal.",
   "i": [
    "1 del Kirsebærvermouth",
-   "5 dele Tonic",
+   "5 dele tonic",
    "evt. appelsinskive",
    "Isterninger"
   ],
@@ -11860,7 +11857,7 @@
   "c": "Likør",
   "d": "Kirsebær med hindbær- og rabarbertonic. Dansk opskrift fra Frederiksdal.",
   "i": [
-   "1 del Kirsebærlikør",
+   "1 del kirsebærlikør",
    "3 dele Hindbær-rabarber-tonic",
    "evt. jordbær eller hindbær",
    "Isterninger"
@@ -11939,7 +11936,7 @@
   "c": "Whisky",
   "d": "Whisky med et strejf af solbær. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "5 cl Whisky",
+   "5 cl whisky",
    "1 tsk Solbærlikør",
    "1 tsk sukkersirup",
    "Isterninger"
@@ -11953,7 +11950,7 @@
   "d": "Rugwhisky og dansk kirsebærlikør. Dansk opskrift fra Stauning Whisky.",
   "i": [
    "5 cl Rugwhisky",
-   "2 cl Sød vermouth",
+   "2 cl sød vermouth",
    "1 cl Cherry Heering",
    "1 stænk angostura",
    "Isterninger"
@@ -11962,26 +11959,26 @@
   "g": "billeder/cherry-danish-manhattan.jpg"
  },
  {
-  "n": "Høst Rose",
+  "n": "Høstrose",
   "c": "Whisky",
   "d": "Whisky, calvados og grenadine. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "4 cl Whisky",
+   "4 cl whisky",
    "2 cl Calvados",
    "2 cl citronsaft",
    "1,5 cl grenadine",
    "Isterninger"
   ],
   "m": "Ryst whisky, calvados, citronsaft og grenadine med is. Si op i et koldt cocktailglas.",
-  "g": "billeder/hoest-rose.jpg"
+  "g": "billeder/hoestrose.jpg"
  },
  {
   "n": "Pink Pot Paloma",
   "c": "Whisky",
   "d": "Whisky og lyserød grape. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "4 cl Whisky",
-   "15 cl Grape sodavand",
+   "4 cl whisky",
+   "15 cl grapesodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld whisky over. Top med grape sodavand. Rør let.",
@@ -11992,7 +11989,7 @@
   "c": "Whisky",
   "d": "Whisky med hindbær og rabarber. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "4 cl Whisky",
+   "4 cl whisky",
    "15 cl Hindbær-rabarber-tonic",
    "Isterninger"
   ],
@@ -12016,7 +12013,7 @@
   "c": "Whisky",
   "d": "Whisky, ginger ale og lang appelsinskal. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "4 cl Whisky",
+   "4 cl whisky",
    "15 cl Ginger ale",
    "evt. appelsinskal",
    "Isterninger"
@@ -12029,8 +12026,8 @@
   "c": "Gin",
   "d": "Gin og lyserød grape. Dansk opskrift fra Stauning Whisky.",
   "i": [
-   "4 cl Gin",
-   "15 cl Grape sodavand",
+   "4 cl gin",
+   "15 cl grapesodavand",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld gin over. Top med grape sodavand. Rør let.",
@@ -12116,7 +12113,7 @@
   "g": "billeder/jordbaerdrink.jpg"
  },
  {
-  "n": "Rabarber Sour",
+  "n": "Rabarbersour",
   "c": "Gin",
   "d": "Rabarbergin med citron og skum. Dansk opskrift fra Wild Distillery.",
   "i": [
@@ -12127,7 +12124,7 @@
    "Isterninger"
   ],
   "m": "Ryst rabarbergin, citronsaft, æggehvide og rabarbersirup uden is, så det skummer. Ryst igen med is. Si op i et koldt cocktailglas.",
-  "g": "billeder/rabarber-sour.jpg"
+  "g": "billeder/rabarbersour.jpg"
  },
  {
   "n": "Rosemary Gimlet",
@@ -12159,7 +12156,7 @@
   "c": "Gin",
   "d": "Med isterninger lavet af tonic. Dansk opskrift fra Wild Distillery.",
   "i": [
-   "6 cl Gin",
+   "6 cl gin",
    "Tonic",
    "evt. limeskal",
    "evt. mynte"
@@ -12172,7 +12169,7 @@
   "c": "Akvavit & snaps",
   "d": "En fordansket Tom Collins. Dansk opskrift fra Vadehavs Spirits.",
   "i": [
-   "5 cl Akvavit",
+   "5 cl akvavit",
    "3 cl citronsaft",
    "2 cl sukkersirup",
    "Danskvand",
@@ -12187,8 +12184,8 @@
   "c": "Akvavit & snaps",
   "d": "Margarita på dansk. Dansk opskrift fra Vadehavs Spirits.",
   "i": [
-   "4 cl Akvavit",
-   "2 cl Triple sec",
+   "4 cl akvavit",
+   "2 cl triple sec",
    "2 cl limesaft",
    "Salt til kanten",
    "Isterninger"
@@ -12201,8 +12198,8 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit, tonic og agurk. Dansk opskrift fra Vadehavs Spirits.",
   "i": [
-   "4 cl Akvavit",
-   "10 cl Tonic",
+   "4 cl akvavit",
+   "10 cl tonic",
    "evt. agurkeskive",
    "Isterninger"
   ],
@@ -12214,7 +12211,7 @@
   "c": "Akvavit & snaps",
   "d": "Klassikeren med snaps og citronvand. Dansk opskrift fra Vadehavs Spirits.",
   "i": [
-   "4 cl Akvavit",
+   "4 cl akvavit",
    "10 cl Lemon sodavand",
    "evt. limeskive",
    "Isterninger"
@@ -12227,7 +12224,7 @@
   "c": "Vodka",
   "d": "Vodka og brombær. Dansk opskrift fra Vadehavs Spirits.",
   "i": [
-   "3 cl Vodka",
+   "3 cl vodka",
    "3 cl Brombærlikør",
    "3 cl Sprite",
    "evt. mynte og brombær",
@@ -12254,7 +12251,7 @@
   "c": "Akvavit & snaps",
   "d": "Mojito med akvavit i stedet for rom. Dansk opskrift fra Samvirke.",
   "i": [
-   "5 cl Akvavit",
+   "5 cl akvavit",
    "½ lime",
    "1,5 cl sukkersirup",
    "10 mynteblade",
@@ -12269,7 +12266,7 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit, sukker og bitter. Dansk opskrift fra Samvirke.",
   "i": [
-   "6 cl Akvavit",
+   "6 cl akvavit",
    "1 sukkerknald",
    "2 stænk angostura",
    "Isterninger"
@@ -12282,8 +12279,8 @@
   "c": "Akvavit & snaps",
   "d": "Manhattan med akvavit. Dansk opskrift fra Samvirke.",
   "i": [
-   "5 cl Akvavit",
-   "2 cl Sød vermouth",
+   "5 cl akvavit",
+   "2 cl sød vermouth",
    "1 stænk angostura",
    "Isterninger"
   ],
@@ -12295,7 +12292,7 @@
   "c": "Akvavit & snaps",
   "d": "Daiquiri med akvavit. Dansk opskrift fra Juuls Vinhandel.",
   "i": [
-   "5 cl Akvavit",
+   "5 cl akvavit",
    "3 cl limesaft",
    "2 cl sukkersirup",
    "Isterninger"
@@ -12308,9 +12305,9 @@
   "c": "Akvavit & snaps",
   "d": "Negroni med akvavit i stedet for gin. Dansk opskrift fra Juuls Vinhandel.",
   "i": [
-   "2 cl Akvavit",
-   "2 cl Campari",
-   "2 cl Sød vermouth",
+   "2 cl akvavit",
+   "2 cl campari",
+   "2 cl sød vermouth",
    "Isterninger"
   ],
   "m": "Rør akvavit, Campari og sød vermouth med is, til det er koldt. Si over i et lavt glas med is.",
@@ -12321,7 +12318,7 @@
   "c": "Akvavit & snaps",
   "d": "Snaps med hyldeblomst og tonic. Dansk opskrift fra Juuls Vinhandel.",
   "i": [
-   "3 cl Akvavit",
+   "3 cl akvavit",
    "1 cl Hyldeblomstlikør",
    "Tonic",
    "Isterninger"
@@ -12334,7 +12331,7 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit med dild, agurk og hyldeblomst. Dansk opskrift fra Gastrofun.",
   "i": [
-   "3,5 cl Akvavit",
+   "3,5 cl akvavit",
    "2 cl Hyldeblomstlikør",
    "5 skiver agurk",
    "3 cl Tør hvidvin",
@@ -12348,17 +12345,17 @@
   "g": "billeder/dildicious.jpg"
  },
  {
-  "n": "Dild and Tonic",
+  "n": "Dild og Tonic",
   "c": "Akvavit & snaps",
   "d": "Dildakvavit og tonic. Dansk opskrift fra Mad og Monopolet.",
   "i": [
    "4 cl Dildakvavit",
-   "10 cl Tonic",
+   "10 cl tonic",
    "evt. frisk dild",
    "Isterninger"
   ],
   "m": "Fyld et højt glas med isterninger. Hæld dildakvavit over. Top med tonic. Rør let. Pynt med frisk dild.",
-  "g": "billeder/dild-and-tonic.jpg"
+  "g": "billeder/dild-og-tonic.jpg"
  },
  {
   "n": "Heering Copenhagen",
@@ -12366,7 +12363,7 @@
   "d": "Dansk kirsebærlikør, gin og lime. Dansk opskrift fra Heering.",
   "i": [
    "2,5 cl Cherry Heering",
-   "4,5 cl Gin",
+   "4,5 cl gin",
    "2,5 cl limesaft",
    "1,5 cl sukkersirup",
    "Isterninger"
@@ -12408,7 +12405,7 @@
   "d": "Genever, kirsebærlikør og lime. Dansk opskrift af Gromit Eduardsen, Bar 1105.",
   "i": [
    "5 cl Genever",
-   "2 cl Kirsebærlikør",
+   "2 cl kirsebærlikør",
    "2 cl limesaft",
    "1 cl sukkersirup",
    "1 stænk angostura",
@@ -12423,7 +12420,7 @@
   "c": "Akvavit & snaps",
   "d": "Snaps og stærk kaffe. Dansk opskrift fra Topc.",
   "i": [
-   "3 cl Akvavit",
+   "3 cl akvavit",
    "1 espresso",
    "1 cl vand",
    "Lidt sukker"
@@ -12436,7 +12433,7 @@
   "c": "Akvavit & snaps",
   "d": "Akvavit med citrusbrus og danskvand. Dansk opskrift fra Topc.",
   "i": [
-   "4 cl Akvavit",
+   "4 cl akvavit",
    "6 cl Citrussodavand",
    "Danskvand",
    "Isterninger"
@@ -12449,7 +12446,7 @@
   "c": "Vodka",
   "d": "Dansk forsommer med mynte. Dansk opskrift fra Topc.",
   "i": [
-   "4 cl Vodka",
+   "4 cl vodka",
    "2 cl Rabarbersirup",
    "2 cl Hyldeblomstsaft",
    "1 cl citronsaft",
@@ -12466,7 +12463,7 @@
   "d": "Sønderjysk klassiker: varm kaffe med snaps. Dansk opskrift fra Fermi.",
   "i": [
    "12 cl varm kaffe",
-   "2 cl Akvavit",
+   "2 cl akvavit",
    "Lidt sukker"
   ],
   "m": "Kom sukker i en kop. Hæld varm kaffe over, og rør. Hæld akvavit i.",
@@ -12477,8 +12474,8 @@
   "c": "Gin",
   "d": "Festklassikeren med gin og grape. Dansk opskrift fra Bevco.",
   "i": [
-   "4 cl Gin",
-   "12 cl Grape sodavand",
+   "4 cl gin",
+   "12 cl grapesodavand",
    "evt. citronskive",
    "Isterninger"
   ],
@@ -12491,8 +12488,8 @@
   "d": "Kold chokolademælk med spark. Dansk opskrift fra Bevco.",
   "i": [
    "12 cl Cocio",
-   "3 cl Kaffelikør",
-   "2 cl Vodka",
+   "3 cl kaffelikør",
+   "2 cl vodka",
    "Isterninger"
   ],
   "m": "Ryst Cocio, kaffelikør og vodka med is. Si over i et højt glas med is.",
@@ -12523,7 +12520,7 @@
   "g": "billeder/iskaffe-med-cocio.jpg"
  },
  {
-  "n": "Karamel Cocio",
+  "n": "Karamel-Cocio",
   "c": "Alkoholfri",
   "d": "Kold chokolademælk med karamel. Dansk opskrift fra Bevco.",
   "i": [
@@ -12585,7 +12582,7 @@
   "i": [
    "2 dl Hyldebærsaft",
    "5 dl vand",
-   "4 cl Rom",
+   "4 cl rom",
    "Lidt sukker"
   ],
   "m": "Varm hyldebærsaft, vand og sukker op i en gryde. Tilsæt rom. Hæld op i krus.",

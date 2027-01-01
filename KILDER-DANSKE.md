@@ -4,7 +4,7 @@ Mængderne står hos kilderne herunder. Fremgangsmåderne er skrevet med egne or
 
 ## [Råstoff](https://raastoff.dk/drink/)
 
-Marsmand Shot, Lakridskugle Shot, Skildpadde Shot, Råstoffstang Shot, Risengrød Shot, Nisseshot, Brændte Mandler Shot, Tiramisu Shot, Bismarck Shot, After 8 Shot, Marcipanbrød Shot, Risalamande Shot, Romkugle Shot, Juleskum Shot, Raw Beauty On Ice, Karamel og Mint, Blue Breeze, Mint Latte, Pebermyntetonic, Minto, Marcipanbrød, Sommer Twist, Apple Pie Vanilla, Coffio, Strawberry Bomb, The Liquorice Granate, Sweet Sprite Granate, Frozen Hvid Læske, Frozen Kung Fu, Frozen Filur, Frozen Astronaut, Raw Dalgona Caramel, Strawberry Delight, Raw Power, Fruity Ice Blend, Dark and Creamy, Choco Liquorice, Raw Orange, Black Cola, Caramel Ginger Beer, Caramel Frappuccino, Raw Caramel Cola, Raw Caramel Espressotini, Raw Caramel Milkshake, Nordic White Russian, Ginger Caramel, Danish Summer, Strawberry Rhubarb Tonic, Fruity Party Punch
+Marsmandshot, Lakridskugleshot, Skildpaddeshot, Råstoffstangshot, Risengrødsshot, Nisseshot, Brændte mandler-shot, Tiramisushot, Bismarckshot, After 8 Shot, Marcipanbrødsshot, Risalamandeshot, Romkugleshot, Juleskumsshot, Raw Beauty On Ice, Karamel og Mint, Blue Breeze, Mint Latte, Pebermyntetonic, Minto, Marcipanbrød, Sommer Twist, Apple Pie Vanilla, Coffio, Strawberry Bomb, The Liquorice Granate, Sweet Sprite Granate, Frozen Hvid Læske, Frozen Kung Fu, Frozen Filur, Frozen Astronaut, Raw Dalgona Caramel, Strawberry Delight, Raw Power, Fruity Ice Blend, Dark and Creamy, Choco Liquorice, Raw Orange, Black Cola, Caramel Ginger Beer, Caramel Frappuccino, Raw Caramel Cola, Raw Caramel Espressotini, Raw Caramel Milkshake, Nordic White Russian, Ginger Caramel, Danish Summer, Strawberry Rhubarb Tonic, Fruity Party Punch
 
 ## [Pure Shots](https://pureshots.dk/cocktail-opskrifter/)
 
@@ -16,7 +16,7 @@ Solbærsorbet, Solbærlemonade, Raspberry Spritzer, Solstang, Ananas Split, Woof
 
 ## [Bornholm Spirits](https://bornholmspirits.com/pages/cocktails)
 
-Kongen af Danmark, Frank's Inferno, Stormy Bornholmer, Akva Sour, Figentonic, Nordic Paloma, Nordic Passion, White Cuban, Creamy Caramel Delight, Brewed Island Bliss, Rhubarb Sour, Figen og Ingefær, Kiwi King, Nexø Royal, Bornholmsk Lemonade, Varm Sommer, Nordic Piña Colada, Fig Spritz, Little Elf, Honning Hjerte, Snowflakes, Yuletide Breeze, Nordic Santa Claus, Old Fashioned Reindeer, Purple Royal
+Kongen af Danmark, Frank's Inferno, Stormy Bornholmer, Akva Sour, Figentonic, Nordic Paloma, Nordic Passion, White Cuban, Creamy Caramel Delight, Brewed Island Bliss, Rhubarb Sour, Figen og Ingefær, Kiwi King, Nexø Royal, Bornholmsk Lemonade, Varm Sommer, Nordic Piña Colada, Fig Spritz, Little Elf, Honninghjerte, Snowflakes, Yuletide Breeze, Nordic Santa Claus, Old Fashioned Reindeer, Purple Royal
 
 ## [Frederiksdal](https://frederiksdal.com/dk/recipe/)
 
@@ -24,11 +24,11 @@ Cherry Love, Cherry Tonic, Frederiksdal Bronx, Lolland Libre, Lolland Lovestorm,
 
 ## [Stauning Whisky](https://stauningwhisky.com/blogs/cocktails)
 
-Danish Mule, Danhattan, Apricot Danish Old Fashioned, Bread & Wine, Cherry Danish Manhattan, Høst Rose, Pink Pot Paloma, Rhubarb Harvest, Smoky Highball, The Other Horse's Neck, Stauning Sunrise, West Coast Penicillin, Røget Cobbler
+Danish Mule, Danhattan, Apricot Danish Old Fashioned, Bread & Wine, Cherry Danish Manhattan, Høstrose, Pink Pot Paloma, Rhubarb Harvest, Smoky Highball, The Other Horse's Neck, Stauning Sunrise, West Coast Penicillin, Røget Cobbler
 
 ## [Wild Distillery Bornholm](https://wilddistillery.dk/blogs/drinksopskrifter)
 
-Gin over Gudhjem, Hyldeblomst Gin & Juice, Hyldeblomst Gin Lemonade, Jordbærdrink, Rabarber Sour, Rosemary Gimlet, Slåen Gin & Tonic, Frozen Mint Gin & Tonic
+Gin over Gudhjem, Hyldeblomst Gin & Juice, Hyldeblomst Gin Lemonade, Jordbærdrink, Rabarbersour, Rosemary Gimlet, Slåen Gin & Tonic, Frozen Mint Gin & Tonic
 
 ## [Vadehavs Spirits](https://www.vadehavsspirits.com/blogs/opskrifter)
 
@@ -48,7 +48,7 @@ Dildicious
 
 ## [Mad og Monopolet](https://madogmonopolet.dk/akvavit-cocktail-opskrift)
 
-Dild and Tonic
+Dild og Tonic
 
 ## [Heering](https://heering.com/recipes)
 
@@ -72,7 +72,7 @@ Gråspurv
 
 ## [Bevco Cocio](https://bevco.dk/blogs/tips-and-tricks/drinks-med-cocio-inspiration)
 
-Cocio med Kaffelikør, Cocio Milkshake, Iskaffe med Cocio, Karamel Cocio
+Cocio med Kaffelikør, Cocio Milkshake, Iskaffe med Cocio, Karamel-Cocio
 
 ## [Madens Verden](https://madensverden.dk/)
 

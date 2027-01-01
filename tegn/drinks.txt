@@ -1,297 +1,297 @@
-# navn | glas | farver fra top til bund | pynt (adskilt af mellemrum) | valg: is, knust, brus, skum, lag
-Stiv Kondiløber | hoej | d9b25a b98a35 | | is brus
-Beruset Kondiløber | hoej | ecd58a d3b04e | | is brus
-Græsplæne | hoej | a5e05a 3fa63a | | is brus
-Astronaut med vodka | hoej | eef3c8 f3c98a e8433f b3122a | | is brus
-Vodka Exotica | hoej | ffd36b f59a2e | appelsin mynte | is brus
-Click Mix | hoej | b5682d 4a1d10 | | is brus
-Big Lick Slush Ice | shake | f7a6d0 e2559f | | knust
-Faxe Kondi Punch | kande | f8ec9a efcf4e | citron agurk | is brus
-Lyserød Bamse | lav | ff9fc0 ec5a8c | slik | is
-Ildræven | lav | ffb43c ef6a1c | | is
-Blå Flagermus | coupe | 3fb4ff 1450c8 | |
-Hvid Cosmopolitan | mart | fdf3e6 f6dcd0 | tranebaer |
-Vintermojito | hoej | ffffff e9f2ea | mynte tranebaer | is brus
-Blå Habanero | lav | 7fd8ff 2a86e0 | | is brus
-Alkoholfri Espresso Martini | mart | 5a3118 1d0d06 | boenner | skum
-Candyfloss-spiren | hoej | a9dcff 6f8cf0 | | is brus
-Junglekongen | lav | 9be04a 58c89a 2b78d8 | | is lag
-Kobraen | lav | 4a4fc8 a58fe0 f4efc4 | blod | is lag
-Rævekilling | coupe | f2a65a c56a28 | appelsin |
-Piña Colada uden rom | shake | fffbe8 fdeeb4 | ananas baer | skum
-Bananacolada | shake | fff4c0 fbdc78 | ananas | skum
-Alkoholfri Gin & Tonic | hoej | f4fbff d5e9f2 | lime | is brus
-Blå Dronning | lav | 58c8d8 1c7fb8 | ananas | is
-Efterårsæble | lav | f0b04c b8651f | citron | is brus
-Blå Pigge | lav | 8fdcff 3a9af0 | baer | is brus
-Alkoholfri Peach Bourbon Smash | lav | f8bd6e d98232 | mynte | is brus
-Litchimusen | coupe | b5e6f0 5ab6dc | slik |
-Alkoholfri Long Island Iced Tea | hoej | c47a34 6a2d10 | lime | is brus
-Vaniljepindsvin | shake | fff1c4 ffd070 | mandler | skum
-Alkoholfri Cosmopolitan | mart | f57a90 d42a50 | lime |
-Sandmusen | lav | ffc84a f59422 | aeble | is
-Alkoholfri Negroni | lav | dc3a22 96140f | skalorange | is
-Alkoholfri Hugo | vin | f6f7d2 e4ecae | mynte | is brus
-Tordenhale | lav | ffe06a fbb240 | skalcitron | is
-Alkoholfri French 75 | coupe | fbf3bc f0dc84 | citron | brus
-Lynmusen | lav | ffe23c fdb813 | baer | is brus
-Violslangen | coupe | a868d8 5a2a9c | skalcitron |
-Grøn Helt | lav | 8fdc5c 2f9a4c | ananas | is brus
-Hindbær og enebær | hoej | ff9fae dc3a5e | melon | is brus
-Røghøgen | coupe | e06a3a a02c18 | blod |
-Alkoholfri Honey Deuce | hoej | e23a62 f6a0a4 f8f0b8 | melon | is
-Påskekylling | hoej | fff08a fdd23c | | is brus
-Alkoholfri Campari Spritz | vin | ff7a3c e23a20 | blod | is brus
-Alkoholfri Champagnecocktail | floejte | fbe6a0 e8b850 | sukker | brus
-Alkoholfri Whiskey Sour | lav | f6c868 dd942e | baer | is skum
-Spirefrø | lav | 6cdcc0 1f9a94 | mynte | is
-Ildhalen | lav | ffbe3a f07a1c | skalorange | is brus
-Chiliøglen | coupe | ff9a3a e0402c | | brus
-Ferskendragen | lav | f4a45c c8642c | chilikant | is
-Blå Skildpadde | lav | 8cd4f4 3490d8 | kiwi | is brus
-Bærskildpadden | lav | b48ae8 6a3cb4 | kiwi | is brus
-Skildpaddeshake | shake | c8f0fa 72c4ea | kiwi | knust
-Matchalarven | lav | 9cc458 587f28 | skalorange | is
-Kiwipuppen | coupe | c4e46c 82b834 | skallime | brus
-Solbærsommerfugl | lav | 9a3c94 521458 | hindbaer | is
-Lavendellarven | coupe | c49ae0 8a50b4 | | brus
-Tamarindpuppen | lav | b4682c 6c3414 | | is
-Bistikket | lav | ffd45c f8a83c | baer | is brus
-Agurkefuglen | lav | e4f4c8 b0d890 | lavendel | is
-Ferskenfuglen | lav | f8b46c dc8238 | | is
-Jasminfuglen | coupe | fbf4dc f0dcb0 | blod | brus
-Lilla Rotte | lav | b05cc4 6c2488 | | is
-Røgrotten | coupe | c07c3c 7c4418 | |
-Efterårsspurven | coupe | f0c86c cc8c34 | skalroed |
-Lilla Pigge | lav | c49cf0 8058cc | floss | is brus
-Violhornet | lav | 9c8cf0 5448c0 | slik | is
-Lilla Konge | lav | e09cdc a454b8 | aeble | is brus
-Månefeen | lav | ffa49c f0646c | baer | is
-Brombærfeen | lav | d4487c 84184c | brombaer | is
-Blåbærnæbdyret | lav | 8ca4f0 4454b8 | skalorange | is brus
-Lille Grøn | coupe | d0ec5c 8cc82c | brombaer | brus
-Alkoholfri Dirty Martini | mart | eef0d0 d0d4a0 | oliven |
-Tranebærmargarita | lav | ec4860 b01838 | rosmarin tranebaer | is
-Alkoholfri Gimlet | coupe | ecf6c8 cce498 | lime |
-Græskarrullen | coupe | fcc478 ec9440 | sukkerkant | skum
-Yuzu og Hylde | lav | fbf2a8 f0da68 | citron | is
-Alkoholfri Bramble | lav | f8f0e4 dc9cb8 7c1c50 | brombaer | knust
-Røget Ananas | lav | ecc05c b87c2c | ananas | is
-Alkoholfri Margarita | lav | f2f4b4 d8e07c | lime | is
-Alkoholfri Pornstar Martini | coupe | ffc43c f08c14 | | skum
-Alkoholfri Bellini | floejte | ffd8a8 f89c6c | | brus
-Alkoholfri Brandy Alexander | coupe | fff4e4 a8683c 5c2c14 | pulver | lag
-Mojito uden rom | hoej | f0f6d4 d0e4a0 | mynte lime | is brus
-Pærespritz | vin | f8f4c0 e4dc80 | | is brus
-Karameløl uden alkohol | krus | fff6e4 e8a848 b46c1c | pulver | lag brus
-Alkoholfri Sex on the Beach | hoej | ffb03c f4743c dc2c4c | | is
-Alkoholfri Manhattan | mart | b84420 6c1810 | baer |
-Alkoholfri Old Fashioned | lav | d8883c 9c4c14 | skalorange | is
-Alkoholfri Jungle Bird | lav | f0644c b42c2c | blod | is
-Mango Mezcal | lav | ffc848 f89820 | chilikant | is brus
-Tiramisudrink | coupe | fff2dc 6c3c1c 2c1408 | pulver | lag
-Vandmelonmojito | hoej | ff9c9c f0545c | mynte | is brus
-Regnbuen | hoej | a8dcff 8cdc54 ffdc48 f0445c | | lag
-Blåbær og Rosmarin | hoej | a088e0 4c3498 | rosmarin blaabaer | is brus
-Efterårsingefær | lav | dc9440 984c18 | citron | is
-Alkoholfri Syllabub | vin | fffaf0 fbecc8 | pulver | skum
+# navn | glas | farver fra top til bund | pynt (adskilt af mellemrum) | valg: is, knust, brus, skum, lag, shot (kun bunden fyldt). Glas: highball, vand, whisky, cocktail, krus (kun varme)
+Stiv Kondiløber | highball | d9b25a b98a35 |  | is brus
+Beruset Kondiløber | highball | ecd58a d3b04e |  | is brus
+Græsplæne | highball | a5e05a 3fa63a |  | is brus
+Astronaut med vodka | highball | eef3c8 f3c98a e8433f b3122a |  | is brus
+Vodka Exotica | highball | ffd36b f59a2e | appelsin mynte | is brus
+Click Mix | highball | b5682d 4a1d10 |  | is brus
+Big Lick Slush Ice | highball | f7a6d0 e2559f |  | knust
+Faxe Kondi Punch | highball | f8ec9a efcf4e | citron agurk | is brus
+Lyserød Bamse | whisky | ff9fc0 ec5a8c | slik | is
+Ildræven | whisky | ffb43c ef6a1c |  | is
+Blå Flagermus | cocktail | 3fb4ff 1450c8 |  |
+Hvid Cosmopolitan | cocktail | fdf3e6 f6dcd0 | tranebaer |
+Vintermojito | highball | ffffff e9f2ea | mynte tranebaer | is brus
+Blå Habanero | vand | 7fd8ff 2a86e0 |  | is brus
+Alkoholfri Espresso Martini | cocktail | 5a3118 1d0d06 | boenner | skum
+Candyfloss-spiren | highball | a9dcff 6f8cf0 |  | is brus
+Junglekongen | whisky | 9be04a 58c89a 2b78d8 |  | is lag
+Kobraen | whisky | 4a4fc8 a58fe0 f4efc4 | blod | is lag
+Rævekilling | cocktail | f2a65a c56a28 | appelsin |
+Piña Colada uden rom | highball | fffbe8 fdeeb4 | ananas baer | skum
+Bananacolada | highball | fff4c0 fbdc78 | ananas | skum
+Alkoholfri Gin & Tonic | highball | f4fbff d5e9f2 | lime | is brus
+Blå Dronning | whisky | 58c8d8 1c7fb8 | ananas | is
+Efterårsæble | vand | f0b04c b8651f | citron | is brus
+Blå Pigge | vand | 8fdcff 3a9af0 | baer | is brus
+Alkoholfri Peach Bourbon Smash | vand | f8bd6e d98232 | mynte | is brus
+Litchimusen | cocktail | b5e6f0 5ab6dc | slik |
+Alkoholfri Long Island Iced Tea | highball | c47a34 6a2d10 | lime | is brus
+Vaniljepindsvin | highball | fff1c4 ffd070 | mandler | skum
+Alkoholfri Cosmopolitan | cocktail | f57a90 d42a50 | lime |
+Sandmusen | whisky | ffc84a f59422 | aeble | is
+Alkoholfri Negroni | whisky | dc3a22 96140f | skalorange | is
+Alkoholfri Hugo | highball | f6f7d2 e4ecae | mynte | is brus
+Tordenhale | whisky | ffe06a fbb240 | skalcitron | is
+Alkoholfri French 75 | cocktail | fbf3bc f0dc84 | citron | brus
+Lynmusen | vand | ffe23c fdb813 | baer | is brus
+Violslangen | cocktail | a868d8 5a2a9c | skalcitron |
+Grøn Helt | vand | 8fdc5c 2f9a4c | ananas | is brus
+Hindbær og enebær | highball | ff9fae dc3a5e | melon | is brus
+Røghøgen | cocktail | e06a3a a02c18 | blod |
+Alkoholfri Honey Deuce | highball | e23a62 f6a0a4 f8f0b8 | melon | is
+Påskekylling | highball | fff08a fdd23c |  | is brus
+Alkoholfri Campari Spritz | highball | ff7a3c e23a20 | blod | is brus
+Alkoholfri Champagnecocktail | cocktail | fbe6a0 e8b850 | sukker | brus
+Alkoholfri Whiskey Sour | whisky | f6c868 dd942e | baer | is skum
+Spirefrø | whisky | 6cdcc0 1f9a94 | mynte | is
+Ildhalen | vand | ffbe3a f07a1c | skalorange | is brus
+Chiliøglen | cocktail | ff9a3a e0402c |  | brus
+Ferskendragen | whisky | f4a45c c8642c | chilikant | is
+Blå Skildpadde | vand | 8cd4f4 3490d8 | kiwi | is brus
+Bærskildpadden | vand | b48ae8 6a3cb4 | kiwi | is brus
+Skildpaddeshake | highball | c8f0fa 72c4ea | kiwi | knust
+Matchalarven | whisky | 9cc458 587f28 | skalorange | is
+Kiwipuppen | cocktail | c4e46c 82b834 | skallime | brus
+Solbærsommerfugl | whisky | 9a3c94 521458 | hindbaer | is
+Lavendellarven | cocktail | c49ae0 8a50b4 |  | brus
+Tamarindpuppen | whisky | b4682c 6c3414 |  | is
+Bistikket | vand | ffd45c f8a83c | baer | is brus
+Agurkefuglen | whisky | e4f4c8 b0d890 | lavendel | is
+Ferskenfuglen | whisky | f8b46c dc8238 |  | is
+Jasminfuglen | cocktail | fbf4dc f0dcb0 | blod | brus
+Lilla Rotte | whisky | b05cc4 6c2488 |  | is
+Røgrotten | cocktail | c07c3c 7c4418 |  |
+Efterårsspurven | cocktail | f0c86c cc8c34 | skalroed |
+Lilla Pigge | vand | c49cf0 8058cc | floss | is brus
+Violhornet | whisky | 9c8cf0 5448c0 | slik | is
+Lilla Konge | vand | e09cdc a454b8 | aeble | is brus
+Månefeen | whisky | ffa49c f0646c | baer | is
+Brombærfeen | whisky | d4487c 84184c | brombaer | is
+Blåbærnæbdyret | vand | 8ca4f0 4454b8 | skalorange | is brus
+Lille Grøn | cocktail | d0ec5c 8cc82c | brombaer | brus
+Alkoholfri Dirty Martini | cocktail | eef0d0 d0d4a0 | oliven |
+Tranebærmargarita | whisky | ec4860 b01838 | rosmarin tranebaer | is
+Alkoholfri Gimlet | cocktail | ecf6c8 cce498 | lime |
+Græskarrullen | cocktail | fcc478 ec9440 | sukkerkant | skum
+Yuzu og Hylde | whisky | fbf2a8 f0da68 | citron | is
+Alkoholfri Bramble | whisky | f8f0e4 dc9cb8 7c1c50 | brombaer | knust
+Røget Ananas | whisky | ecc05c b87c2c | ananas | is
+Alkoholfri Margarita | whisky | f2f4b4 d8e07c | lime | is
+Alkoholfri Pornstar Martini | cocktail | ffc43c f08c14 |  | skum
+Alkoholfri Bellini | cocktail | ffd8a8 f89c6c |  | brus
+Alkoholfri Brandy Alexander | cocktail | fff4e4 a8683c 5c2c14 | pulver | lag
+Mojito uden rom | highball | f0f6d4 d0e4a0 | mynte lime | is brus
+Pærespritz | highball | f8f4c0 e4dc80 |  | is brus
+Karameløl uden alkohol | vand | fff6e4 e8a848 b46c1c | pulver | lag brus
+Alkoholfri Sex on the Beach | highball | ffb03c f4743c dc2c4c |  | is
+Alkoholfri Manhattan | cocktail | b84420 6c1810 | baer |
+Alkoholfri Old Fashioned | whisky | d8883c 9c4c14 | skalorange | is
+Alkoholfri Jungle Bird | whisky | f0644c b42c2c | blod | is
+Mango Mezcal | vand | ffc848 f89820 | chilikant | is brus
+Tiramisudrink | cocktail | fff2dc 6c3c1c 2c1408 | pulver | lag
+Vandmelonmojito | highball | ff9c9c f0545c | mynte | is brus
+Regnbuen | highball | a8dcff 8cdc54 ffdc48 f0445c |  | lag
+Blåbær og Rosmarin | highball | a088e0 4c3498 | rosmarin blaabaer | is brus
+Efterårsingefær | whisky | dc9440 984c18 | citron | is
+Alkoholfri Syllabub | cocktail | fffaf0 fbecc8 | pulver | skum
 # Danske drinks. Kilderne står i KILDER-DANSKE.md
-Marsmand Shot | shot | fffaf0 8a5230 6a3a1c | pulver | skum
-Lakridskugle Shot | shot | 5a3524 2c1812 |  |
-Skildpadde Shot | shot | e8c48c c8904c | pulver |
-Råstoffstang Shot | shot | 6a4418 2a1810 | sukkerkant |
-Risengrød Shot | shot | fff2dc ecd4a8 | pulver |
-Nisseshot | shot | fffaf0 e8485c c42840 |  | skum
-Brændte Mandler Shot | shot | d8984c a8602c | mandler |
-Tiramisu Shot | shot | fffaf0 6c3c1c 3c1c0c | pulver | skum
-Bismarck Shot | shot | f06c7c d83850 |  |
-After 8 Shot | shot | 8a5c3c 5a3420 |  |
-Marcipanbrød Shot | shot | 9c6438 6c3c1c |  |
-Risalamande Shot | shot | b01830 fff4e0 f4e0bc |  | lag
-Romkugle Shot | shot | 6c4024 3c2010 | pulver |
-Juleskum Shot | shot | ffe4e4 f8a8b0 |  |
-Raw Beauty On Ice | shot | 8c5428 2c1810 |  |
-Karamel og Mint | hoej | a8744c 6c4024 | mynte | is
-Blue Breeze | hoej | 8cd4f4 2c8cdc |  | is brus
-Mint Latte | hoej | f4e4d0 a87c54 6c4428 |  | is lag
-Pebermyntetonic | hoej | eefaf4 c8ece0 | mynte | is brus
-Minto | hoej | f0faf4 d0f0e0 | mynte | is brus
-Marcipanbrød | hoej | a87448 74441f |  | is
-Sommer Twist | hoej | ffd884 f47c74 | citron | is brus
-Apple Pie Vanilla | hoej | f8dc84 e4ac40 | aeble | is brus
-Coffio | shake | fffaf0 8a5a38 4c2814 | pulver | skum
-Strawberry Bomb | hoej | ff9c9c e02c44 | baer | is brus
-The Liquorice Granate | hoej | c42c4c 6c1028 |  | is
-Sweet Sprite Granate | hoej | f0909c b82848 | lime | is brus
-Frozen Hvid Læske | shake | fdf4dc f0dca4 | lime mynte | knust
-Frozen Kung Fu | shake | c8b49c 6c5444 | lime | knust skum
-Frozen Filur | shake | ffb45c f0485c | appelsin | knust lag
-Frozen Astronaut | shake | fcb0b4 e8505c | lime baer | knust
-Raw Dalgona Caramel | hoej | b87c44 fdf0dc ecd0a0 |  | skum lag is
-Strawberry Delight | shake | fff0ec f8a0ac | baer | skum
-Raw Power | hoej | d8c0a4 8c6848 |  | is
-Fruity Ice Blend | shake | ffdce0 f498a8 | baer | skum
-Dark and Creamy | shake | d4c4b4 847060 |  | skum
-Choco Liquorice | hoej | 84563c 3c2014 |  | is
-Raw Orange | hoej | ff9c30 803c14 | appelsin | is brus lag
-Black Cola | hoej | 5c2c18 1c0c08 | lime | is brus
-Caramel Ginger Beer | krus | f4dca0 d8a450 | lime | is brus
-Caramel Frappuccino | shake | fffaf0 c89464 9c6438 |  | skum
-Raw Caramel Cola | hoej | 9c5428 3c1a0c | lime | is brus
-Raw Caramel Espressotini | mart | d8a870 5c3018 | boenner | skum
-Raw Caramel Milkshake | shake | b8845c 6c4024 |  | skum
-Nordic White Russian | lav | fff4e0 ecd8b0 | rosmarin | is
-Ginger Caramel | lav | f0cc84 d09848 |  | is brus
-Danish Summer | hoej | ffb0b0 f05c70 | mynte baer | is brus
-Strawberry Rhubarb Tonic | vin | ffc0c0 f0687c | lime | is brus
-Fruity Party Punch | kande | ff9ca0 e03c54 | baer | is brus
-Bananskum Shots | shot | 8a6430 4c2c14 |  |
-Choko Lakrids Shots | shot | 4c2c1c 20120c |  |
-Choko Marcipan Shots | shot | 7c4824 44240f | mandler |
-Choko Milk Shots | shot | fffaf0 9c6844 6c3c20 |  | skum
-Choko Mint Shots | shot | 5c3c28 2c1a10 | mynte |
-Choko Orange Shots | shot | 8c4c1c 40200c |  |
-Lemon Spritz | vin | fdf4b0 f8dc58 | citron | is brus
-Sour Barber | lav | fcb8b0 ec7880 | aeble | is
-White Dane | lav | fff6e8 3c241c 1c100c | pulver | is lag
-Solbærsorbet | hoej | c88cc4 5c1c5c | brombaer | is brus
-Solbærlemonade | hoej | f0d8ec b468a8 | citron | is brus
-Raspberry Spritzer | floejte | ffc8cc f08090 | hindbaer | brus
-Solstang | hoej | ffdc6c f0503c | citron | is brus lag
-Ananas Split | hoej | 8c4c1c 3c1c0c | ananas | is brus
-Woofle | hoej | fff0c4 f4cc64 | ananas | is
-Rainforest | hoej | ffa83c f0584c | appelsin | is brus
-Moonlight | hoej | d8bce4 6c3484 | citron | is brus
-The Green House | hoej | f8eca0 dcc048 | aeble | is
-Must Have | hoej | f8c468 8c2c5c |  | is brus lag
-Piñango | hoej | ffe480 f8b434 | ananas | is brus
-Mango Sunrise | hoej | ffb43c e0603c 7c1c44 | appelsin | is brus lag
-Exotic Colada | shake | fff0c0 fcd068 | ananas | is
-Viva la Vida | hoej | fff0f0 f8b0b8 | baer | is brus
-Summer Sunrise | hoej | ff8c5c e02c34 |  | is brus
-Tango Orango | hoej | fffaf0 ffb43c f08c20 | appelsin | is skum
-Fluffy Fruit Salad | hoej | ffd4b0 f0705c | ananas | is brus
-Pacific Dream | hoej | ffc068 f0684c | appelsin | is brus
+Marsmandshot | vand | fffaf0 8a5230 6a3a1c | pulver | skum shot
+Lakridskugleshot | vand | 5a3524 2c1812 |  | shot
+Skildpaddeshot | vand | e8c48c c8904c | pulver | shot
+Råstoffstangshot | vand | 6a4418 2a1810 | sukkerkant | shot
+Risengrødsshot | vand | fff2dc ecd4a8 | pulver | shot
+Nisseshot | vand | fffaf0 e8485c c42840 |  | skum shot
+Brændte mandler-shot | vand | d8984c a8602c | mandler | shot
+Tiramisushot | vand | fffaf0 6c3c1c 3c1c0c | pulver | skum shot
+Bismarckshot | vand | f06c7c d83850 |  | shot
+After 8 Shot | vand | 8a5c3c 5a3420 |  | shot
+Marcipanbrødsshot | vand | 9c6438 6c3c1c |  | shot
+Risalamandeshot | vand | b01830 fff4e0 f4e0bc |  | lag shot
+Romkugleshot | vand | 6c4024 3c2010 | pulver | shot
+Juleskumsshot | vand | ffe4e4 f8a8b0 |  | shot
+Raw Beauty On Ice | vand | 8c5428 2c1810 |  | shot
+Karamel og Mint | highball | a8744c 6c4024 | mynte | is
+Blue Breeze | highball | 8cd4f4 2c8cdc |  | is brus
+Mint Latte | highball | f4e4d0 a87c54 6c4428 |  | is lag
+Pebermyntetonic | highball | eefaf4 c8ece0 | mynte | is brus
+Minto | highball | f0faf4 d0f0e0 | mynte | is brus
+Marcipanbrød | highball | a87448 74441f |  | is
+Sommer Twist | highball | ffd884 f47c74 | citron | is brus
+Apple Pie Vanilla | highball | f8dc84 e4ac40 | aeble | is brus
+Coffio | highball | fffaf0 8a5a38 4c2814 | pulver | skum
+Strawberry Bomb | highball | ff9c9c e02c44 | baer | is brus
+The Liquorice Granate | highball | c42c4c 6c1028 |  | is
+Sweet Sprite Granate | highball | f0909c b82848 | lime | is brus
+Frozen Hvid Læske | highball | fdf4dc f0dca4 | lime mynte | knust
+Frozen Kung Fu | highball | c8b49c 6c5444 | lime | knust skum
+Frozen Filur | highball | ffb45c f0485c | appelsin | knust lag
+Frozen Astronaut | highball | fcb0b4 e8505c | lime baer | knust
+Raw Dalgona Caramel | highball | b87c44 fdf0dc ecd0a0 |  | skum lag is
+Strawberry Delight | highball | fff0ec f8a0ac | baer | skum
+Raw Power | highball | d8c0a4 8c6848 |  | is
+Fruity Ice Blend | highball | ffdce0 f498a8 | baer | skum
+Dark and Creamy | highball | d4c4b4 847060 |  | skum
+Choco Liquorice | highball | 84563c 3c2014 |  | is
+Raw Orange | highball | ff9c30 803c14 | appelsin | is brus lag
+Black Cola | highball | 5c2c18 1c0c08 | lime | is brus
+Caramel Ginger Beer | vand | f4dca0 d8a450 | lime | is brus
+Caramel Frappuccino | highball | fffaf0 c89464 9c6438 |  | skum
+Raw Caramel Cola | highball | 9c5428 3c1a0c | lime | is brus
+Raw Caramel Espressotini | cocktail | d8a870 5c3018 | boenner | skum
+Raw Caramel Milkshake | highball | b8845c 6c4024 |  | skum
+Nordic White Russian | whisky | fff4e0 ecd8b0 | rosmarin | is
+Ginger Caramel | vand | f0cc84 d09848 |  | is brus
+Danish Summer | highball | ffb0b0 f05c70 | mynte baer | is brus
+Strawberry Rhubarb Tonic | highball | ffc0c0 f0687c | lime | is brus
+Fruity Party Punch | highball | ff9ca0 e03c54 | baer | is brus
+Bananskum Shots | vand | 8a6430 4c2c14 |  | shot
+Choko Lakrids Shots | vand | 4c2c1c 20120c |  | shot
+Choko Marcipan Shots | vand | 7c4824 44240f | mandler | shot
+Choko Milk Shots | vand | fffaf0 9c6844 6c3c20 |  | skum shot
+Choko Mint Shots | vand | 5c3c28 2c1a10 | mynte | shot
+Choko Orange Shots | vand | 8c4c1c 40200c |  | shot
+Lemon Spritz | highball | fdf4b0 f8dc58 | citron | is brus
+Sour Barber | whisky | fcb8b0 ec7880 | aeble | is
+White Dane | whisky | fff6e8 3c241c 1c100c | pulver | is lag
+Solbærsorbet | highball | c88cc4 5c1c5c | brombaer | is brus
+Solbærlemonade | highball | f0d8ec b468a8 | citron | is brus
+Raspberry Spritzer | cocktail | ffc8cc f08090 | hindbaer | brus
+Solstang | highball | ffdc6c f0503c | citron | is brus lag
+Ananas Split | highball | 8c4c1c 3c1c0c | ananas | is brus
+Woofle | highball | fff0c4 f4cc64 | ananas | is
+Rainforest | highball | ffa83c f0584c | appelsin | is brus
+Moonlight | highball | d8bce4 6c3484 | citron | is brus
+The Green House | highball | f8eca0 dcc048 | aeble | is
+Must Have | highball | f8c468 8c2c5c |  | is brus lag
+Piñango | highball | ffe480 f8b434 | ananas | is brus
+Mango Sunrise | highball | ffb43c e0603c 7c1c44 | appelsin | is brus lag
+Exotic Colada | highball | fff0c0 fcd068 | ananas | is
+Viva la Vida | highball | fff0f0 f8b0b8 | baer | is brus
+Summer Sunrise | highball | ff8c5c e02c34 |  | is brus
+Tango Orango | highball | fffaf0 ffb43c f08c20 | appelsin | is skum
+Fluffy Fruit Salad | highball | ffd4b0 f0705c | ananas | is brus
+Pacific Dream | highball | ffc068 f0684c | appelsin | is brus
 Kafforange | krus | 5c3018 2c140a | skalorange |
 Caramelatté | krus | fffaf0 b07c50 7c4c28 |  | skum
-Midnight Melon | hoej | f04c5c a81830 | lime | is
-Creamy Passion | hoej | ffe4a0 fcb03c | appelsin | is
-Spicy Hurricane | lav | ffdc6c f4a02c | ananas | is
-Samba | hoej | c4f07c 50b83c | ananas | is brus
-Pinky Coco Loco | lav | ffe4e4 f8a4b0 |  | is
-10 Lyserøde Elefanter | shake | fffaf0 ff8c9c e83c58 | baer | is skum
-Naughty Bottom | hoej | ffcc84 e83c48 | lime | is brus lag
-Trefarvet Is | hoej | e8a8a0 a8644c 5c3020 |  | is lag
-Ævle Bævle | hoej | f8e08c e4b440 | aeble | is
-Fresh Bite | hoej | fcd0a0 f07c6c | aeble | is brus
-Crispy Caramel | hoej | fce4a0 e4b04c | aeble | is brus
-Passion Twist | hoej | fce488 ecb43c | aeble | is
-Hindbærlæske | hoej | b4e874 e8506c | hindbaer | is brus lag
-Sun Kiss | hoej | ffac3c f05c50 | appelsin | is brus
-Melon Dream | hoej | fffaf0 ffd45c f87468 | ananas | is skum
-Laber Larve | hoej | 8c4820 38180a |  | is brus
-Sommerstang | hoej | a05c28 4c200c | citron | is brus
-Princess | hoej | f88c94 d02c44 | tranebaer | is brus
-Cuba Hot Shot | shot | fffaf0 4c2812 c8883c |  | skum lag
-Skumbanan | shot | a87c44 6c4824 |  |
-The Milky Way | hoej | fff8e8 f4dcb0 |  | is
-Cubanasplit | lav | fff4c8 f4dc90 |  | is
-Sex in the Field | hoej | fcdc90 f08468 | aeble baer | is
-Mambo | hoej | ffc4c0 e84458 | citron | is brus
+Midnight Melon | highball | f04c5c a81830 | lime | is
+Creamy Passion | highball | ffe4a0 fcb03c | appelsin | is
+Spicy Hurricane | whisky | ffdc6c f4a02c | ananas | is
+Samba | highball | c4f07c 50b83c | ananas | is brus
+Pinky Coco Loco | whisky | ffe4e4 f8a4b0 |  | is
+10 Lyserøde Elefanter | highball | fffaf0 ff8c9c e83c58 | baer | is skum
+Naughty Bottom | highball | ffcc84 e83c48 | lime | is brus lag
+Trefarvet Is | highball | e8a8a0 a8644c 5c3020 |  | is lag
+Ævle Bævle | highball | f8e08c e4b440 | aeble | is
+Fresh Bite | highball | fcd0a0 f07c6c | aeble | is brus
+Crispy Caramel | highball | fce4a0 e4b04c | aeble | is brus
+Passion Twist | highball | fce488 ecb43c | aeble | is
+Hindbærlæske | highball | b4e874 e8506c | hindbaer | is brus lag
+Sun Kiss | highball | ffac3c f05c50 | appelsin | is brus
+Melon Dream | highball | fffaf0 ffd45c f87468 | ananas | is skum
+Laber Larve | highball | 8c4820 38180a |  | is brus
+Sommerstang | highball | a05c28 4c200c | citron | is brus
+Princess | highball | f88c94 d02c44 | tranebaer | is brus
+Cuba Hot Shot | vand | fffaf0 4c2812 c8883c |  | skum lag shot
+Skumbanan | vand | a87c44 6c4824 |  | shot
+The Milky Way | highball | fff8e8 f4dcb0 |  | is
+Cubanasplit | whisky | fff4c8 f4dc90 |  | is
+Sex in the Field | highball | fcdc90 f08468 | aeble baer | is
+Mambo | highball | ffc4c0 e84458 | citron | is brus
 Cuba Latte | krus | fffaf0 6c3c1c 3c1c0c |  | skum
-Tiger | hoej | ffc454 f0902c | appelsin | is brus
-Haiti | hoej | fffaf0 ffd870 f49450 | baer | is skum
-Jordbærhøst | shake | fff0f0 f8a8b4 | baer | is
-Strawberry Kiss | hoej | fcecb0 f49c8c | baer | is
-Orange Knas | hoej | 8c5434 502c18 | skalorange | is
-Polarbjørn | hoej | fff0a0 f8d050 | ananas | is
-Epo | lav | e0a050 b06820 |  | is
-Kongen af Danmark | coupe | ffe8e4 e0586c b83048 |  | skum
-Frank's Inferno | hoej | ffc048 f89030 d83038 | appelsin | is lag
-Stormy Bornholmer | krus | d8a460 7c3c18 | lime | is brus lag
-Akva Sour | coupe | fffaf0 f8ecb4 f0dc88 | citron | skum
-Figentonic | hoej | f0dcc8 c89474 |  | is brus
-Nordic Paloma | hoej | ffd0c0 f8a090 | blod | is brus
-Nordic Passion | hoej | ffe08c f0a434 | lime | is brus
-White Cuban | lav | fff6e8 a47850 4c2814 |  | is lag
-Creamy Caramel Delight | lav | e8cca4 b4845c |  | is
-Brewed Island Bliss | lav | 8c5430 44220f | boenner | is
-Rhubarb Sour | coupe | fff4f0 f8b4b4 f09098 |  | skum
-Figen og Ingefær | krus | ecd0a0 b87850 | lime | is brus
-Kiwi King | lav | d4ec8c 94c048 | kiwi | is
-Nexø Royal | lav | fce8a0 ecb844 | mynte | is
-Bornholmsk Lemonade | hoej | fcf4c0 f0d060 | citron | is brus
-Varm Sommer | hoej | ffa060 e8483c | blod | is brus
-Nordic Piña Colada | shake | fffce8 fceca8 | ananas | is skum
-Fig Spritz | kande | fcecc4 f0c890 |  | is brus
-Little Elf | coupe | ecc49c c48058 | lime |
-Honning Hjerte | coupe | fceca4 f0c450 | citron |
-Snowflakes | vin | fafcff e0ecf4 | rosmarin | is brus
-Yuletide Breeze | hoej | fcecb8 e8c46c | lime | is brus
-Nordic Santa Claus | lav | e84c30 a81c18 | skalorange | is
-Old Fashioned Reindeer | lav | e09c40 a85c1c | skalorange | is
-Purple Royal | coupe | f8f0ff c8a8ec a880d8 | lavendel | skum
-Cherry Love | hoej | d87848 8c1c24 |  | is brus
-Cherry Tonic | hoej | f08c94 a01c34 | citron | is brus
-Frederiksdal Bronx | mart | f08848 c84028 | skalorange |
-Lolland Libre | hoej | 7c2c1c 3c0c10 | lime | is brus
-Lolland Lovestorm | hoej | f0586c a81430 |  | is brus
-Nordic Bramble | lav | f8c4c8 b0243c | lime | is brus lag
-Peach, Cherry and Love | hoej | ffb848 c83038 | appelsin | is lag
-Cherry Spritz | vin | f49088 c03040 | appelsin | is brus
-Cherry Raspberry | hoej | f88c9c c02848 | hindbaer | is brus
-Cherry Flower | hoej | d83c4c 7c1020 | appelsin | is brus
-Cherry Kir | hoej | f07078 a81c30 | appelsin | is brus
-Danish Mule | krus | fce4a8 d8a04c | lime | is brus
-Danhattan | coupe | c04c20 7c2010 | baer |
-Apricot Danish Old Fashioned | lav | eca040 b86420 | skalorange | is
-Bread & Wine | lav | b85030 74201c |  | is
-Cherry Danish Manhattan | coupe | b83420 701410 | baer |
-Høst Rose | coupe | f89478 d84c44 |  |
-Pink Pot Paloma | hoej | ffc8b0 f09078 | blod | is brus
-Rhubarb Harvest | hoej | fcb8b0 e87c84 | hindbaer | is brus
-Smoky Highball | hoej | f8dc9c d8a44c | citron | is brus
-The Other Horse's Neck | hoej | f4d08c d09840 | skalorange | is brus
-Stauning Sunrise | hoej | ffdccc f8a498 | blod | is brus
-West Coast Penicillin | hoej | fce8a8 dcac50 | citron | is brus
-Røget Cobbler | lav | f0b860 c47c30 | citron | is
-Gin over Gudhjem | vin | ffd878 f8a024 | appelsin | is brus
-Hyldeblomst Gin & Juice | lav | fcf8d4 f0e4a0 | citron | is brus
-Hyldeblomst Gin Lemonade | hoej | fcf8cc f4e890 | citron mynte | is brus
-Jordbærdrink | lav | ffb4b4 f06c78 | baer | is brus
-Rabarber Sour | coupe | fff0f0 fcb0b8 f0909c |  | skum
-Rosemary Gimlet | coupe | eef4d4 d4e4a8 | rosmarin |
-Slåen Gin & Tonic | vin | f4886c a82c48 | appelsin | is brus
-Frozen Mint Gin & Tonic | lav | f4fcf0 d8f0dc | mynte skallime | is
-Don Collins | hoej | fcfae0 f0ecb8 | agurk | is brus
-Vargarita | coupe | f4f8d0 dce8a0 | sukkerkant lime |
-Ækvatonic | vin | f8fcf0 e0f0d8 | agurk | is brus
-Flyversjus | hoej | fcfce0 f0f0b0 | lime | is brus
-Zipper | lav | c07cb0 5c1850 | brombaer mynte | is brus
-Vadehavsgin med Lemon | hoej | fcf0b8 ecd070 | citron | is brus
-Nordisk Mojito | hoej | ecf8d4 b8e090 | mynte lime | knust
-Akvavit Old Fashioned | lav | f4d494 dca048 | sukker skalorange | is
-Nordisk Manhattan | coupe | e08c48 b0501c | baer |
-Scandi Daiquiri | coupe | f4fae0 dcecb0 | lime |
-Nordic Negroni | lav | f0582c b82014 | appelsin | is
-Snaps & Tonic | hoej | fcfce8 ecf0c8 | citron | is brus
-Dildicious | coupe | fafcf0 d8ecb0 bcdc88 | agurk | skum
-Dild and Tonic | hoej | f4fcec d8ecc8 |  | is brus
-Heering Copenhagen | coupe | e84c50 b01c30 |  |
-Heering Old Fashioned | lav | b83c20 701810 | baer | is
-Heering Junglebird | lav | f0844c b03424 | ananas | is
-Copenhagen | coupe | f07068 c03440 | skalorange |
+Tiger | highball | ffc454 f0902c | appelsin | is brus
+Haiti | highball | fffaf0 ffd870 f49450 | baer | is skum
+Jordbærhøst | highball | fff0f0 f8a8b4 | baer | is
+Strawberry Kiss | highball | fcecb0 f49c8c | baer | is
+Orange Knas | highball | 8c5434 502c18 | skalorange | is
+Polarbjørn | highball | fff0a0 f8d050 | ananas | is
+Epo | whisky | e0a050 b06820 |  | is
+Kongen af Danmark | cocktail | ffe8e4 e0586c b83048 |  | skum
+Frank's Inferno | highball | ffc048 f89030 d83038 | appelsin | is lag
+Stormy Bornholmer | vand | d8a460 7c3c18 | lime | is brus lag
+Akva Sour | cocktail | fffaf0 f8ecb4 f0dc88 | citron | skum
+Figentonic | highball | f0dcc8 c89474 |  | is brus
+Nordic Paloma | highball | ffd0c0 f8a090 | blod | is brus
+Nordic Passion | highball | ffe08c f0a434 | lime | is brus
+White Cuban | whisky | fff6e8 a47850 4c2814 |  | is lag
+Creamy Caramel Delight | whisky | e8cca4 b4845c |  | is
+Brewed Island Bliss | whisky | 8c5430 44220f | boenner | is
+Rhubarb Sour | cocktail | fff4f0 f8b4b4 f09098 |  | skum
+Figen og Ingefær | vand | ecd0a0 b87850 | lime | is brus
+Kiwi King | whisky | d4ec8c 94c048 | kiwi | is
+Nexø Royal | whisky | fce8a0 ecb844 | mynte | is
+Bornholmsk Lemonade | highball | fcf4c0 f0d060 | citron | is brus
+Varm Sommer | highball | ffa060 e8483c | blod | is brus
+Nordic Piña Colada | highball | fffce8 fceca8 | ananas | is skum
+Fig Spritz | highball | fcecc4 f0c890 |  | is brus
+Little Elf | cocktail | ecc49c c48058 | lime |
+Honninghjerte | cocktail | fceca4 f0c450 | citron |
+Snowflakes | highball | fafcff e0ecf4 | rosmarin | is brus
+Yuletide Breeze | highball | fcecb8 e8c46c | lime | is brus
+Nordic Santa Claus | whisky | e84c30 a81c18 | skalorange | is
+Old Fashioned Reindeer | whisky | e09c40 a85c1c | skalorange | is
+Purple Royal | cocktail | f8f0ff c8a8ec a880d8 | lavendel | skum
+Cherry Love | highball | d87848 8c1c24 |  | is brus
+Cherry Tonic | highball | f08c94 a01c34 | citron | is brus
+Frederiksdal Bronx | cocktail | f08848 c84028 | skalorange |
+Lolland Libre | highball | 7c2c1c 3c0c10 | lime | is brus
+Lolland Lovestorm | highball | f0586c a81430 |  | is brus
+Nordic Bramble | vand | f8c4c8 b0243c | lime | is brus lag
+Peach, Cherry and Love | highball | ffb848 c83038 | appelsin | is lag
+Cherry Spritz | highball | f49088 c03040 | appelsin | is brus
+Cherry Raspberry | highball | f88c9c c02848 | hindbaer | is brus
+Cherry Flower | highball | d83c4c 7c1020 | appelsin | is brus
+Cherry Kir | highball | f07078 a81c30 | appelsin | is brus
+Danish Mule | vand | fce4a8 d8a04c | lime | is brus
+Danhattan | cocktail | c04c20 7c2010 | baer |
+Apricot Danish Old Fashioned | whisky | eca040 b86420 | skalorange | is
+Bread & Wine | whisky | b85030 74201c |  | is
+Cherry Danish Manhattan | cocktail | b83420 701410 | baer |
+Høstrose | cocktail | f89478 d84c44 |  |
+Pink Pot Paloma | highball | ffc8b0 f09078 | blod | is brus
+Rhubarb Harvest | highball | fcb8b0 e87c84 | hindbaer | is brus
+Smoky Highball | highball | f8dc9c d8a44c | citron | is brus
+The Other Horse's Neck | highball | f4d08c d09840 | skalorange | is brus
+Stauning Sunrise | highball | ffdccc f8a498 | blod | is brus
+West Coast Penicillin | highball | fce8a8 dcac50 | citron | is brus
+Røget Cobbler | whisky | f0b860 c47c30 | citron | is
+Gin over Gudhjem | highball | ffd878 f8a024 | appelsin | is brus
+Hyldeblomst Gin & Juice | vand | fcf8d4 f0e4a0 | citron | is brus
+Hyldeblomst Gin Lemonade | highball | fcf8cc f4e890 | citron mynte | is brus
+Jordbærdrink | vand | ffb4b4 f06c78 | baer | is brus
+Rabarbersour | cocktail | fff0f0 fcb0b8 f0909c |  | skum
+Rosemary Gimlet | cocktail | eef4d4 d4e4a8 | rosmarin |
+Slåen Gin & Tonic | highball | f4886c a82c48 | appelsin | is brus
+Frozen Mint Gin & Tonic | whisky | f4fcf0 d8f0dc | mynte skallime | is
+Don Collins | highball | fcfae0 f0ecb8 | agurk | is brus
+Vargarita | cocktail | f4f8d0 dce8a0 | sukkerkant lime |
+Ækvatonic | highball | f8fcf0 e0f0d8 | agurk | is brus
+Flyversjus | highball | fcfce0 f0f0b0 | lime | is brus
+Zipper | vand | c07cb0 5c1850 | brombaer mynte | is brus
+Vadehavsgin med Lemon | highball | fcf0b8 ecd070 | citron | is brus
+Nordisk Mojito | highball | ecf8d4 b8e090 | mynte lime | knust
+Akvavit Old Fashioned | whisky | f4d494 dca048 | sukker skalorange | is
+Nordisk Manhattan | cocktail | e08c48 b0501c | baer |
+Scandi Daiquiri | cocktail | f4fae0 dcecb0 | lime |
+Nordic Negroni | whisky | f0582c b82014 | appelsin | is
+Snaps & Tonic | highball | fcfce8 ecf0c8 | citron | is brus
+Dildicious | cocktail | fafcf0 d8ecb0 bcdc88 | agurk | skum
+Dild og Tonic | highball | f4fcec d8ecc8 |  | is brus
+Heering Copenhagen | cocktail | e84c50 b01c30 |  |
+Heering Old Fashioned | whisky | b83c20 701810 | baer | is
+Heering Junglebird | whisky | f0844c b03424 | ananas | is
+Copenhagen | cocktail | f07068 c03440 | skalorange |
 Kaffesnaps | krus | 6c3c1c 2c140a |  | skum
-Akvavit Spritz | vin | fcf8d0 f0e494 | citron | is brus
-Rabarber og Hyldeblomst | hoej | fce0dc f8b0b4 | mynte | is brus
+Akvavit Spritz | highball | fcf8d0 f0e494 | citron | is brus
+Rabarber og Hyldeblomst | highball | fce0dc f8b0b4 | mynte | is brus
 Kaffepunch | krus | 5c3018 24100a |  |
-Gråspurv | hoej | fcf0d0 f4d0a8 | citron | is brus
-Cocio med Kaffelikør | hoej | 8c5c3c 4c2814 |  | is
-Cocio Milkshake | shake | ecd4bc a87c5c | pulver | skum
-Iskaffe med Cocio | hoej | ac7c54 5c3418 |  | is
-Karamel Cocio | lav | a8744c 6c4024 |  | is
+Gråspurv | highball | fcf0d0 f4d0a8 | citron | is brus
+Cocio med Kaffelikør | highball | 8c5c3c 4c2814 |  | is
+Cocio Milkshake | highball | ecd4bc a87c5c | pulver | skum
+Iskaffe med Cocio | highball | ac7c54 5c3418 |  | is
+Karamel-Cocio | whisky | a8744c 6c4024 |  | is
 Hvid Gløgg | krus | fcecb0 e8c468 | appelsin |
-Skumbanan med Pisang | hoej | a88c50 5c5024 |  | is
+Skumbanan med Pisang | highball | a88c50 5c5024 |  | is
 Varm Solbærrom | krus | a82c4c 4c1028 |  |
 Hyldebærtoddy | krus | 8c1c4c 3c0c28 |  |
 Krydret Rødvinstoddy | krus | a02034 4c0c18 | appelsin |

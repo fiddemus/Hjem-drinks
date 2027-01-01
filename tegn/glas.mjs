@@ -1,19 +1,23 @@
+import { slib } from './slib.mjs';
 // Glassenes form og væsken i dem. Et glas er en liste af [y, halv bredde] fra kant til bund, så væsken altid følger glasset.
 export const B = 288, H = 360, MIDT = 144, BORD = 322;
+// Frederiks egne glas fra Lyngby Glas med mål fra Imerco: højde og bredde passer til hinanden i hvert glas.
+// Kruset bliver kun brugt til varme drikke, som krystal ikke kan tåle.
 const GLAS = {
-  hoej: { form: [[84, 49], [200, 45], [306, 41], [316, 38]], fyld: 108, bund: 308 },
-  lav: { form: [[168, 70], [240, 66], [304, 60], [316, 54]], fyld: 192, bund: 304 },
-  coupe: { form: [[112, 88], [140, 85], [168, 70], [190, 42], [202, 14], [206, 4]], fyld: 124, bund: 204, stilk: 206 },
-  mart: { form: [[106, 92], [140, 63], [175, 32], [203, 7], [207, 4]], fyld: 120, bund: 204, stilk: 207 },
-  vin: { form: [[82, 50], [120, 64], [155, 68], [190, 58], [216, 30], [226, 5]], fyld: 122, bund: 224, stilk: 226 },
-  floejte: { form: [[64, 25], [110, 30], [170, 28], [220, 15], [240, 4]], fyld: 88, bund: 236, stilk: 240 },
-  shake: { form: [[80, 56], [120, 50], [170, 44], [220, 46], [262, 34], [284, 10]], fyld: 98, bund: 282, stilk: 284 },
-  shot: { form: [[156, 52], [236, 45], [302, 38], [316, 35]], fyld: 178, bund: 298 },
+  highball: { form: [[86, 52], [200, 50], [304, 48], [318, 47]], fyld: 112, bund: 302, slib: 'melodia' },
+  vand: { form: [[146, 73], [230, 72], [304, 70], [318, 68]], fyld: 176, bund: 301, slib: 'melodia' },
+  whisky: { form: [[146, 73], [230, 73], [304, 72], [318, 70]], fyld: 180, bund: 298, slib: 'lounge' },
+  cocktail: { form: [[62, 86], [95, 60], [128, 33], [156, 12], [162, 6]], fyld: 76, bund: 159, slib: 'melodia', stilk: 160,
+    ben: [[158, 7], [166, 6], [173, 12], [181, 12], [188, 6], [204, 9], [236, 8], [274, 4], [292, 5], [304, 14], [312, 40]] },
   krus: { form: [[118, 62], [210, 62], [306, 60], [316, 56]], fyld: 134, bund: 304, hank: 1 },
-  kande: { form: [[92, 62], [150, 64], [240, 78], [300, 76], [316, 66]], fyld: 126, bund: 306, hank: 1 },
 };
+// Et shot fylder kun bunden af et almindeligt glas
+const SHOT = 246;
 
-export const findGlas = navn => GLAS[navn] ?? (() => { throw new Error('Ukendt glas: ' + navn); })();
+export function findGlas(navn, shot = false) {
+  if (!GLAS[navn]) throw new Error('Ukendt glas: ' + navn);
+  return shot ? { ...GLAS[navn], fyld: SHOT } : GLAS[navn];
+}
 
 // Catmull-Rom mellem punkterne giver bløde sider uden at tegne kurverne i hånden
 export function bredde({ form }, y) {
@@ -66,8 +70,9 @@ export function glasset(glas) {
   const [y0, w0] = glas.form[0], bund = glas.form.at(-1)[0], ry = w0 * 0.15;
   const glans = (f, ind, fra, til) => { const p = []; for (let y = fra; y <= til; y += 3) p.push(`${MIDT + f * (bredde(glas, y) - ind)} ${y}`); return 'M' + p.join('L'); };
   const slut = y0 + (bund - y0) * (glas.stilk ? 0.6 : 0.86);
-  const fod = glas.stilk ? `<path d="M${MIDT - 4} ${glas.stilk - 3}C${MIDT - 2} ${glas.stilk + 25} ${MIDT - 3} ${BORD - 28} ${MIDT - 9} ${BORD - 9}H${MIDT + 9}C${MIDT + 3} ${BORD - 28} ${MIDT + 2} ${glas.stilk + 25} ${MIDT + 4} ${glas.stilk - 3}Z" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-opacity=".5"/><ellipse cx="${MIDT}" cy="${BORD - 5}" rx="46" ry="8" fill="#fff" fill-opacity=".13" stroke="#fff" stroke-opacity=".6"/>` : '';
-  return `${fod}<path d="${omrids(glas, y0, bund)}" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".6" stroke-width="1.6"/>
+  const fod = glas.stilk ? `<path d="${omrids({ form: glas.ben }, glas.ben[0][0], glas.ben.at(-1)[0])}" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".55"/><path d="M${MIDT - 2} 192V284" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="${MIDT}" cy="${BORD - 8}" rx="48" ry="9" fill="#fff" fill-opacity=".13" stroke="#fff" stroke-opacity=".6"/>` : '';
+  const moenster = slib(glas.slib, y0, glas.stilk ? glas.bund : bund, y => bredde(glas, y), MIDT);
+  return `${fod}<path d="${omrids(glas, y0, bund)}" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".6" stroke-width="1.6"/>${moenster}
   <path d="${glans(-1, 11, y0 + 14, slut)}" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/><path d="${glans(1, 9, y0 + 20, slut - 12)}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>
   <ellipse cx="${MIDT}" cy="${y0}" rx="${w0}" ry="${ry}" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.8"/>`;
 }
