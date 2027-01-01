@@ -296,3 +296,99 @@ Varm Solbærrom | krus | a82c4c 4c1028 |  |
 Hyldebærtoddy | krus | 8c1c4c 3c0c28 |  |
 Krydret Rødvinstoddy | krus | a02034 4c0c18 | appelsin |
 Varm Tranebærtoddy | krus | e84458 981c30 | appelsin | brus
+Calippo | highball | f3eec0 e9c86a | ananas | is brus
+Mango Fizz | highball | ffd066 f59a24 | | is brus
+Southside | cocktail | e6f2c0 c4dc8c | mynte |
+Paloma med gin | highball | ffd3c0 f59a86 | lime | is brus
+Elderflower Collins | highball | f8f8dc e6e8b4 | citron | is brus
+Jasmine | cocktail | ff8f74 e25238 | skalcitron |
+Gin Mule | vand | f6ecc0 e2cc84 | lime | is brus
+Agurk og gin | whisky | e2f0c4 b4d68c | agurk | is brus
+Earl Grey Martini | cocktail | e8b668 c0822e | skalcitron |
+Bay Breeze | highball | f8c25a e0405c | ananas | is lag
+Espresso Tonic med vodka | highball | 3a1c0c c89a5c f2ead6 | | is lag brus
+Bullfrog | highball | f6fbe0 dcecb0 | citron | is brus
+Vodka Sour | whisky | fbeeb0 efd470 | citron | is skum
+Hugo Vodka Spritz | highball | f6f7d2 e2eaac | mynte | is brus
+Watermelon Vodka Cooler | highball | ff8a88 ea4658 | mynte | is
+Kirsebærfizz | highball | f26a7c a81c38 | baer | is brus
+Grøn Mule | vand | dcecb0 a4cc70 | agurk mynte | is brus
+Ananas Vodka Fizz | highball | fdeb9a f4cc4c | ananas | is brus
+Painkiller | highball | fbe3a0 f2b44c | ananas pulver | is
+Banana Daiquiri | cocktail | fff0b8 f4d878 | | skum
+Mango Daiquiri | cocktail | ffcb5c f59a20 | lime |
+Passion Rum Fizz | whisky | ffd25c f2a01e | lime | is brus
+Mango Margarita | whisky | ffc650 f2921c | lime | is
+El Diablo | highball | f2d6a0 8a1c44 | lime | is lag brus
+Mexican Mule | vand | f6e6b4 dcb868 | lime | is brus
+Batanga | highball | 6a3418 2c1208 | lime | is brus
+Matador | cocktail | fbe48c eac048 | lime |
+Brave Bull | whisky | 5a2c12 260f06 | | is
+Oaxaca Old Fashioned | whisky | e6a04c b0621c | skalorange | is
+Mezcal Negroni | whisky | e0482a 9c1c10 | appelsin | is
+Whisky Highball | highball | f6d890 e0aa4c | skalcitron | is brus
+Gold Rush | whisky | f6c45c d8912a | | is
+Whiskey Smash | whisky | eebc58 cc842a | mynte citron | knust
+Whisky Ginger | highball | f0c470 d0903a | lime | is brus
+Brown Derby | cocktail | f2a66c d2743a | |
+Bourbon Lemonade | highball | f8dc8c e4ae4c | mynte | is brus
+Æble Whisky Highball | highball | f2c25c d2902c | aeble | is brus
+Brandy Sour | whisky | f2c070 d2893a | citron | is skum
+Japanese Cocktail | cocktail | dc9244 a85a1c | skalcitron |
+Champs-Élysées | cocktail | e8d478 c2b04a | skalcitron |
+Calvados Tonic | highball | f8e0a0 ecbe60 | aeble | is brus
+Metropolitan | cocktail | c8562c 861f12 | |
+Limoncello Spritz | highball | fff2a0 f8d84c | citron | is brus
+Lillet Tonic | highball | fbf0bc eed88c | agurk | is brus
+St-Germain Spritz | highball | fbf6cc ece0a0 | citron | is brus
+Rosé Spritz | highball | ffd0cc f4a0a4 | baer | is brus
+Rabarberspritz | highball | ffc0c0 f08494 | | is brus
+Malibu Ananas | highball | fff0a4 f6d050 | ananas | is
+Limoncello Tonic | highball | fdf4a8 f4da58 | citron | is brus
+Disaronno Cola | highball | 7a3e1c 3a180a | citron | is brus
+Licor 43 Mini Beer | vand | f6c23c dc961c | | skum shot
+Pink Squirrel | cocktail | fbd0d4 f0a0ac | |
+Golden Cadillac | cocktail | fdf0b0 f4d874 | |
+Melon Ball | highball | ffb848 a8d048 | melon | is
+Chambord Royale | cocktail | f0809c b02456 | hindbaer | brus
+Kahlúa med mælk | highball | f4e6d0 8a5430 | | is lag
+Fisk og Cola | highball | 5c2e18 260f08 | | is brus
+Gammel Dansk og tonic | highball | d8863c a04c18 | appelsin | is brus
+Hindbærfizz | highball | ff92a8 d8345c | hindbaer | is brus
+Lakrids og cola | highball | 3c2014 120806 | | is brus
+Lemon Drop Shot | vand | fdfbe6 f0ecb8 | citron sukkerkant | shot
+Fisk med citron | vand | 5a7080 26343e | citron | shot
+Green Tea Shot | vand | eee4a0 ccc45c | | shot
+Mexicaner | vand | e85a34 b02c14 | | shot
+Snyder | vand | 7cc8f8 2c78d8 | | shot
+Kaffeshot | vand | 5a2c14 260f06 | | shot
+Vaniljebombe | vand | c88c4c 8a4c1c | | shot
+Kaffe Karlsson | krus | 5a2e16 2a1208 | | skum
+Mudslide Frappé | highball | d8b48c a87848 | pulver | skum
+Varm kakao med rom | krus | 7a4828 4a2410 | pulver | skum
+Eggnog | cocktail | fff0c0 f2d890 | pulver |
+Affogato al Baileys | whisky | f8ead0 7a4a28 | | lag
+After Eight | cocktail | a8d8b0 6a9c74 | |
+Toblerone | cocktail | dcb888 b08450 | pulver |
+Chokolademartini | cocktail | 8c5832 5a3018 | pulver |
+Virgin Piña Colada | highball | fffbe8 fdeeb4 | ananas | knust
+Hyldeblomstfizz | highball | fafae0 e8ecb8 | mynte | is brus
+Virgin Margarita | cocktail | fbdc88 f2b84c | sukkerkant lime |
+Jordbærlemonade | highball | ffa4a4 e8445c | baer | is brus
+Agurketonic | highball | eef8e0 cce4b4 | agurk | is brus
+Passion Spritz uden alkohol | highball | ffdc7c f4ac34 | | is brus
+Cranberry Fizz | highball | f2607c c01c3c | tranebaer | is brus
+Gin Tonic uden gin | highball | f4fbff d5e9f2 | lime | is brus
+Alkoholfri Spritz | highball | ff9c44 f0641c | appelsin | is brus
+Long Beach Iced Tea | highball | e85468 a81c30 | citron | is
+Electric Lemonade | highball | 7cd0ff 2484e0 | citron | is brus
+Batida de Coco | whisky | ffffff f2ead8 | | knust
+Mojito Royal | highball | f0f6d8 cce0a0 | mynte lime | knust brus
+Gin Gin Mule | vand | f0f0c8 d8d08c | mynte | is brus
+Army & Navy | cocktail | f8ecc4 e8d08c | skalcitron |
+Charlie Chaplin | cocktail | f2945c cc4c34 | lime |
+Bamboo | cocktail | f0d088 d8a848 | skalcitron |
+Sloe Gin Fizz | highball | f07c8c b4243c | citron | is brus
+Blue Monday | cocktail | 90d8ff 3090e8 | |
+Rhubarb Collins | highball | ffc4c4 f0808c | citron | is brus
+Dark Mojito | highball | d8a860 8a4c1c | mynte lime | knust brus
