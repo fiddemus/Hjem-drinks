@@ -8663,7 +8663,7 @@
  {
   "n": "Lyserød Bamse",
   "c": "Vodka",
-  "d": "Lyserød, sød og syrlig med kirsebær. Efter Jack The Bartender.",
+  "d": "Lyserød, sød og syrlig med kirsebær. Efter Jack The Bartender. Pokemon: Wigglytuff.",
   "i": [
    "6 cl hvid tranebærjuice",
    "3 cl grenadine",
@@ -8678,7 +8678,7 @@
  {
   "n": "Ildræven",
   "c": "Tequila",
-  "d": "Gylden med passionsfrugt og ingefær. Efter Jack The Bartender.",
+  "d": "Gylden med passionsfrugt og ingefær. Efter Jack The Bartender. Pokemon: Ninetales.",
   "i": [
    "6 cl appelsinjuice",
    "2 cl passionsfrugtpuré",
@@ -8693,7 +8693,7 @@
  {
   "n": "Blå Flagermus",
   "c": "Vodka",
-  "d": "Knaldblå og syrlig. Efter Jack The Bartender.",
+  "d": "Knaldblå og syrlig. Efter Jack The Bartender. Pokemon: Zubat.",
   "i": [
    "6 cl hvid tranebærjuice",
    "3 cl blue Curaçao-sirup",
@@ -8769,7 +8769,7 @@
  {
   "n": "Candyfloss-spiren",
   "c": "Vodka",
-  "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender.",
+  "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender. Pokemon: Ivysaur.",
   "i": [
    "4,5 cl hindbærvodka",
    "3 cl blå candyfloss-sirup",
@@ -8784,7 +8784,7 @@
  {
   "n": "Junglekongen",
   "c": "Gin",
-  "d": "Syrlig og lagdelt med grønt æble. Efter Jack The Bartender.",
+  "d": "Syrlig og lagdelt med grønt æble. Efter Jack The Bartender. Pokemon: Venusaur.",
   "i": [
    "3 cl gin",
    "2 cl blue curaçao",
@@ -8799,7 +8799,7 @@
  {
   "n": "Kobraen",
   "c": "Alkoholfri",
-  "d": "Litchi og citrus med blå te på toppen. Efter Jack The Bartender.",
+  "d": "Litchi og citrus med blå te på toppen. Efter Jack The Bartender. Pokemon: Arbok.",
   "i": [
    "6 cl lemonade",
    "1,5 cl limesaft",
@@ -8814,7 +8814,7 @@
  {
   "n": "Rævekilling",
   "c": "Alkoholfri",
-  "d": "Røget te med fersken og citron. Efter Jack The Bartender.",
+  "d": "Røget te med fersken og citron. Efter Jack The Bartender. Pokemon: Vulpix.",
   "i": [
    "4,5 cl røget lapsang souchong-te",
    "3 cl ferskenpuré",
@@ -8869,7 +8869,7 @@
  {
   "n": "Blå Dronning",
   "c": "Alkoholfri",
-  "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender.",
+  "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender. Pokemon: Nidoqueen.",
   "i": [
    "4,5 cl æblejuice",
    "1,5 cl blue Curaçao-sirup",
@@ -8899,7 +8899,7 @@
  {
   "n": "Blå Pigge",
   "c": "Alkoholfri",
-  "d": "Sød, blå og med brus. Efter Jack The Bartender.",
+  "d": "Sød, blå og med brus. Efter Jack The Bartender. Pokemon: Nidorina.",
   "i": [
    "3 cl blå candyfloss-sirup",
    "3 cl limesaft",
@@ -8930,7 +8930,7 @@
  {
   "n": "Litchimusen",
   "c": "Alkoholfri",
-  "d": "Litchi, lime og te. Efter Jack The Bartender.",
+  "d": "Litchi, lime og te. Efter Jack The Bartender. Pokemon: Nidoran♀.",
   "i": [
    "4,5 cl kold litchite",
    "2 cl litchisirup",
@@ -8963,7 +8963,7 @@
  {
   "n": "Vaniljepindsvin",
   "c": "Alkoholfri",
-  "d": "Milkshake med passionsfrugt. Efter Jack The Bartender.",
+  "d": "Milkshake med passionsfrugt. Efter Jack The Bartender. Pokemon: Sandslash.",
   "i": [
    "7,5 cl lemonade",
    "3 cl passionsfrugtpuré",
@@ -8993,7 +8993,7 @@
  {
   "n": "Sandmusen",
   "c": "Alkoholfri",
-  "d": "Tropisk med appelsin. Efter Jack The Bartender.",
+  "d": "Tropisk med appelsin. Efter Jack The Bartender. Pokemon: Sandshrew.",
   "i": [
    "4,5 cl appelsinjuice",
    "3 cl passionsfrugtpuré",
@@ -9037,7 +9037,7 @@
  {
   "n": "Tordenhale",
   "c": "Alkoholfri",
-  "d": "Ananas og fersken. Efter Jack The Bartender.",
+  "d": "Ananas og fersken. Efter Jack The Bartender. Pokemon: Raichu.",
   "i": [
    "6 cl ananasjuice",
    "3 cl ferskenpuré",
@@ -9066,7 +9066,7 @@
  {
   "n": "Lynmusen",
   "c": "Alkoholfri",
-  "d": "Mango, ananas og energi. Efter Jack The Bartender.",
+  "d": "Mango, ananas og energi. Efter Jack The Bartender. Pokemon: Pikachu.",
   "i": [
    "4,5 cl ananasjuice",
    "3 cl mangopuré",
@@ -9081,7 +9081,7 @@
  {
   "n": "Violslangen",
   "c": "Alkoholfri",
-  "d": "Syrlig med viol og yuzu. Efter Jack The Bartender.",
+  "d": "Syrlig med viol og yuzu. Efter Jack The Bartender. Pokemon: Ekans.",
   "i": [
    "3 cl tranebærjuice",
    "1,5 cl alkoholfri blue curaçao",
@@ -9128,7 +9128,7 @@
  {
   "n": "Røghøgen",
   "c": "Alkoholfri",
-  "d": "Røget, bitter og syrlig. Efter Jack The Bartender.",
+  "d": "Røget, bitter og syrlig. Efter Jack The Bartender. Pokemon: Fearow.",
   "i": [
    "6 cl røget lapsang souchong-te",
    "1,5 cl farinsirup",
@@ -9211,7 +9211,7 @@
  {
   "n": "Spirefrø",
   "c": "Alkoholfri",
-  "d": "Ananas og lime, blågrøn. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Ananas og lime, blågrøn. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Bulbasaur.",
   "i": [
    "Ananasjuice",
    "Alkoholfri blue curaçao",
@@ -9225,7 +9225,7 @@
  {
   "n": "Ildhalen",
   "c": "Alkoholfri",
-  "d": "Mango, ananas og ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Mango, ananas og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charmander.",
   "i": [
    "Mangopuré",
    "Ananasjuice",
@@ -9241,7 +9241,7 @@
  {
   "n": "Chiliøglen",
   "c": "Alkoholfri",
-  "d": "Passionsfrugt med styrke. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Passionsfrugt med styrke. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charmeleon.",
   "i": [
    "Passionsfrugtpuré",
    "Citronsaft",
@@ -9255,7 +9255,7 @@
  {
   "n": "Ferskendragen",
   "c": "Alkoholfri",
-  "d": "Fersken, te og appelsin. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Fersken, te og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charizard.",
   "i": [
    "Ferskenpuré",
    "Kold sort te",
@@ -9270,7 +9270,7 @@
  {
   "n": "Blå Skildpadde",
   "c": "Alkoholfri",
-  "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Squirtle.",
   "i": [
    "Alkoholfri gin",
    "Blue Curaçao-sirup",
@@ -9286,7 +9286,7 @@
  {
   "n": "Bærskildpadden",
   "c": "Alkoholfri",
-  "d": "Blåbær, hindbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Blåbær, hindbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Wartortle.",
   "i": [
    "Alkoholfri hvid rom",
    "Blåbærsirup",
@@ -9302,7 +9302,7 @@
  {
   "n": "Skildpaddeshake",
   "c": "Alkoholfri",
-  "d": "Isshake med litchi og kokos. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Isshake med litchi og kokos. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Blastoise.",
   "i": [
    "Blå is",
    "Kokosvand",
@@ -9317,7 +9317,7 @@
  {
   "n": "Matchalarven",
   "c": "Alkoholfri",
-  "d": "Matcha, pandan og tamarind. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Matcha, pandan og tamarind. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Caterpie.",
   "i": [
    "Matcha",
    "Pandansirup",
@@ -9332,7 +9332,7 @@
  {
   "n": "Kiwipuppen",
   "c": "Alkoholfri",
-  "d": "Kiwi, pære og hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Kiwi, pære og hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Metapod.",
   "i": [
    "Kiwipuré",
    "Hyldeblomstsirup",
@@ -9349,7 +9349,7 @@
  {
   "n": "Solbærsommerfugl",
   "c": "Alkoholfri",
-  "d": "Litchi, solbær og viol. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Litchi, solbær og viol. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Butterfree.",
   "i": [
    "Litchijuice",
    "Solbærsirup",
@@ -9364,7 +9364,7 @@
  {
   "n": "Lavendellarven",
   "c": "Alkoholfri",
-  "d": "Brombær, lavendel og mynte. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Brombær, lavendel og mynte. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Weedle.",
   "i": [
    "Brombærsirup",
    "Citronsaft",
@@ -9379,7 +9379,7 @@
  {
   "n": "Tamarindpuppen",
   "c": "Alkoholfri",
-  "d": "Røget te med ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Røget te med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Kakuna.",
   "i": [
    "Røget lapsang souchong-te",
    "Citronsaft",
@@ -9393,7 +9393,7 @@
  {
   "n": "Bistikket",
   "c": "Alkoholfri",
-  "d": "Ananas, fersken og ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Ananas, fersken og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Beedrill.",
   "i": [
    "Ananasjuice",
    "Ferskensirup",
@@ -9409,7 +9409,7 @@
  {
   "n": "Agurkefuglen",
   "c": "Alkoholfri",
-  "d": "Kokos, fersken og agurk. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Kokos, fersken og agurk. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgey.",
   "i": [
    "Kokosekstrakt",
    "Ferskensirup",
@@ -9425,7 +9425,7 @@
  {
   "n": "Ferskenfuglen",
   "c": "Alkoholfri",
-  "d": "Ferskente med ingefær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Ferskente med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgeotto.",
   "i": [
    "Kold ferskente",
    "Ingefærsirup",
@@ -9438,7 +9438,7 @@
  {
   "n": "Jasminfuglen",
   "c": "Alkoholfri",
-  "d": "Blomstret med litchi og mandel. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Blomstret med litchi og mandel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgeot.",
   "i": [
    "Kold jasminte",
    "Litchipuré",
@@ -9454,7 +9454,7 @@
  {
   "n": "Lilla Rotte",
   "c": "Alkoholfri",
-  "d": "Viol, brombær og tranebær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Viol, brombær og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Rattata.",
   "i": [
    "Hvid tranebærjuice",
    "Violsirup",
@@ -9468,7 +9468,7 @@
  {
   "n": "Røgrotten",
   "c": "Alkoholfri",
-  "d": "Røget te med dadler. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Røget te med dadler. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Raticate.",
   "i": [
    "Røget lapsang souchong-te",
    "Daddelsirup",
@@ -9482,7 +9482,7 @@
  {
   "n": "Efterårsspurven",
   "c": "Alkoholfri",
-  "d": "Pære, æble og karamel. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Pære, æble og karamel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Spearow.",
   "i": [
    "Pærejuice",
    "Karamel-æblesirup",
@@ -9497,7 +9497,7 @@
  {
   "n": "Lilla Pigge",
   "c": "Alkoholfri",
-  "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidoran♂.",
   "i": [
    "Blå candyfloss-sirup",
    "Tranebærjuice",
@@ -9513,7 +9513,7 @@
  {
   "n": "Violhornet",
   "c": "Alkoholfri",
-  "d": "Drue, viol og appelsin. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Drue, viol og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidorino.",
   "i": [
    "Hvid druejuice",
    "Violsirup",
@@ -9528,7 +9528,7 @@
  {
   "n": "Lilla Konge",
   "c": "Alkoholfri",
-  "d": "Tyggegummi og jordbær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Tyggegummi og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidoking.",
   "i": [
    "Lemonade",
    "Tyggegummisirup",
@@ -9544,7 +9544,7 @@
  {
   "n": "Månefeen",
   "c": "Alkoholfri",
-  "d": "Ananas og jordbær. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Ananas og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Clefairy.",
   "i": [
    "Ananasjuice",
    "Jordbærsirup",
@@ -9558,7 +9558,7 @@
  {
   "n": "Brombærfeen",
   "c": "Alkoholfri",
-  "d": "Hindbær, brombær og citrus. Jack The Bartender oplyser ikke mål, så smag til.",
+  "d": "Hindbær, brombær og citrus. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Clefable.",
   "i": [
    "Lemonade",
    "Limesaft",
@@ -13125,7 +13125,7 @@
  {
   "n": "Spirefrø med vodka",
   "c": "Vodka",
-  "d": "Spirefrø med alkohol og fulde mål. Efter Jack The Bartender.",
+  "d": "Spirefrø med alkohol og fulde mål. Efter Jack The Bartender. Pokemon: Bulbasaur.",
   "i": [
    "3 cl vodka",
    "6 cl ananasjuice",
