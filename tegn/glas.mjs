@@ -2,21 +2,21 @@ import { slib } from './slib.mjs';
 // Glassenes form og væsken i dem. Et glas er en liste af [y, halv bredde] fra kant til bund, så væsken altid følger glasset.
 export const B = 288, H = 360, MIDT = 144, BORD = 322;
 // Frederiks egne glas fra Lyngby Glas med mål fra Imerco: højde og bredde passer til hinanden i hvert glas.
-// Kruset bliver kun brugt til varme drikke, som krystal ikke kan tåle.
+// Shotglasset er et almindeligt, glat shotglas. Kruset bliver kun brugt til varme drikke, som krystal ikke kan tåle.
 const GLAS = {
   highball: { form: [[86, 52], [200, 50], [304, 48], [318, 47]], fyld: 112, bund: 302, slib: 'melodia' },
   vand: { form: [[146, 73], [230, 72], [304, 70], [318, 68]], fyld: 176, bund: 301, slib: 'melodia' },
   whisky: { form: [[146, 73], [230, 73], [304, 72], [318, 70]], fyld: 180, bund: 298, slib: 'lounge' },
+  tiki: { form: [[92, 60], [98, 61], [150, 64], [230, 65], [292, 62], [300, 57], [318, 56]], fyld: 118, bund: 303, slib: 'tiki' },
+  shot: { form: [[186, 45], [250, 41], [300, 37], [318, 36]], fyld: 204, bund: 290, slib: 'shot' },
   cocktail: { form: [[62, 86], [95, 60], [128, 33], [156, 12], [162, 6]], fyld: 76, bund: 159, slib: 'melodia', stilk: 160,
     ben: [[158, 7], [166, 6], [173, 12], [181, 12], [188, 6], [204, 9], [236, 8], [274, 4], [292, 5], [304, 14], [312, 40]] },
   krus: { form: [[118, 62], [210, 62], [306, 60], [316, 56]], fyld: 134, bund: 304, hank: 1 },
 };
-// Et shot fylder kun bunden af et almindeligt glas
-const SHOT = 246;
 
-export function findGlas(navn, shot = false) {
+export function findGlas(navn) {
   if (!GLAS[navn]) throw new Error('Ukendt glas: ' + navn);
-  return shot ? { ...GLAS[navn], fyld: SHOT } : GLAS[navn];
+  return GLAS[navn];
 }
 
 // Catmull-Rom mellem punkterne giver bløde sider uden at tegne kurverne i hånden

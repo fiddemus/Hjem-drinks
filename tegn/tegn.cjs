@@ -13,7 +13,7 @@ const opskrifter = () => fs.readFileSync(path.join(__dirname, 'drinks.txt'), 'ut
 });
 
 function tegning(o, g, p) {
-  const tal = tilfaeldig(o.navn), glas = g.findGlas(o.glas, o.valg.has('shot')), pynten = p.pynt(o.pynt, glas, g.bredde), glød = o.farver[Math.floor(o.farver.length / 2)];
+  const tal = tilfaeldig(o.navn), glas = g.findGlas(o.glas), pynten = p.pynt(o.pynt, glas, g.bredde), glød = o.farver[Math.floor(o.farver.length / 2)];
   const lys = Array.from({ length: 9 }, () => `<circle cx="${tal() * g.B}" cy="${tal() * 190}" r="${9 + tal() * 19}" fill="#e9b465" fill-opacity="${0.04 + tal() * 0.09}"/>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${g.B}" height="${g.H}" viewBox="0 0 ${g.B} ${g.H}"><defs>
   <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1512"/><stop offset=".8" stop-color="#2b2019"/></linearGradient><linearGradient id="bord" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3424"/><stop offset="1" stop-color="#1c130d"/></linearGradient>
@@ -24,7 +24,7 @@ function tegning(o, g, p) {
   ${g.hank(glas)}${pynten.bag}${g.vaeske(glas, o.farver, o.valg, tal)}${g.glasset(glas)}${pynten.foran}</svg>`;
 }
 
-const UDEN_BILLEDE = ['highball', 'vand', 'whisky', 'cocktail'].map(glas => ({ navn: glas, glas, farver: ['f6cf7c', 'd9963a'], pynt: [], valg: new Set(['highball', 'whisky'].includes(glas) ? ['is'] : []) }));
+const UDEN_BILLEDE = ['highball', 'whisky', 'cocktail', 'tiki', 'shot'].map(glas => ({ navn: glas, glas, farver: ['f6cf7c', 'd9963a'], pynt: [], valg: new Set(['highball', 'whisky', 'tiki'].includes(glas) ? ['is'] : []) }));
 async function gemTegning(side, o, g, p, sti) {
   await side.setContent(`<style>body{margin:0}svg{display:block}</style>${tegning(o, g, p)}`);
   await side.screenshot({ path: sti, type: 'jpeg', quality: 90 });
