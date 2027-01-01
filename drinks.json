@@ -12615,5 +12615,526 @@
   ],
   "m": "Skær appelsiner i skiver, og flæk vaniljestang. Bring tranebærjuice, appelsiner, sukker og vaniljestang i kog. Fyld krusene halvt. Top med danskvand lige før servering.",
   "g": "billeder/varm-tranebaertoddy.jpg"
+ },
+ {
+  "n": "Angel Face",
+  "c": "Gin",
+  "d": "Lige dele gin, abrikos og æble. Kraftig",
+  "i": [
+   "3 cl gin",
+   "3 cl abrikoslikør",
+   "3 cl calvados",
+   "Isterninger"
+  ],
+  "m": "Hæld gin, abrikoslikør og calvados i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
+  "g": "billeder/angel-face.jpg"
+ },
+ {
+  "n": "Brandy Crusta",
+  "c": "Cognac & brandy",
+  "d": "Gammel klassiker med sukkerkant",
+  "i": [
+   "5,25 cl cognac",
+   "0,75 cl maraschino",
+   "0,5 cl triple sec",
+   "1,5 cl citronsaft",
+   "0,5 cl sukkersirup",
+   "2 stænk angostura",
+   "Sukkerkant",
+   "Appelsinskal",
+   "Isterninger"
+  ],
+  "m": "Gnid kanten af et cocktailglas med appelsin, og dyp den i sukker. Hæld cognac, maraschino, triple sec, citronsaft, sukkersirup og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i cocktailglasset. Læg appelsinskal i.",
+  "g": "billeder/brandy-crusta.jpg"
+ },
+ {
+  "n": "Remember the Maine",
+  "c": "Whisky",
+  "d": "Manhattan med kirsebær og et strejf absint",
+  "i": [
+   "6 cl rugwhisky",
+   "2,25 cl sød vermouth",
+   "1,5 cl kirsebærlikør",
+   "0,75 cl absint",
+   "Citronskal",
+   "Isterninger"
+  ],
+  "m": "Hæld absint i et koldt cocktailglas, drej det rundt, og hæld resten ud. Hæld rugwhisky, sød vermouth og kirsebærlikør i et røreglas. Rør med is, til glasset er koldt. Si op i cocktailglasset. Pynt med citronskal.",
+  "g": "billeder/remember-the-maine.jpg"
+ },
+ {
+  "n": "Cardinale",
+  "c": "Gin",
+  "d": "Tør og bitter fætter til Negroni",
+  "i": [
+   "4 cl gin",
+   "2 cl tør vermouth",
+   "1 cl Campari",
+   "Citronskal",
+   "Isterninger"
+  ],
+  "m": "Hæld gin, tør vermouth og Campari i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med citronskal.",
+  "g": "billeder/cardinale.jpg"
+ },
+ {
+  "n": "Champagnecocktail",
+  "c": "Spritz",
+  "d": "Bobler med cognac og en bitter sukkerknald",
+  "i": [
+   "9 cl champagne eller prosecco",
+   "1 cl cognac",
+   "2 stænk angostura",
+   "1 sukkerknald",
+   "evt. appelsinskal",
+   "evt. cocktailbær"
+  ],
+  "m": "Læg en sukkerknald i et cocktailglas, og dryp angostura på. Hæld cognac over. Top langsomt med kold champagne eller prosecco. Pynt med evt. appelsinskal og cocktailbær.",
+  "g": "billeder/champagnecocktail.jpg"
+ },
+ {
+  "n": "Rabo de Galo",
+  "c": "Rom",
+  "d": "Brasiliens svar på en Manhattan",
+  "i": [
+   "6 cl cachaça",
+   "2 cl sød vermouth",
+   "1,5 cl Cynar",
+   "evt. 2 dråber angostura",
+   "Appelsinskal",
+   "Isterninger"
+  ],
+  "m": "Fyld et lavt glas med is. Hæld cachaça, sød vermouth, Cynar og evt. angostura i. Rør kort. Pynt med appelsinskal.",
+  "g": "billeder/rabo-de-galo.jpg"
+ },
+ {
+  "n": "Canchánchara",
+  "c": "Rom",
+  "d": "Cubansk rom med honning og lime",
+  "i": [
+   "6 cl lys rom",
+   "1,5 cl limesaft",
+   "1,5 cl honning",
+   "5 cl vand",
+   "Knust is",
+   "evt. limebåd"
+  ],
+  "m": "Rør honning, vand og limesaft sammen i et lavt glas, til honningen er opløst. Fyld op med knust is. Hæld lys rom over. Rør godt fra bunden og op. Pynt med evt. limebåd.",
+  "g": "billeder/canchanchara.jpg"
+ },
+ {
+  "n": "Chartreuse Swizzle",
+  "c": "Likør",
+  "d": "Urtet og tropisk med knust is",
+  "i": [
+   "4,5 cl grøn Chartreuse",
+   "3 cl ananasjuice",
+   "2,25 cl limesaft",
+   "1,5 cl falernum",
+   "Knust is",
+   "evt. mynte",
+   "evt. muskatnød"
+  ],
+  "m": "Hæld grøn Chartreuse, ananasjuice, limesaft og falernum i et højt glas. Fyld glasset halvt med knust is. Rør kraftigt, til glasset dugger. Fyld op med mere knust is. Pynt med evt. mynte og muskatnød.",
+  "g": "billeder/chartreuse-swizzle.jpg"
+ },
+ {
+  "n": "Don's Special Daiquiri",
+  "c": "Rom",
+  "d": "To slags rom med passionsfrugt og honning",
+  "i": [
+   "3 cl mørk rom",
+   "1,5 cl hvid rom",
+   "1,5 cl passionsfrugtsirup",
+   "1,5 cl limesaft",
+   "1,5 cl honningsirup",
+   "Knust is",
+   "evt. ½ passionsfrugt"
+  ],
+  "m": "Hæld mørk rom, hvid rom, passionsfrugtsirup, limesaft og honningsirup i en blender. Tilsæt lidt knust is. Blend i få sekunder. Hæld op i et tiki-glas, og fyld op med knust is. Pynt med evt. ½ passionsfrugt.",
+  "g": "billeder/don-s-special-daiquiri.jpg"
+ },
+ {
+  "n": "Fernandito",
+  "c": "Likør",
+  "d": "Argentinsk favorit: bitter urtelikør og cola",
+  "i": [
+   "5 cl Fernet-Branca",
+   "Cola",
+   "Isterninger"
+  ],
+  "m": "Fyld et lavt glas med is. Hæld Fernet-Branca i. Top med cola. Rør forsigtigt.",
+  "g": "billeder/fernandito.jpg"
+ },
+ {
+  "n": "Grand Margarita",
+  "c": "Tequila",
+  "d": "Margarita med Grand Marnier og saltkant",
+  "i": [
+   "4,5 cl tequila",
+   "3 cl Grand Marnier",
+   "1,5 cl limesaft",
+   "Saltkant",
+   "evt. limeskive",
+   "Isterninger"
+  ],
+  "m": "Gnid kanten af et lavt glas med lime, og dyp den i salt. Fyld glasset med is. Hæld tequila, Grand Marnier og limesaft i en shaker. Ryst hårdt med is i 10 sekunder. Si drinken over isen. Pynt med evt. limeskive.",
+  "g": "billeder/grand-margarita.jpg"
+ },
+ {
+  "n": "Illegal",
+  "c": "Tequila",
+  "d": "Røget mezcal med rom, lime og krydderi",
+  "i": [
+   "3 cl mezcal",
+   "1,5 cl overproof rom",
+   "1,5 cl falernum",
+   "0,5 cl maraschino",
+   "2,25 cl limesaft",
+   "1,5 cl sukkersirup",
+   "evt. lidt æggehvide",
+   "Isterninger"
+  ],
+  "m": "Hæld mezcal, overproof rom, falernum, maraschino, limesaft, sukkersirup og evt. lidt æggehvide i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
+  "g": "billeder/illegal.jpg"
+ },
+ {
+  "n": "Missionary's Downfall",
+  "c": "Rom",
+  "d": "Frossen tikidrink med mynte, ananas og honning",
+  "i": [
+   "3 cl hvid rom",
+   "1,5 cl ferskenlikør",
+   "1,5 cl limesaft",
+   "3 cl honningsirup",
+   "10 mynteblade",
+   "3 stykker ananas",
+   "Knust is",
+   "evt. ananasskive"
+  ],
+  "m": "Kom hvid rom, ferskenlikør, limesaft, honningsirup, mynteblade og ananas i en blender. Tilsæt 1 dl knust is. Blend, til drinken er jævn. Hæld op i et tiki-glas. Pynt med evt. ananasskive.",
+  "g": "billeder/missionary-s-downfall.jpg"
+ },
+ {
+  "n": "Pisco Punch",
+  "c": "Cognac & brandy",
+  "d": "Pisco med ananas, nellike og hvidvin",
+  "i": [
+   "6 cl pisco",
+   "2,25 cl ananasjuice",
+   "1,5 cl sukkersirup",
+   "1,5 cl citronsaft",
+   "3 cl tør hvidvin",
+   "3 nelliker",
+   "Isterninger"
+  ],
+  "m": "Mos nelliker let i sukkersirup i en shaker. Tilsæt pisco, ananasjuice og citronsaft. Ryst hårdt med is. Si gennem en fin si op i et cocktailglas. Hæld tør hvidvin i, og rør forsigtigt.",
+  "g": "billeder/pisco-punch.jpg"
+ },
+ {
+  "n": "Sherry Cobbler",
+  "c": "Likør",
+  "d": "Let drink fra 1800-tallet med sherry og citrus",
+  "i": [
+   "9 cl sherry",
+   "1 tsk sukker",
+   "Appelsinskive",
+   "1 citronskive",
+   "Knust is",
+   "evt. friske bær"
+  ],
+  "m": "Kom sherry, sukker, appelsinskive og citronskive i en shaker. Ryst kort med is. Fyld et højt glas med knust is. Si drinken over isen. Pynt med evt. friske bær.",
+  "g": "billeder/sherry-cobbler.jpg"
+ },
+ {
+  "n": "Spicy Fifty",
+  "c": "Vodka",
+  "d": "Vanilje, hyldeblomst og chili",
+  "i": [
+   "5 cl vaniljevodka",
+   "1,5 cl koncentreret hyldeblomstsaft",
+   "1,5 cl limesaft",
+   "1 cl honningsirup",
+   "2 skiver chili",
+   "Isterninger"
+  ],
+  "m": "Mos skiver chili let i en shaker. Tilsæt vaniljevodka, koncentreret hyldeblomstsaft, limesaft og honningsirup. Ryst hårdt med is. Si gennem en fin si op i et koldt cocktailglas.",
+  "g": "billeder/spicy-fifty.jpg"
+ },
+ {
+  "n": "Suffering Bastard",
+  "c": "Cognac & brandy",
+  "d": "Cognac og gin med ginger beer",
+  "i": [
+   "3 cl cognac",
+   "3 cl gin",
+   "1,5 cl limesaft",
+   "2 stænk angostura",
+   "Ginger beer",
+   "evt. mynte",
+   "Isterninger"
+  ],
+  "m": "Hæld cognac, gin, limesaft og angostura i en shaker. Ryst hårdt med is. Hæld det hele op i et højt glas. Top med ginger beer. Pynt med evt. mynte.",
+  "g": "billeder/suffering-bastard.jpg"
+ },
+ {
+  "n": "Three Dots and a Dash",
+  "c": "Rom",
+  "d": "Krydret tikidrink med honning og appelsin",
+  "i": [
+   "4,5 cl hvid rom",
+   "1,5 cl mørk rom",
+   "0,75 cl falernum",
+   "0,75 cl pimentlikør",
+   "1,5 cl limesaft",
+   "1,5 cl appelsinjuice",
+   "1,5 cl honningsirup",
+   "2 stænk angostura",
+   "Knust is",
+   "evt. 3 cocktailbær",
+   "evt. ananasstykke"
+  ],
+  "m": "Hæld hvid rom, mørk rom, falernum, pimentlikør, limesaft, appelsinjuice, honningsirup og angostura i en blender. Tilsæt 3 dl knust is. Blend i få sekunder. Hæld op i et tiki-glas, og fyld op med knust is. Pynt med evt. 3 cocktailbær og ananasstykke.",
+  "g": "billeder/three-dots-and-a-dash.jpg"
+ },
+ {
+  "n": "Ve.n.to",
+  "c": "Cognac & brandy",
+  "d": "Italiensk grappa med honning og kamille",
+  "i": [
+   "4,5 cl grappa",
+   "2,25 cl citronsaft",
+   "1,5 cl honningsirup",
+   "1,5 cl kamillesirup",
+   "evt. lidt æggehvide",
+   "Citronskal",
+   "Isterninger"
+  ],
+  "m": "Hæld grappa, citronsaft, honningsirup, kamillesirup og evt. lidt æggehvide i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Pynt med citronskal.",
+  "g": "billeder/ve-n-to.jpg"
+ },
+ {
+  "n": "Tequila Daisy",
+  "c": "Tequila",
+  "d": "Let og syrlig med appelsinlikør og brus",
+  "i": [
+   "6 cl tequila",
+   "1,5 cl triple sec",
+   "1 tsk sukker",
+   "1,5 cl citronsaft",
+   "1 skvæt danskvand",
+   "evt. limeskive",
+   "Isterninger"
+  ],
+  "m": "Hæld tequila, triple sec, sukker og citronsaft i en shaker. Ryst hårdt med is i 10 sekunder. Si op i et cocktailglas. Top med danskvand. Pynt med evt. limeskive.",
+  "g": "billeder/tequila-daisy.jpg"
+ },
+ {
+  "n": "Mexican Firing Squad",
+  "c": "Tequila",
+  "d": "Tequila, lime og grenadine med bitter",
+  "i": [
+   "4,5 cl tequila",
+   "2,25 cl limesaft",
+   "1,5 cl grenadine",
+   "3 stænk angostura",
+   "evt. limebåd",
+   "Isterninger"
+  ],
+  "m": "Hæld tequila, limesaft, grenadine og angostura i en shaker. Ryst hårdt med is i 10 sekunder. Fyld et lavt glas med is. Si drinken over isen. Pynt med evt. limebåd.",
+  "g": "billeder/mexican-firing-squad.jpg"
+ },
+ {
+  "n": "Siesta",
+  "c": "Tequila",
+  "d": "Bitter og frisk med Campari og grape",
+  "i": [
+   "4,5 cl tequila",
+   "1,5 cl Campari",
+   "1,5 cl grapejuice",
+   "1,5 cl limesaft",
+   "1,5 cl sukkersirup",
+   "2 stænk angostura",
+   "evt. limebåd",
+   "Isterninger"
+  ],
+  "m": "Hæld tequila, Campari, grapejuice, limesaft, sukkersirup og angostura i en shaker. Ryst hårdt med is i 10 sekunder. Si op i et koldt cocktailglas. Pynt med evt. limebåd.",
+  "g": "billeder/siesta.jpg"
+ },
+ {
+  "n": "Red Grasshopper",
+  "c": "Tequila",
+  "d": "Honning og lime med røget paprika",
+  "i": [
+   "3 cl limesaft",
+   "2,25 cl honningsirup",
+   "6 cl tequila",
+   "1 knivspids røget paprika",
+   "Isterninger"
+  ],
+  "m": "Kom limesaft, honningsirup, tequila og røget paprika i en shaker. Ryst hårdt med is. Si gennem en fin si op i et koldt cocktailglas. Drys med lidt ekstra røget paprika.",
+  "g": "billeder/red-grasshopper.jpg"
+ },
+ {
+  "n": "Eastside",
+  "c": "Gin",
+  "d": "Southside med agurk",
+  "i": [
+   "6 cl gin",
+   "2,25 cl limesaft",
+   "2,25 cl sukkersirup",
+   "8 mynteblade",
+   "3 skiver agurk",
+   "Isterninger"
+  ],
+  "m": "Mos skiver agurk let i en shaker. Tilsæt gin, limesaft, sukkersirup og mynteblade. Ryst hårdt med is. Si gennem en fin si op i et koldt cocktailglas.",
+  "g": "billeder/eastside.jpg"
+ },
+ {
+  "n": "Greenpoint",
+  "c": "Whisky",
+  "d": "Manhattan med gul Chartreuse",
+  "i": [
+   "6 cl rugwhisky",
+   "1,5 cl gul Chartreuse",
+   "1,5 cl sød vermouth",
+   "2 stænk angostura",
+   "1 stænk orange bitter",
+   "Citronskal",
+   "Isterninger"
+  ],
+  "m": "Hæld rugwhisky, gul Chartreuse, sød vermouth, angostura og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med citronskal.",
+  "g": "billeder/greenpoint.jpg"
+ },
+ {
+  "n": "Ancient Mariner",
+  "c": "Rom",
+  "d": "Krydret tikidrink med grape og piment",
+  "i": [
+   "6 cl mørk rom",
+   "0,75 cl pimentlikør",
+   "2,25 cl limesaft",
+   "1,5 cl grapejuice",
+   "1,5 cl sukkersirup",
+   "evt. limebåd",
+   "evt. mynte",
+   "Isterninger"
+  ],
+  "m": "Hæld mørk rom, pimentlikør, limesaft, grapejuice og sukkersirup i en shaker. Ryst hårdt med is. Fyld et tiki-glas med is. Si drinken over isen. Pynt med evt. limebåd og mynte.",
+  "g": "billeder/ancient-mariner.jpg"
+ },
+ {
+  "n": "Revolver",
+  "c": "Whisky",
+  "d": "Bourbon og kaffe med appelsin",
+  "i": [
+   "6 cl bourbon",
+   "1,5 cl kaffelikør",
+   "2 stænk orange bitter",
+   "Appelsinskal",
+   "Isterninger"
+  ],
+  "m": "Hæld bourbon, kaffelikør og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med appelsinskal.",
+  "g": "billeder/revolver.jpg"
+ },
+ {
+  "n": "Black Manhattan",
+  "c": "Whisky",
+  "d": "Manhattan med Averna i stedet for vermouth",
+  "i": [
+   "6 cl rugwhisky",
+   "3 cl Averna",
+   "1 stænk angostura",
+   "1 stænk orange bitter",
+   "evt. cocktailbær",
+   "Isterninger"
+  ],
+  "m": "Hæld rugwhisky, Averna, angostura og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med evt. cocktailbær.",
+  "g": "billeder/black-manhattan.jpg"
+ },
+ {
+  "n": "Red Hook",
+  "c": "Whisky",
+  "d": "Rugwhisky med bitter vermouth og maraschino",
+  "i": [
+   "6 cl rugwhisky",
+   "1,5 cl Punt e Mes",
+   "1,5 cl maraschino",
+   "evt. cocktailbær",
+   "Isterninger"
+  ],
+  "m": "Hæld rugwhisky, Punt e Mes og maraschino i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med evt. cocktailbær.",
+  "g": "billeder/red-hook.jpg"
+ },
+ {
+  "n": "Mr. Brown",
+  "c": "Whisky",
+  "d": "Bourbon med kaffe og vanilje",
+  "i": [
+   "6 cl bourbon",
+   "2,25 cl kaffelikør",
+   "0,5 cl vaniljesirup",
+   "1 stænk angostura",
+   "Appelsinskal",
+   "Isterninger"
+  ],
+  "m": "Hæld bourbon, kaffelikør, vaniljesirup og angostura i et røreglas. Rør med is, til glasset er koldt. Læg en stor isterning i et lavt glas. Si drinken over isen. Pynt med appelsinskal.",
+  "g": "billeder/mr-brown.jpg"
+ },
+ {
+  "n": "Elder Fashioned",
+  "c": "Gin",
+  "d": "Old Fashioned med gin og hyldeblomst",
+  "i": [
+   "6 cl gin",
+   "1,5 cl hyldeblomstlikør",
+   "2 stænk orange bitter",
+   "evt. grapeskal",
+   "Isterninger"
+  ],
+  "m": "Hæld gin, hyldeblomstlikør og orange bitter i et røreglas. Rør med is, til glasset er koldt. Læg en stor isterning i et lavt glas. Si drinken over isen. Pynt med evt. grapeskal.",
+  "g": "billeder/elder-fashioned.jpg"
+ },
+ {
+  "n": "Joy Division",
+  "c": "Gin",
+  "d": "Tør martini med appelsin og absint",
+  "i": [
+   "6 cl gin",
+   "3 cl tør vermouth",
+   "1,5 cl Cointreau",
+   "3 stænk absint",
+   "Appelsinskal",
+   "Isterninger"
+  ],
+  "m": "Hæld gin, tør vermouth, Cointreau og absint i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med appelsinskal.",
+  "g": "billeder/joy-division.jpg"
+ },
+ {
+  "n": "Dawa",
+  "c": "Vodka",
+  "d": "Kenyansk drink med lime og honning",
+  "i": [
+   "1 lime i både",
+   "3 cl honningsirup",
+   "6 cl vodka",
+   "Isterninger"
+  ],
+  "m": "Mos lime i både med honningsirup i et lavt glas. Fyld glasset med is. Hæld vodka over, og rør rundt.",
+  "g": "billeder/dawa.jpg"
+ },
+ {
+  "n": "Spirefrø med vodka",
+  "c": "Vodka",
+  "d": "Spirefrø med alkohol og fulde mål. Efter Jack The Bartender.",
+  "i": [
+   "3 cl vodka",
+   "6 cl ananasjuice",
+   "2,25 cl blue curaçao",
+   "2,25 cl limesaft",
+   "evt. mynte",
+   "Isterninger"
+  ],
+  "m": "Hæld vodka, ananasjuice, blue curaçao og limesaft i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Pynt med evt. mynte.",
+  "g": "billeder/spirefroe-med-vodka.jpg"
  }
 ]

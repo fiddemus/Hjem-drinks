@@ -392,3 +392,37 @@ Sloe Gin Fizz | highball | f07c8c b4243c | citron | is brus
 Blue Monday | cocktail | 90d8ff 3090e8 | |
 Rhubarb Collins | highball | ffc4c4 f0808c | citron | is brus
 Dark Mojito | highball | d8a860 8a4c1c | mynte lime | knust brus
+Angel Face | cocktail | f9d28a e9a544 |  |
+Brandy Crusta | cocktail | f0b25a c9772a | sukkerkant skalorange |
+Remember the Maine | cocktail | b5402c 6e1a18 | skalcitron |
+Cardinale | cocktail | f58a72 d9402f | skalcitron |
+Champagnecocktail | cocktail | fbe3a0 eebb58 | skalorange | brus
+Rabo de Galo | whisky | b8683a 6d2c18 | skalorange | is
+Canchánchara | whisky | fbeab0 eec860 | lime | knust
+Chartreuse Swizzle | highball | e6ec9a b4cc58 | mynte | knust
+Don's Special Daiquiri | tiki | f9c95a e08a2c | appelsin | knust
+Fernandito | whisky | 7a4422 2c120a |  | is brus
+Grand Margarita | whisky | f7e3a0 eac266 | lime | is
+Illegal | cocktail | f7f0c8 e6d68a |  |
+Missionary's Downfall | tiki | dcec98 9ccc60 | ananas mynte | knust
+Pisco Punch | cocktail | fbeaa4 f0cc62 |  |
+Sherry Cobbler | highball | e8b06a b8682c | appelsin | knust
+Spicy Fifty | cocktail | fbf0c0 f0dc8a |  |
+Suffering Bastard | highball | f6d490 dca050 | mynte | is brus
+Three Dots and a Dash | tiki | f6b45a c8702c | ananas baer | knust
+Ve.n.to | whisky | fdf3bc f2dc7c | skalcitron | is
+Tequila Daisy | cocktail | fbf2bc f0da7c | lime | brus
+Mexican Firing Squad | whisky | f58a70 d0382e | lime | is
+Siesta | cocktail | fb9a78 e2513c | lime |
+Red Grasshopper | cocktail | fbe0a0 ec9f50 |  |
+Eastside | cocktail | e4f2b4 b4d878 | agurk |
+Greenpoint | cocktail | e08a3c a04a1c | skalcitron |
+Ancient Mariner | tiki | eeb066 a8602c | lime mynte | is
+Revolver | cocktail | a85a28 5c260e | skalorange |
+Black Manhattan | cocktail | 8a3c1c 3e140c | baer |
+Red Hook | cocktail | c85a30 7c2418 | baer |
+Mr. Brown | whisky | 94481e 4a1c0a | skalorange | is
+Elder Fashioned | whisky | fbf6d4 f0e2a0 | skalorange | is
+Joy Division | cocktail | f8f4d4 e8deaa | skalorange |
+Dawa | whisky | f2f0b4 d8d46c | lime | is
+Spirefrø med vodka | whisky | 6cdcc0 1f9a94 | mynte | is

@@ -1,6 +1,6 @@
 # Hjem drinks
 
-Drinksopskrifter til cocktailkortet i Hjem, mit eget Home Assistant-dashboard. 981 drinks på dansk, næsten alle med billede. 310 af dem kommer fra [TheCocktailDB](https://www.thecocktaildb.com) og er oversat til dansk. 200 er danske drinks, og kilderne til dem står i [KILDER-DANSKE.md](KILDER-DANSKE.md). Se [Billeder](#billeder) for, hvor billederne kommer fra.
+Drinksopskrifter til cocktailkortet i Hjem, mit eget Home Assistant-dashboard. 1015 drinks på dansk, næsten alle med billede. 310 af dem kommer fra [TheCocktailDB](https://www.thecocktaildb.com) og er oversat til dansk. 200 er danske drinks, og kilderne til dem står i [KILDER-DANSKE.md](KILDER-DANSKE.md). 34 er fundet på nettet og YouTube, se [KILDER-NYE.md](KILDER-NYE.md). Se [Billeder](#billeder) for, hvor billederne kommer fra.
 
 Hjem henter listen herfra og viser den som standardmenu. "Hvad kan jeg lave?" i appen søger i den ud fra det, du har i skabet.
 
@@ -8,18 +8,18 @@ Hjem henter listen herfra og viser den som standardmenu. "Hvad kan jeg lave?" i 
 
 | Kategori | Drinks |
 |---|---|
-| Vodka | 147 |
+| Vodka | 150 |
 | Alkoholfri | 146 |
-| Gin | 125 |
-| Likør | 109 |
-| Rom | 105 |
+| Gin | 130 |
+| Likør | 112 |
+| Rom | 111 |
 | Små Shots | 77 |
 | Kaffe & dessert | 72 |
-| Whisky | 64 |
-| Spritz | 51 |
+| Whisky | 70 |
+| Spritz | 52 |
 | Akvavit & snaps | 34 |
-| Tequila | 29 |
-| Cognac & brandy | 22 |
+| Tequila | 35 |
+| Cognac & brandy | 26 |
 
 ## Format
 
@@ -63,7 +63,7 @@ Har du intet foto, kan en drink tegnes: tilføj en linje i `tegn/drinks.txt` (gl
 | Folderne (Råstoff, CUBA, Pure Shots, BARMIX, Harlegin, Små Shots) | 109 |
 | [TheCocktailDB](https://www.thecocktaildb.com), brugt med tilladelse | 379 |
 | [Wikimedia Commons](https://commons.wikimedia.org), fri licens (se listen herunder) | 101 |
-| Tegnet til Hjem | 392 |
+| Tegnet til Hjem | 426 |
 
 Billederne fra TheCocktailDB og Wikimedia Commons er beskåret og skaleret ned til 288 x 360 px.
 
