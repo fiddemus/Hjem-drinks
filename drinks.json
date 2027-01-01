@@ -3615,7 +3615,7 @@
  },
  {
   "n": "Chambord Royale",
-  "c": "Likør",
+  "c": "Spritz",
   "d": "Hindbærlikør og bobler",
   "i": [
    "2 cl hindbærlikør",
@@ -4743,7 +4743,7 @@
  },
  {
   "n": "Adonis",
-  "c": "Spritz",
+  "c": "Likør",
   "d": "Sherry og vermouth, let og tør",
   "i": [
    "4,5 cl fino sherry",
@@ -4756,7 +4756,7 @@
  },
  {
   "n": "Bamboo",
-  "c": "Spritz",
+  "c": "Likør",
   "d": "Tør sherry og tør vermouth",
   "i": [
    "4,5 cl fino sherry",
@@ -5503,7 +5503,7 @@
  },
  {
   "n": "Clove Cocktail",
-  "c": "Spritz",
+  "c": "Likør",
   "i": [
    "3 cl sød vermouth",
    "1,5 cl sloe gin",
@@ -5763,7 +5763,7 @@
  },
  {
   "n": "Frosé",
-  "c": "Likør",
+  "c": "Spritz",
   "i": [
    "75 cl rosévin",
    "1 dl sukker",
@@ -6039,7 +6039,7 @@
  },
  {
   "n": "Glühwein",
-  "c": "Spritz",
+  "c": "Kaffe & dessert",
   "i": [
    "10 dl rødvin",
    "12,5 cl vand",
@@ -6953,7 +6953,7 @@
  },
  {
   "n": "Mulled Wine",
-  "c": "Spritz",
+  "c": "Kaffe & dessert",
   "i": [
    "7 dl vand",
    "2,5 dl sukker",
@@ -7276,7 +7276,7 @@
  },
  {
   "n": "Porto Flip",
-  "c": "Cognac & brandy",
+  "c": "Likør",
   "i": [
    "3 dele cognac",
    "9 dele portvin",
@@ -7360,7 +7360,7 @@
  },
  {
   "n": "Port Wine Cocktail",
-  "c": "Cognac & brandy",
+  "c": "Likør",
   "i": [
    "7,5 cl portvin",
    "½ tsk cognac"
@@ -7892,7 +7892,7 @@
  },
  {
   "n": "Thriller",
-  "c": "Spritz",
+  "c": "Whisky",
   "i": [
    "4,5 cl skotsk whisky",
    "3 cl hvidvin",
@@ -8196,7 +8196,7 @@
  },
  {
   "n": "Whisky Mac",
-  "c": "Spritz",
+  "c": "Whisky",
   "i": [
    "4,5 cl skotsk whisky",
    "3 cl hvidvin"
@@ -8443,7 +8443,7 @@
  },
  {
   "n": "3-Mile Long Island Iced Tea",
-  "c": "Gin",
+  "c": "Vodka",
   "i": [
    "1,5 cl gin",
    "1,5 cl hvid rom",
