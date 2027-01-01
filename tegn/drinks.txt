@@ -12,7 +12,7 @@ Ildræven | whisky | ffb43c ef6a1c |  | is
 Blå Flagermus | cocktail | 3fb4ff 1450c8 |  |
 Hvid Cosmopolitan | cocktail | fdf3e6 f6dcd0 | tranebaer |
 Vintermojito | highball | ffffff e9f2ea | mynte tranebaer | is brus
-Blå Habanero | vand | 7fd8ff 2a86e0 |  | is brus
+Blå Habanero | highball | 7fd8ff 2a86e0 |  | is brus
 Alkoholfri Espresso Martini | cocktail | 5a3118 1d0d06 | boenner | skum
 Candyfloss-spiren | highball | a9dcff 6f8cf0 |  | is brus
 Junglekongen | whisky | 9be04a 58c89a 2b78d8 |  | is lag
@@ -24,7 +24,7 @@ Alkoholfri Gin & Tonic | highball | f4fbff d5e9f2 | lime | is brus
 Blå Dronning | whisky | 58c8d8 1c7fb8 | ananas | is
 Efterårsæble | vand | f0b04c b8651f | citron | is brus
 Blå Pigge | vand | 8fdcff 3a9af0 | baer | is brus
-Alkoholfri Peach Bourbon Smash | vand | f8bd6e d98232 | mynte | is brus
+Alkoholfri Peach Bourbon Smash | highball | f8bd6e d98232 | mynte | is brus
 Litchimusen | cocktail | b5e6f0 5ab6dc | slik |
 Alkoholfri Long Island Iced Tea | highball | c47a34 6a2d10 | lime | is brus
 Vaniljepindsvin | highball | fff1c4 ffd070 | mandler | skum
@@ -135,7 +135,7 @@ Dark and Creamy | highball | d4c4b4 847060 |  | skum
 Choco Liquorice | highball | 84563c 3c2014 |  | is
 Raw Orange | highball | ff9c30 803c14 | appelsin | is brus lag
 Black Cola | highball | 5c2c18 1c0c08 | lime | is brus
-Caramel Ginger Beer | vand | f4dca0 d8a450 | lime | is brus
+Caramel Ginger Beer | highball | f4dca0 d8a450 | lime | is brus
 Caramel Frappuccino | highball | fffaf0 c89464 9c6438 |  | skum
 Raw Caramel Cola | highball | 9c5428 3c1a0c | lime | is brus
 Raw Caramel Espressotini | cocktail | d8a870 5c3018 | boenner | skum
@@ -208,7 +208,7 @@ Polarbjørn | highball | fff0a0 f8d050 | ananas | is
 Epo | whisky | e0a050 b06820 |  | is
 Kongen af Danmark | cocktail | ffe8e4 e0586c b83048 |  | skum
 Frank's Inferno | highball | ffc048 f89030 d83038 | appelsin | is lag
-Stormy Bornholmer | vand | d8a460 7c3c18 | lime | is brus lag
+Stormy Bornholmer | highball | d8a460 7c3c18 | lime | is brus lag
 Akva Sour | cocktail | fffaf0 f8ecb4 f0dc88 | citron | skum
 Figentonic | highball | f0dcc8 c89474 |  | is brus
 Nordic Paloma | highball | ffd0c0 f8a090 | blod | is brus
@@ -217,7 +217,7 @@ White Cuban | whisky | fff6e8 a47850 4c2814 |  | is lag
 Creamy Caramel Delight | whisky | e8cca4 b4845c |  | is
 Brewed Island Bliss | whisky | 8c5430 44220f | boenner | is
 Rhubarb Sour | cocktail | fff4f0 f8b4b4 f09098 |  | skum
-Figen og Ingefær | vand | ecd0a0 b87850 | lime | is brus
+Figen og Ingefær | highball | ecd0a0 b87850 | lime | is brus
 Kiwi King | whisky | d4ec8c 94c048 | kiwi | is
 Nexø Royal | whisky | fce8a0 ecb844 | mynte | is
 Bornholmsk Lemonade | highball | fcf4c0 f0d060 | citron | is brus
@@ -230,19 +230,19 @@ Snowflakes | highball | fafcff e0ecf4 | rosmarin | is brus
 Yuletide Breeze | highball | fcecb8 e8c46c | lime | is brus
 Nordic Santa Claus | whisky | e84c30 a81c18 | skalorange | is
 Old Fashioned Reindeer | whisky | e09c40 a85c1c | skalorange | is
-Purple Royal | cocktail | f8f0ff c8a8ec a880d8 | lavendel | skum
+Purple Royal | whisky | f8f0ff c8a8ec a880d8 | lavendel | skum
 Cherry Love | highball | d87848 8c1c24 |  | is brus
 Cherry Tonic | highball | f08c94 a01c34 | citron | is brus
 Frederiksdal Bronx | cocktail | f08848 c84028 | skalorange |
 Lolland Libre | highball | 7c2c1c 3c0c10 | lime | is brus
 Lolland Lovestorm | highball | f0586c a81430 |  | is brus
-Nordic Bramble | vand | f8c4c8 b0243c | lime | is brus lag
+Nordic Bramble | highball | f8c4c8 b0243c | lime | is brus lag
 Peach, Cherry and Love | highball | ffb848 c83038 | appelsin | is lag
 Cherry Spritz | highball | f49088 c03040 | appelsin | is brus
 Cherry Raspberry | highball | f88c9c c02848 | hindbaer | is brus
 Cherry Flower | highball | d83c4c 7c1020 | appelsin | is brus
 Cherry Kir | highball | f07078 a81c30 | appelsin | is brus
-Danish Mule | vand | fce4a8 d8a04c | lime | is brus
+Danish Mule | highball | fce4a8 d8a04c | lime | is brus
 Danhattan | cocktail | c04c20 7c2010 | baer |
 Apricot Danish Old Fashioned | whisky | eca040 b86420 | skalorange | is
 Bread & Wine | whisky | b85030 74201c |  | is
@@ -302,7 +302,7 @@ Southside | cocktail | e6f2c0 c4dc8c | mynte |
 Paloma med gin | highball | ffd3c0 f59a86 | lime | is brus
 Elderflower Collins | highball | f8f8dc e6e8b4 | citron | is brus
 Jasmine | cocktail | ff8f74 e25238 | skalcitron |
-Gin Mule | vand | f6ecc0 e2cc84 | lime | is brus
+Gin Mule | highball | f6ecc0 e2cc84 | lime | is brus
 Agurk og gin | whisky | e2f0c4 b4d68c | agurk | is brus
 Earl Grey Martini | cocktail | e8b668 c0822e | skalcitron |
 Bay Breeze | highball | f8c25a e0405c | ananas | is lag
@@ -312,15 +312,15 @@ Vodka Sour | whisky | fbeeb0 efd470 | citron | is skum
 Hugo Vodka Spritz | highball | f6f7d2 e2eaac | mynte | is brus
 Watermelon Vodka Cooler | highball | ff8a88 ea4658 | mynte | is
 Kirsebærfizz | highball | f26a7c a81c38 | baer | is brus
-Grøn Mule | vand | dcecb0 a4cc70 | agurk mynte | is brus
+Grøn Mule | highball | dcecb0 a4cc70 | agurk mynte | is brus
 Ananas Vodka Fizz | highball | fdeb9a f4cc4c | ananas | is brus
 Painkiller | highball | fbe3a0 f2b44c | ananas pulver | is
 Banana Daiquiri | cocktail | fff0b8 f4d878 | | skum
-Mango Daiquiri | cocktail | ffcb5c f59a20 | lime |
+Mango Daiquiri | highball | ffcb5c f59a20 | lime |
 Passion Rum Fizz | whisky | ffd25c f2a01e | lime | is brus
 Mango Margarita | whisky | ffc650 f2921c | lime | is
 El Diablo | highball | f2d6a0 8a1c44 | lime | is lag brus
-Mexican Mule | vand | f6e6b4 dcb868 | lime | is brus
+Mexican Mule | highball | f6e6b4 dcb868 | lime | is brus
 Batanga | highball | 6a3418 2c1208 | lime | is brus
 Matador | cocktail | fbe48c eac048 | lime |
 Brave Bull | whisky | 5a2c12 260f06 | | is
@@ -384,7 +384,7 @@ Long Beach Iced Tea | highball | e85468 a81c30 | citron | is
 Electric Lemonade | highball | 7cd0ff 2484e0 | citron | is brus
 Batida de Coco | whisky | ffffff f2ead8 | | knust
 Mojito Royal | highball | f0f6d8 cce0a0 | mynte lime | knust brus
-Gin Gin Mule | vand | f0f0c8 d8d08c | mynte | is brus
+Gin Gin Mule | highball | f0f0c8 d8d08c | mynte | is brus
 Army & Navy | cocktail | f8ecc4 e8d08c | skalcitron |
 Charlie Chaplin | cocktail | f2945c cc4c34 | lime |
 Bamboo | cocktail | f0d088 d8a848 | skalcitron |

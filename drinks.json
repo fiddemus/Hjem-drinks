@@ -19,7 +19,7 @@
    "4 cl Råstoff Apple-Vanilla",
    "Prosecco"
   ],
-  "m": "Hæld Råstoff Apple-Vanilla i et glas med stilk, og top op med Prosecco.",
+  "m": "Hæld Råstoff Apple-Vanilla i et glas med stilk. Top langsomt med Prosecco. Rør forsigtigt.",
   "g": "billeder/apple-spritz.jpg"
  },
  {
@@ -29,7 +29,7 @@
    "4 cl SMÅ SPORT",
    "Verdi Spumante"
   ],
-  "m": "Hæld SMÅ SPORT i et glas med stilk, og top op med Verdi Spumante.",
+  "m": "Hæld SMÅ SPORT i et glas med stilk. Top langsomt med Verdi Spumante. Rør forsigtigt.",
   "g": "billeder/kinda-busy.jpg"
  },
  {
@@ -39,7 +39,7 @@
    "2-4 cl CUBA Kurant",
    "Verdi Spumante"
   ],
-  "m": "Hæld CUBA Kurant i et glas med stilk, og top med Verdi Spumante.",
+  "m": "Hæld CUBA Kurant i et glas med stilk. Top langsomt med Verdi Spumante. Rør forsigtigt.",
   "g": "billeder/kir-royal.jpg"
  },
  {
@@ -50,7 +50,7 @@
    "2 cl CUBA Pure Vodka",
    "Prosecco"
   ],
-  "m": "Shake BARMIX Passion Sirup og CUBA Pure Vodka med isterninger. Si over i et vin- eller champagneglas. Top op med prosecco.",
+  "m": "Shake BARMIX Passion Sirup og CUBA Pure Vodka med isterninger. Si over i et vinglas. Top op med prosecco.",
   "g": "billeder/passion-spritz.jpg"
  },
  {
@@ -60,7 +60,7 @@
    "4 cl SMÅ SURE Sour Peach",
    "Prosecco"
   ],
-  "m": "Hæld SMÅ SURE Sour Peach i et glas med stilk, og top op med Prosecco.",
+  "m": "Hæld SMÅ SURE Sour Peach i et glas med stilk. Top langsomt med Prosecco. Rør forsigtigt.",
   "g": "billeder/peach-spritz.jpg"
  },
  {
@@ -82,7 +82,7 @@
    "Prosecco",
    "Frisk grape"
   ],
-  "m": "Top op med Prosecco. Pynt med frisk grape.",
+  "m": "Hæld Pure Pink Grape i et glas. Top langsomt med Prosecco. Rør forsigtigt. Pynt med frisk grape.",
   "g": "billeder/pure-spritz.jpg"
  },
  {
@@ -92,7 +92,7 @@
    "4 cl Råstoff Strawberry-Rhubarb",
    "Prosecco"
   ],
-  "m": "Hæld Råstoff Strawberry-Rhubarb i et glas med is og top op med Prosecco. Kan også laves med Verdi Spumante for lavere alkoholprocent.",
+  "m": "Fyld et glas med is. Hæld Råstoff Strawberry-Rhubarb over. Fyld op med Prosecco. Rør let. Kan også laves med Verdi Spumante for lavere alkoholprocent.",
   "g": "billeder/strawberry-spritz.jpg"
  },
  {
@@ -102,7 +102,7 @@
    "4 cl Råstoff Pineapple-Vanilla",
    "Prosecco"
   ],
-  "m": "Hæld Råstoff Pineapple-Vanilla i et glas med stilk og top op med Prosecco. Kan også laves med Verdi Spumante for lavere alkoholprocent.",
+  "m": "Hæld Råstoff Pineapple-Vanilla i et glas med stilk. Top langsomt med Prosecco. Rør forsigtigt. Kan også laves med Verdi Spumante for lavere alkoholprocent.",
   "g": "billeder/sun-spritz.jpg"
  },
  {
@@ -113,7 +113,7 @@
    "1 cl citronsaft",
    "Sprite"
   ],
-  "m": "Hæld gin og citronsaft over is og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld gin og citronsaft over. Fyld op med Sprite. Rør let.",
   "g": "billeder/columbine.jpg"
  },
  {
@@ -145,7 +145,7 @@
    "Tonic",
    "Agurk eller rosmarin"
   ],
-  "m": "Hæld gin over is og top op med tonic. Pynt med agurk eller rosmarin.",
+  "m": "Fyld et glas med is. Hæld gin over. Fyld op med tonic. Rør let. Pynt med agurk eller rosmarin.",
   "g": "billeder/gin-tonic.jpg"
  },
  {
@@ -170,7 +170,7 @@
    "1 cl æggehvide",
    "Danskvand"
   ],
-  "m": "Hæld alle ingredienser undtagen danskvand i en shaker med isterninger. Shake og hæld i et glas. Top op med danskvand.",
+  "m": "Kom gin, BARMIX Sugar Cane Sirup, citronsaft og æggehvide i en shaker. Ryst hårdt med is. Si op i et glas. Top med danskvand.",
   "g": "billeder/gin-fizz.jpg"
  },
  {
@@ -194,7 +194,7 @@
    "4 cl rød vermouth",
    "Appelsinskal"
   ],
-  "m": "Rør ingredienserne med is. Pres til sidst en appelsinskal i drinken.",
+  "m": "Hæld gin, campari og rød vermouth i et røreglas. Rør med is, til glasset er koldt. Fyld et glas med is. Si drinken over isen. Pres en appelsinskal over drinken.",
   "g": "billeder/negroni.jpg"
  },
  {
@@ -255,7 +255,7 @@
    "Tonic",
    "Mynte, citron eller jordbær"
   ],
-  "m": "Hæld gin og jordbærsirup over is og top op med tonic. Pynt med mynte, citrusfrugt og friske jordbær.",
+  "m": "Fyld et glas med is. Hæld gin og jordbærsirup over. Fyld op med tonic. Rør let. Pynt med mynte, citrusfrugt og friske jordbær.",
   "g": "billeder/sweet-kiss.jpg"
  },
  {
@@ -265,7 +265,7 @@
    "2 cl CUBA Kurant",
    "Cola"
   ],
-  "m": "Hæld CUBA Kurant over is og top op med cola.",
+  "m": "Fyld et glas med is. Hæld CUBA Kurant over. Fyld op med cola. Rør let.",
   "g": "billeder/black-sunset.jpg"
  },
  {
@@ -288,7 +288,7 @@
    "Sprite",
    "Isterninger"
   ],
-  "m": "CUBA Caramel og CUBA Pineapple hældes over isterninger i et long drink glas. Tilsæt Sprite og pynt med eksotisk frugt.",
+  "m": "CUBA Caramel og CUBA Pineapple hældes over isterninger i et højt glas. Tilsæt Sprite og pynt med eksotisk frugt.",
   "g": "billeder/calippo.jpg"
  },
  {
@@ -309,7 +309,7 @@
    "2 cl CUBA Orange",
    "Sprite"
   ],
-  "m": "Hæld CUBA Orange i et glas med is. Fyld op med Sprite.",
+  "m": "Fyld et glas med is. Hæld CUBA Orange over. Fyld op med Sprite. Rør let.",
   "g": "billeder/isbjoern.jpg"
  },
  {
@@ -321,7 +321,7 @@
    "2 cl BARMIX Lime Sirup",
    "Tonic"
   ],
-  "m": "Fyld et glas med is. Tilsæt vodka og begge sirupper. Top til sidst op med tonic.",
+  "m": "Fyld et højt glas med is. Tilsæt vodka og begge sirupper. Top til sidst op med tonic.",
   "g": "billeder/mango-fizz.jpg"
  },
  {
@@ -332,7 +332,7 @@
    "1 cl friskpresset lime",
    "Lemon sodavand"
   ],
-  "m": "Hæld CUBA Mango og limesaft over is og top op med lemon sodavand.",
+  "m": "Fyld et glas med is. Hæld CUBA Mango og limesaft over. Fyld op med lemon sodavand. Rør let.",
   "g": "billeder/mango-hazz.jpg"
  },
  {
@@ -366,7 +366,7 @@
    "6 cl rød sodavand",
    "Appelsinjuice"
   ],
-  "m": "Hæld CUBA Passion og appelsinjuice over is og top op med rød sodavand.",
+  "m": "Fyld et glas med is. Hæld CUBA Passion og appelsinjuice over. Fyld op med rød sodavand. Rør let.",
   "g": "billeder/passion-sunrise.jpg"
  },
  {
@@ -391,7 +391,7 @@
    "Saft fra ½ citron",
    "Lemon sodavand"
   ],
-  "m": "Hæld vodka, jordbærsirup og citronsaft over isterninger. Juster efter smag med lemon soda.",
+  "m": "Fyld et glas med is. Hæld vodka, jordbærsirup og citronsaft over. Fyld op med lemon sodavand efter smag. Rør let.",
   "g": "billeder/pink-velvet.jpg"
  },
  {
@@ -402,7 +402,7 @@
    "2 cl BARMIX Blue Curaçao Sirup",
    "Sprite"
   ],
-  "m": "Bland vodka og curaçao med isterninger og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld vodka og blue curaçao sirup over. Fyld op med Sprite. Rør let.",
   "g": "billeder/polar-bear.jpg"
  },
  {
@@ -441,7 +441,7 @@
    "Sprite",
    "Knust is"
   ],
-  "m": "CUBA Kurant og Sprite hældes over knust is. Pynt fx med friske bær og en skive citron eller lime.",
+  "m": "Fyld et glas med knust is. Hæld CUBA Kurant over. Fyld op med Sprite. Rør let. Pynt fx med friske bær og en skive citron eller lime.",
   "g": "billeder/purple-rain.jpg"
  },
  {
@@ -488,7 +488,7 @@
    "2 cl brombærsirup",
    "Danskvand"
   ],
-  "m": "Hæld CUBA Dry Lemon og brombærsirup over knust is og top op med danskvand.",
+  "m": "Fyld et glas med knust is. Hæld CUBA Dry Lemon og brombærsirup over. Fyld op med danskvand. Rør let.",
   "g": "billeder/vodka-bramble.jpg"
  },
  {
@@ -499,7 +499,7 @@
    "2 cl CUBA Pineapple",
    "Lemon sodavand"
   ],
-  "m": "Hæld CUBA Orange og CUBA Pineapple over is og top op med lemon sodavand.",
+  "m": "Fyld et glas med is. Hæld CUBA Orange og CUBA Pineapple over. Fyld op med lemon sodavand. Rør let.",
   "g": "billeder/zumba.jpg"
  },
  {
@@ -511,7 +511,7 @@
    "2 cl BARMIX Grenadine Sirup",
    "Appelsinjuice"
   ],
-  "m": "Bland rom og grenadine separat. Hæld blandingen over is, tilsæt appelsinjuice og hæld til sidst curaçao i, så den lægger sig øverst.",
+  "m": "Fyld et glas med is. Rør rom og grenadine sammen, og hæld det over isen. Hæld appelsinjuice i. Hæld til sidst curaçao langsomt i, så den lægger sig øverst.",
   "g": "billeder/caribbean-sunrise.jpg"
  },
  {
@@ -536,7 +536,7 @@
    "Ananasjuice",
    "Isterninger"
   ],
-  "m": "Bland alle ingredienser, indtil isterningerne er knust, og drinken er cremet. Server iskold i et højt glas. Pynt med frisk ananas.",
+  "m": "Kom hvid rom, mangosirup, kokosfløde og ananasjuice i en blender. Tilsæt isterninger. Blend, til isen er knust, og drinken er cremet. Hæld op i et højt glas. Pynt med frisk ananas.",
   "g": "billeder/mango-colada.jpg"
  },
  {
@@ -559,7 +559,7 @@
    "3 cl BARMIX Passion Sirup",
    "2 cl frisk limesaft"
   ],
-  "m": "Shake alle ingredienser med is og si i et afkølet coupe- eller martiniglas. Pynt med lime eller passionsfrugt.",
+  "m": "Hæld hvid rom, BARMIX Passion Sirup og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Pynt med lime eller passionsfrugt.",
   "g": "billeder/passion-daiquiri.jpg"
  },
  {
@@ -573,7 +573,7 @@
    "Mynteblade",
    "Frisk limesaft"
   ],
-  "m": "Riv mynteblade i mindre stykker og tilsæt alle ingredienser i glasset. Top op med danskvand.",
+  "m": "Riv mynteblade i mindre stykker, og kom dem i et glas. Tilsæt rom, BARMIX Passion Sirup, BARMIX Sugar Cane Sirup og limesaft. Rør rundt. Top med danskvand.",
   "g": "billeder/passion-mojito.jpg"
  },
  {
@@ -597,7 +597,7 @@
    "2 cl BARMIX Lime Sirup",
    "4 frosne jordbær"
   ],
-  "m": "Bland rom, rabarbersirup, limesirup, jordbær og en håndfuld isterninger i en blender til ønsket konsistens. Server i et fancy cocktailglas.",
+  "m": "Kom rom, rabarbersirup, limesirup og jordbær i en blender. Tilsæt en håndfuld isterninger. Blend, til den er glat. Hæld op i et koldt cocktailglas.",
   "g": "billeder/rhubarb-daiquiri.jpg"
  },
  {
@@ -620,7 +620,7 @@
    "4 cl rom",
    "10 cl Master of Mixes Strawberry Mixer"
   ],
-  "m": "Hæld ingredienserne i en shaker med is og shake godt. Si i et nyt glas, gerne pyntet med salt.",
+  "m": "Hæld rom og Strawberry Mixer i en shaker. Ryst hårdt med is. Si op i et koldt glas. Pynt gerne med en saltkant.",
   "g": "billeder/strawberry-daiquiri.jpg"
  },
  {
@@ -635,7 +635,7 @@
    "Mynteblade",
    "Jordbær"
   ],
-  "m": "Riv mynteblade i mindre stykker og hæld alle ingredienser i glasset. Rør, tilsæt isterninger og top op med danskvand.",
+  "m": "Riv mynteblade i mindre stykker, og kom dem i et glas. Tilsæt rom, jordbær, BARMIX Strawberry Sirup, BARMIX Lime Sirup og BARMIX Sugar Cane Sirup. Rør rundt. Tilsæt isterninger. Top med danskvand.",
   "g": "billeder/strawberry-mojito.jpg"
  },
  {
@@ -703,7 +703,7 @@
    "4 cl Råstoff Peppermint",
    "Kakaomælk"
   ],
-  "m": "Hæld Råstoff Peppermint over is og top op med kakaomælk.",
+  "m": "Fyld et glas med is. Hæld Råstoff Peppermint over. Fyld op med kakaomælk. Rør let.",
   "g": "billeder/after-8.jpg"
  },
  {
@@ -714,7 +714,7 @@
    "4 cl citronsaft",
    "1 cl æggehvide"
   ],
-  "m": "Shake alle ingredienser kraftigt med is og si over i et glas med isterninger.",
+  "m": "Kom Råstoff Amaretto, citronsaft og æggehvide i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/amaretto-sour.jpg"
  },
  {
@@ -727,7 +727,7 @@
    "Rabarbersodavand",
    "Citron"
   ],
-  "m": "Hæld Pure Æble og citronsaft over isterninger, top op med rabarbersodavand og pynt med citron.",
+  "m": "Fyld et glas med is. Hæld Pure Æble og citronsaft over. Fyld op med rabarbersodavand. Rør let. Pynt med citron.",
   "g": "billeder/apple-rhubarb.jpg"
  },
  {
@@ -738,7 +738,7 @@
    "2 cl BARMIX Sugar Cane Sirup",
    "2 cl citronsaft"
   ],
-  "m": "Shake med is og si over i et martiniglas.",
+  "m": "Hæld Råstoff Apple-Vanilla, BARMIX Sugar Cane Sirup og citronsaft i en shaker. Ryst hårdt med is. Si op i et martiniglas.",
   "g": "billeder/appletini.jpg"
  },
  {
@@ -749,7 +749,7 @@
    "2 cl limesirup eller frisk lime",
    "Sprite"
   ],
-  "m": "Hæld Råstoff Peppermint og limesirup over is og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld Råstoff Peppermint og limesirup over. Fyld op med Sprite. Rør let.",
   "g": "billeder/arctic-freeze.jpg"
  },
  {
@@ -771,7 +771,7 @@
    "Lemon sodavand",
    "Friskpresset citron"
   ],
-  "m": "Hæld Råstoff Amaretto over is, pres citron i og top op med lemon sodavand.",
+  "m": "Fyld et glas med is. Hæld Råstoff Amaretto over. Pres citron i. Fyld op med lemon sodavand. Rør let.",
   "g": "billeder/citronmaane.jpg"
  },
  {
@@ -782,7 +782,7 @@
    "2 cl BARMIX Lime Sirup",
    "Rød sodavand"
   ],
-  "m": "Hæld Pure Shots Lakrids og limesirup over is og top op med rød sodavand.",
+  "m": "Fyld et glas med is. Hæld Pure Shots Lakrids og limesirup over. Fyld op med rød sodavand. Rør let.",
   "g": "billeder/dark-raspberry-kiss.jpg"
  },
  {
@@ -792,7 +792,7 @@
    "4 cl Råstoff Strawberry-Rhubarb",
    "Æblejuice"
   ],
-  "m": "Hæld Råstoff Strawberry-Rhubarb over is og top op med æblejuice.",
+  "m": "Fyld et glas med is. Hæld Råstoff Strawberry-Rhubarb over. Fyld op med æblejuice. Rør let.",
   "g": "billeder/evigglad.jpg"
  },
  {
@@ -803,7 +803,7 @@
    "Appelsinsodavand",
    "Friskpresset lime"
   ],
-  "m": "Hæld Råstoff Strawberry-Rhubarb over is, pres lime i og top op med appelsin sodavand.",
+  "m": "Fyld et glas med is. Hæld Råstoff Strawberry-Rhubarb over. Pres lime i. Fyld op med appelsinsodavand. Rør let.",
   "g": "billeder/filur.jpg"
  },
  {
@@ -813,7 +813,7 @@
    "4 cl Råstoff Amaretto",
    "Hindbærbrus"
   ],
-  "m": "Hæld Råstoff Amaretto i et glas med is og top op med hindbærbrus.",
+  "m": "Fyld et glas med is. Hæld Råstoff Amaretto over. Fyld op med hindbærbrus. Rør let.",
   "g": "billeder/hindbaertaerte.jpg"
  },
  {
@@ -824,7 +824,7 @@
    "1 cl limesaft",
    "Sprite"
   ],
-  "m": "Hæld Råstoff Salty Caramel og limesaft over is og top op med Sprite. Lime kan erstattes med BARMIX Lime Sirup.",
+  "m": "Fyld et glas med is. Hæld Råstoff Salty Caramel og limesaft over. Fyld op med Sprite. Rør let. Lime kan erstattes med BARMIX Lime Sirup.",
   "g": "billeder/hvid-laeske.jpg"
  },
  {
@@ -836,7 +836,7 @@
    "Lemon sodavand",
    "Friske limeskiver"
   ],
-  "m": "Hæld Råstoff Salty Caramel og limesirup over is, top op med lemon sodavand og pynt med limeskiver.",
+  "m": "Fyld et glas med is. Hæld Råstoff Salty Caramel og limesirup over. Fyld op med lemon sodavand. Rør let. Pynt med limeskiver.",
   "g": "billeder/koldskaal.jpg"
  },
  {
@@ -847,7 +847,7 @@
    "1 cl BARMIX Lime Sirup",
    "Sprite"
   ],
-  "m": "Hæld Råstoff Pure Liquorice og limesirup over is og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pure Liquorice og limesirup over. Fyld op med Sprite. Rør let.",
   "g": "billeder/kung-fu.jpg"
  },
  {
@@ -869,7 +869,7 @@
    "Sprite eller Faxe Kondi",
    "Evt. flødeskum"
   ],
-  "m": "Hæld Råstoff Pineapple-Vanilla over is og fyld op med Sprite eller Faxe Kondi. Top evt. med flødeskum.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pineapple-Vanilla over. Fyld op med Sprite eller Faxe Kondi. Rør let. Top evt. med flødeskum.",
   "g": "billeder/koebenhavnerstang.jpg"
  },
  {
@@ -880,7 +880,7 @@
    "1 cl BARMIX Lime Sirup",
    "Hindbærbrus"
   ],
-  "m": "Hæld Råstoff Pure Liquorice og limesirup over is og top op med hindbærbrus.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pure Liquorice og limesirup over. Fyld op med hindbærbrus. Rør let.",
   "g": "billeder/lakridspibe.jpg"
  },
  {
@@ -890,7 +890,7 @@
    "2 cl Råstoff Pineapple-Vanilla",
    "Energidrik"
   ],
-  "m": "Hæld Råstoff Pineapple-Vanilla over is og top op med energidrik.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pineapple-Vanilla over. Fyld op med energidrik. Rør let.",
   "g": "billeder/pineapple-rush.jpg"
  },
  {
@@ -902,7 +902,7 @@
    "Isterninger",
    "Limeskiver"
   ],
-  "m": "Hæld Pure Pink Grape over isterninger, top op med Sprite og pynt med limeskiver.",
+  "m": "Fyld et glas med is. Hæld Pure Pink Grape over. Fyld op med Sprite. Rør let. Pynt med limeskiver.",
   "g": "billeder/pink-breeze.jpg"
  },
  {
@@ -922,7 +922,7 @@
    "4 cl Råstoff Strawberry-Rhubarb",
    "10 cl Master of Mixes Margarita Mixer"
   ],
-  "m": "Hæld ingredienserne i en shaker med is og shake godt. Si i et nyt glas, gerne pyntet med salt.",
+  "m": "Hæld Råstoff Strawberry-Rhubarb og Margarita Mixer i en shaker. Ryst hårdt med is. Si op i et koldt glas. Pynt gerne med en saltkant.",
   "g": "billeder/rhubarb-margarita.jpg"
  },
  {
@@ -933,7 +933,7 @@
    "1 cl limesaft",
    "Rabarbersodavand"
   ],
-  "m": "Hæld Råstoff Strawberry-Rhubarb og limesaft over is og top op med rabarber sodavand.",
+  "m": "Fyld et glas med is. Hæld Råstoff Strawberry-Rhubarb og limesaft over. Fyld op med rabarber sodavand. Rør let.",
   "g": "billeder/rhubarbie.jpg"
  },
  {
@@ -944,7 +944,7 @@
    "1 cl citronsaft",
    "Rabarbersodavand"
   ],
-  "m": "Hæld Råstoff Apple-Vanilla og citronsaft over is og top op med rabarber sodavand.",
+  "m": "Fyld et glas med is. Hæld Råstoff Apple-Vanilla og citronsaft over. Fyld op med rabarber sodavand. Rør let.",
   "g": "billeder/sommerdroem.jpg"
  },
  {
@@ -956,7 +956,7 @@
    "2 cl koncentreret hyldeblomstsaft",
    "Sprite"
   ],
-  "m": "Hæld Råstoff og hyldeblomstsaft over is og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pineapple-Vanilla, Råstoff Strawberry-Rhubarb og hyldeblomstsaft over. Fyld op med Sprite. Rør let.",
   "g": "billeder/summer-twist.jpg"
  },
  {
@@ -968,7 +968,7 @@
    "2 cl koncentreret hyldeblomstsaft",
    "Sprite"
   ],
-  "m": "Hæld Råstoff, hyldeblomstsaft og is i et glas og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pineapple-Vanilla, Råstoff Strawberry-Rhubarb og hyldeblomstsaft over. Fyld op med Sprite. Rør let.",
   "g": "billeder/tivoli-twist.jpg"
  },
  {
@@ -979,7 +979,7 @@
    "2 cl Råstoff Strawberry-Rhubarb",
    "Appelsinsodavand"
   ],
-  "m": "Hæld Råstoff over is og top op med appelsin sodavand.",
+  "m": "Fyld et glas med is. Hæld Råstoff Pure Liquorice og Råstoff Strawberry-Rhubarb over. Fyld op med appelsinsodavand. Rør let.",
   "g": "billeder/vampire.jpg"
  },
  {
@@ -1111,7 +1111,7 @@
    "4 cl varm espresso",
    "2 scoop vaniljeis"
   ],
-  "m": "Læg vaniljeis i et glas og hæld Råstoff Salty Caramel og varm espresso over.",
+  "m": "Læg vaniljeis i et glas. Hæld Råstoff Salty Caramel over. Hæld varm espresso over.",
   "g": "billeder/affogato-caramel-coffee.jpg"
  },
  {
@@ -1133,7 +1133,7 @@
    "4 cl vodka",
    "4 cl espresso"
   ],
-  "m": "Shake alle ingredienser med is og si over i et martiniglas.",
+  "m": "Hæld Råstoff Coffee Liqueur, vodka og espresso i en shaker. Ryst hårdt med is. Si op i et martiniglas.",
   "g": "billeder/espresso-martini.jpg"
  },
  {
@@ -1146,7 +1146,7 @@
    "2 cl Råstoff Coffee Liqueur",
    "2 cl BARMIX Sugar Cane"
   ],
-  "m": "Shake alle ingredienser med is og si over i et martiniglas.",
+  "m": "Hæld Pure Shots Lakrids, espresso, vodka, Råstoff Coffee Liqueur og BARMIX Sugar Cane i en shaker. Ryst hårdt med is. Si op i et martiniglas.",
   "g": "billeder/liquorice-espresso-martini.jpg"
  },
  {
@@ -1168,7 +1168,7 @@
    "4 cl espresso",
    "4 cl mælk"
   ],
-  "m": "Hæld alt over isterninger i et glas og rør rundt.",
+  "m": "Fyld et glas med is. Hæld Råstoff Salty Caramel, espresso og mælk over. Rør rundt.",
   "g": "billeder/raw-iced-coffee.jpg"
  },
  {
@@ -1189,7 +1189,7 @@
    "4 cl varm kaffe",
    "Flødeskum"
   ],
-  "m": "Hæld Råstoff Salty Caramel og varm kaffe i et glas og top med flødeskum.",
+  "m": "Hæld Råstoff Salty Caramel i et varmefast glas. Fyld op med varm kaffe. Top med flødeskum.",
   "g": "billeder/salty-caramel-coffee.jpg"
  },
  {
@@ -1200,7 +1200,7 @@
    "4 cl Råstoff Salty Caramel",
    "Varm espresso"
   ],
-  "m": "Shake alle ingredienser med is og si over i et martiniglas.",
+  "m": "Hæld Råstoff Coffee Liqueur, Råstoff Salty Caramel og varm espresso i en shaker. Ryst hårdt med is. Si op i et martiniglas.",
   "g": "billeder/salty-caramel-espresso-martini.jpg"
  },
  {
@@ -1225,7 +1225,7 @@
    "4 cl vodka",
    "4 cl fløde eller sødmælk"
   ],
-  "m": "Hæld Coffee Liqueur og vodka over isterninger og top med fløde eller sødmælk.",
+  "m": "Fyld et glas med is. Hæld Råstoff Coffee Liqueur og vodka over. Top med fløde eller sødmælk. Rør let.",
   "g": "billeder/white-russian.jpg"
  },
  {
@@ -1258,7 +1258,7 @@
    "1 cl BARMIX Lime Sirup",
    "Lemon sodavand"
   ],
-  "m": "Hæld alle tre sirupper i et glas over is og top op med lemon soda. For mere friskhed, tilsæt lidt frisk limesaft.",
+  "m": "Fyld et glas med is. Hæld alle tre sirupper over. Fyld op med lemon soda. Rør let. For mere friskhed, tilsæt lidt frisk limesaft.",
   "g": "billeder/virgin-astronaut.jpg"
  },
  {
@@ -1293,7 +1293,7 @@
    "Saft fra ½ lime",
    "Sprite"
   ],
-  "m": "Hæld curaçao og frisk lime over isterninger og top op med Sprite.",
+  "m": "Fyld et glas med is. Hæld curaçao og frisk lime over. Fyld op med Sprite. Rør let.",
   "g": "billeder/virgin-polar-bear.jpg"
  },
  {
@@ -1343,7 +1343,7 @@
    "6 cl danskvand",
    "Isterninger"
   ],
-  "m": "Ryst gin, citron og sirup med is, si over i et højt glas med is og top med danskvand.",
+  "m": "Hæld gin, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Top med danskvand.",
   "g": "billeder/tom-collins.jpg"
  },
  {
@@ -1357,7 +1357,7 @@
    "6 cl champagne eller prosecco",
    "Isterninger"
   ],
-  "m": "Ryst gin, citron og sirup med is, si op i et champagneglas og top med bobler.",
+  "m": "Hæld gin, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Si op i et champagneglas. Top langsomt med champagne eller prosecco.",
   "g": "billeder/french-75.jpg"
  },
  {
@@ -1370,7 +1370,7 @@
    "2 cl honningsirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas. Honningsirup er honning rørt op med lige så meget varmt vand.",
+  "m": "Kom gin, citronsaft og honningsirup i en shaker. Ryst hårdt med is. Si op i et koldt glas. Honningsirup er honning rørt op med lige så meget varmt vand.",
   "g": "billeder/bee-s-knees.jpg"
  },
  {
@@ -1384,7 +1384,7 @@
    "6-8 mynteblade",
    "Isterninger"
   ],
-  "m": "Ryst alt med is, og si op i et kølet glas. Pynt med et mynteblad.",
+  "m": "Hæld gin, limesaft og sukkersirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Pynt med et mynteblad.",
   "g": "billeder/southside.jpg"
  },
  {
@@ -1398,7 +1398,7 @@
    "1,5 cl citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet coupeglas.",
+  "m": "Hæld gin, maraschino, crème de violette og citronsaft i en shaker. Ryst hårdt med is. Si op i et coupeglas.",
   "g": "billeder/aviation.jpg"
  },
  {
@@ -1412,7 +1412,7 @@
    "2,25 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst hårdt med is og si op i et kølet coupeglas.",
+  "m": "Hæld gin, grøn Chartreuse, maraschino og limesaft i en shaker. Ryst hårdt med is. Si op i et coupeglas.",
   "g": "billeder/last-word.jpg"
  },
  {
@@ -1426,7 +1426,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is for at få skum, ryst så igen med is og si op i et coupeglas.",
+  "m": "Kom gin, citronsaft, hindbærsirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Si op i et koldt cocktailglas.",
   "g": "billeder/clover-club.jpg"
  },
  {
@@ -1439,7 +1439,7 @@
    "2 cl citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld gin, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/white-lady.jpg"
  },
  {
@@ -1456,7 +1456,7 @@
    "3 dråber appelsinblomstvand",
    "3 cl danskvand"
   ],
-  "m": "Ryst alt undtagen danskvand længe uden is, ryst igen med is, si op i et højt glas og top langsomt med danskvand.",
+  "m": "Kom gin, citronsaft, limesaft, sukkersirup, fløde, æggehvide og appelsinblomstvand i en shaker. Ryst længe uden is, så det skummer. Ryst igen med is. Si op i et højt glas. Top langsomt med danskvand.",
   "g": "billeder/ramos-gin-fizz.jpg"
  },
  {
@@ -1470,7 +1470,7 @@
    "1,5 cl brombærlikør",
    "Knust is"
   ],
-  "m": "Ryst gin, citron og sirup med is, si over knust is og dryp brombærlikøren ovenpå.",
+  "m": "Hæld gin, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et glas med knust is. Si drinken over isen. Dryp brombærlikør ovenpå.",
   "g": "billeder/bramble.jpg"
  },
  {
@@ -1499,7 +1499,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas. Pynt med citronskal.",
+  "m": "Hæld gin, sød vermouth, maraschino og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med citronskal.",
   "g": "billeder/martinez.jpg"
  },
  {
@@ -1512,7 +1512,7 @@
    "Syltede perleløg",
    "Isterninger"
   ],
-  "m": "Rør med is, si op i et kølet glas og pynt med to perleløg.",
+  "m": "Hæld gin og tør vermouth i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med to perleløg.",
   "g": "billeder/gibson.jpg"
  },
  {
@@ -1525,7 +1525,7 @@
    "0,75 cl Lillet Blanc",
    "Isterninger"
   ],
-  "m": "Ryst eller rør med is og si op. Pynt med en tynd citronskal.",
+  "m": "Hæld gin, vodka og Lillet Blanc i en shaker. Ryst hårdt med is. Si op i et koldt glas. Pynt med en tynd citronskal.",
   "g": "billeder/vesper.jpg"
  },
  {
@@ -1538,7 +1538,7 @@
    "0,75 cl Fernet-Branca",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas. Pynt med appelsinskal.",
+  "m": "Hæld gin, sød vermouth og Fernet-Branca i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med appelsinskal.",
   "g": "billeder/hanky-panky.jpg"
  },
  {
@@ -1552,7 +1552,7 @@
    "En god håndfuld basilikum",
    "Isterninger"
   ],
-  "m": "Mos basilikum i shakeren, tilføj resten og is, ryst hårdt og si over is to gange.",
+  "m": "Mos basilikum i en shaker. Tilsæt gin, citronsaft og sukkersirup. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen gennem en fin si, så basilikum bliver tilbage.",
   "g": "billeder/gin-basil-smash.jpg"
  },
  {
@@ -1566,7 +1566,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld gin, grapejuice og limesaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/paloma-med-gin.jpg"
  },
  {
@@ -1584,7 +1584,7 @@
    "1 stænk angostura",
    "Isterninger"
   ],
-  "m": "Ryst alt med is og si op i et højt glas med is. Pynt med ananas og kirsebær.",
+  "m": "Hæld gin, kirsebærlikør, Cointreau, Bénédictine, ananasjuice, limesaft, grenadine og angostura i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Pynt med ananas og kirsebær.",
   "g": "billeder/singapore-sling.jpg"
  },
  {
@@ -1597,7 +1597,7 @@
    "Jordbær",
    "Isterninger"
   ],
-  "m": "Fyld et ballonglas med is, hæld gin over, top med tonic og pynt med skåret jordbær.",
+  "m": "Fyld et lavt glas med is, hæld gin over, top med tonic og pynt med skåret jordbær.",
   "g": "billeder/pink-gin-tonic.jpg"
  },
  {
@@ -1611,7 +1611,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is, top med danskvand og rør.",
+  "m": "Fyld et højt glas med is. Hæld gin, hyldeblomstsaft og citronsaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/elderflower-collins.jpg"
  },
  {
@@ -1624,7 +1624,7 @@
    "10 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør. Pynt med lime.",
+  "m": "Fyld et højt glas med is. Hæld gin og limesaft over. Fyld op med danskvand. Rør let. Pynt med lime.",
   "g": "billeder/gin-rickey.jpg"
  },
  {
@@ -1638,7 +1638,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over i et glas med is.",
+  "m": "Kom gin, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/gin-sour.jpg"
  },
  {
@@ -1652,7 +1652,7 @@
    "1 tsk appelsinmarmelade",
    "Isterninger"
   ],
-  "m": "Rør marmeladen ud i ginen, ryst med resten og is, og si op.",
+  "m": "Rør appelsinmarmelade ud i gin i en shaker. Tilsæt triple sec og citronsaft. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/breakfast-martini.jpg"
  },
  {
@@ -1666,7 +1666,7 @@
    "1 stænk orange bitter",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas.",
+  "m": "Hæld gin, sød vermouth, grøn Chartreuse og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/bijou.jpg"
  },
  {
@@ -1680,7 +1680,7 @@
    "1 stænk absint",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld gin, appelsinjuice, grenadine og absint i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/monkey-gland.jpg"
  },
  {
@@ -1696,7 +1696,7 @@
    "Salt og peber",
    "Isterninger"
   ],
-  "m": "Rør alt med is i et højt glas. Pynt med selleri.",
+  "m": "Fyld et højt glas med is. Hæld gin, tomatjuice og citronsaft over. Tilsæt Worcestershire sauce og tabasco. Rør, til glasset er koldt. Smag til med salt og peber. Pynt med selleri.",
   "g": "billeder/red-snapper.jpg"
  },
  {
@@ -1710,7 +1710,7 @@
    "2 cl citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld gin, campari, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/jasmine.jpg"
  },
  {
@@ -1723,7 +1723,7 @@
    "10 cl ginger beer",
    "Isterninger"
   ],
-  "m": "Byg i et krus med is og rør. Pynt med lime.",
+  "m": "Fyld et højt glas med is. Hæld gin og limesaft over. Fyld op med ginger beer. Rør let. Pynt med lime.",
   "g": "billeder/gin-mule.jpg"
  },
  {
@@ -1738,7 +1738,7 @@
    "6 cl danskvand",
    "Isterninger"
   ],
-  "m": "Mos agurk med sirup, tilføj gin, lime og is, ryst og si over is. Top med danskvand.",
+  "m": "Mos agurk med sukkersirup i en shaker. Tilsæt gin og limesaft. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Top med danskvand.",
   "g": "billeder/agurk-og-gin.jpg"
  },
  {
@@ -1752,7 +1752,7 @@
    "3 cl kold Earl Grey-te",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld gin, citronsaft, sukkersirup og Earl Grey-te i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/earl-grey-martini.jpg"
  },
  {
@@ -1766,7 +1766,7 @@
    "3 cl tranebærjuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet martiniglas. Pynt med appelsinskal.",
+  "m": "Hæld citronvodka, Cointreau, limesaft og tranebærjuice i en shaker. Ryst hårdt med is. Si op i et martiniglas. Pynt med appelsinskal.",
   "g": "billeder/cosmopolitan.jpg"
  },
  {
@@ -1782,7 +1782,7 @@
    "Salt og peber",
    "Isterninger"
   ],
-  "m": "Rør alt med is i et højt glas. Pynt med selleri og citron.",
+  "m": "Fyld et højt glas med is. Hæld vodka, tomatjuice og citronsaft over. Tilsæt Worcestershire sauce og tabasco. Rør, til glasset er koldt. Smag til med salt og peber. Pynt med selleri og citron.",
   "g": "billeder/bloody-mary.jpg"
  },
  {
@@ -1794,7 +1794,7 @@
    "10 cl appelsinjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka over. Fyld op med appelsinjuice. Rør let.",
   "g": "billeder/screwdriver.jpg"
  },
  {
@@ -1806,7 +1806,7 @@
    "2 cl kaffelikør",
    "Isterninger"
   ],
-  "m": "Byg over is i et lavt glas og rør.",
+  "m": "Fyld et lavt glas med is. Hæld vodka og kaffelikør over. Rør let.",
   "g": "billeder/black-russian.jpg"
  },
  {
@@ -1820,7 +1820,7 @@
    "4 cl tranebærjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka, ferskenlikør og appelsinjuice over. Fyld op med tranebærjuice. Rør let.",
   "g": "billeder/sex-on-the-beach.jpg"
  },
  {
@@ -1833,7 +1833,7 @@
    "Oliven",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas. Pynt med oliven eller citronskal.",
+  "m": "Hæld vodka og tør vermouth i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med oliven eller citronskal.",
   "g": "billeder/vodka-martini.jpg"
  },
  {
@@ -1861,7 +1861,7 @@
    "4 cl grapejuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka og tranebærjuice over. Fyld op med grapejuice. Rør let.",
   "g": "billeder/sea-breeze.jpg"
  },
  {
@@ -1874,7 +1874,7 @@
    "Limebåd",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og pynt med lime.",
+  "m": "Fyld et højt glas med is. Hæld vodka over. Fyld op med tranebærjuice. Rør let. Pynt med lime.",
   "g": "billeder/cape-codder.jpg"
  },
  {
@@ -1887,7 +1887,7 @@
    "3 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op, som drink eller fordelt på shotglas.",
+  "m": "Hæld vodka, triple sec og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas, eller fordel den på shotglas.",
   "g": "billeder/kamikaze.jpg"
  },
  {
@@ -1900,7 +1900,7 @@
    "1,5 cl Galliano",
    "Isterninger"
   ],
-  "m": "Byg vodka og juice over is, og dryp Galliano ovenpå.",
+  "m": "Fyld et glas med is. Hæld vodka og appelsinjuice over. Rør let. Dryp Galliano ovenpå.",
   "g": "billeder/harvey-wallbanger.jpg"
  },
  {
@@ -1913,7 +1913,7 @@
    "Limebåd",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og pynt med lime.",
+  "m": "Fyld et lavt glas med is. Hæld vodka over. Fyld op med tonic. Rør let. Pynt med lime.",
   "g": "billeder/vodka-tonic.jpg"
  },
  {
@@ -1926,7 +1926,7 @@
    "6 cl ananasjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka og tranebærjuice over. Fyld op med ananasjuice. Rør let.",
   "g": "billeder/bay-breeze.jpg"
  },
  {
@@ -1939,7 +1939,7 @@
    "Saltkant",
    "Isterninger"
   ],
-  "m": "Lav saltkant, fyld med is og byg i glasset.",
+  "m": "Giv et glas en saltkant. Fyld glasset med is. Hæld vodka over. Fyld op med grapejuice. Rør let.",
   "g": "billeder/salty-dog.jpg"
  },
  {
@@ -1952,7 +1952,7 @@
    "8 cl tranebærjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka og ferskenlikør over. Fyld op med tranebærjuice. Rør let.",
   "g": "billeder/woo-woo.jpg"
  },
  {
@@ -1965,7 +1965,7 @@
    "4,5 cl ananasjuice",
    "Isterninger"
   ],
-  "m": "Ryst hårdt med is, så ananassen skummer, og si op i et kølet glas.",
+  "m": "Hæld vodka, hindbærlikør og ananasjuice i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/french-martini.jpg"
  },
  {
@@ -1978,7 +1978,7 @@
    "2 tsk rørsukker",
    "Knust is"
   ],
-  "m": "Mos lime og sukker i glasset, fyld med knust is, hæld vodka over og rør.",
+  "m": "Mos lime og rørsukker i et glas. Fyld glasset med knust is. Hæld vodka over. Rør rundt.",
   "g": "billeder/caipiroska.jpg"
  },
  {
@@ -1991,7 +1991,7 @@
    "10 cl tonic",
    "Isterninger"
   ],
-  "m": "Hæld tonic og vodka over is, og hæld espressoen langsomt ovenpå.",
+  "m": "Fyld et højt glas med is. Hæld vodka og tonic over. Hæld espresso langsomt ovenpå.",
   "g": "billeder/espresso-tonic-med-vodka.jpg"
  },
  {
@@ -2005,7 +2005,7 @@
    "3 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op over is. Kan også blendes med vaniljeis.",
+  "m": "Hæld vodka, kaffelikør, Baileys og fløde i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Kan også blendes med vaniljeis.",
   "g": "billeder/mudslide.jpg"
  },
  {
@@ -2044,7 +2044,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over i et glas med is.",
+  "m": "Kom vodka, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/vodka-sour.jpg"
  },
  {
@@ -2059,7 +2059,7 @@
    "Mynteblade",
    "Isterninger"
   ],
-  "m": "Byg i et vinglas med is og rør forsigtigt.",
+  "m": "Fyld et højt glas med is. Hæld vodka og hyldeblomstsaft over. Hæld prosecco i. Top med danskvand. Rør forsigtigt. Pynt med mynteblade.",
   "g": "billeder/hugo-vodka-spritz.jpg"
  },
  {
@@ -2074,7 +2074,7 @@
    "Mynteblade",
    "Isterninger"
   ],
-  "m": "Ryst med is og si over is i et højt glas.",
+  "m": "Hæld vodka, vandmelonjuice, limesaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Pynt med mynteblade.",
   "g": "billeder/watermelon-vodka-cooler.jpg"
  },
  {
@@ -2088,7 +2088,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka, kirsebærlikør og citronsaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/kirsebaerfizz.jpg"
  },
  {
@@ -2103,7 +2103,7 @@
    "10 cl ginger beer",
    "Isterninger"
   ],
-  "m": "Mos agurk og mynte i et krus, tilføj vodka, lime og is og top med ginger beer.",
+  "m": "Mos agurk og mynteblade i et højt glas. Fyld glasset med is. Hæld vodka og limesaft over. Fyld op med ginger beer. Rør let.",
   "g": "billeder/groen-mule.jpg"
  },
  {
@@ -2117,7 +2117,7 @@
    "6 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld vodka, ananasjuice og limesaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/ananas-vodka-fizz.jpg"
  },
  {
@@ -2143,7 +2143,7 @@
    "Limebåd",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is og ginger beer, og hæld rommen langsomt ovenpå.",
+  "m": "Fyld et lavt glas med is. Hæld ginger beer over. Hæld mørk rom langsomt ovenpå. Pynt med en limebåd.",
   "g": "billeder/dark-n-stormy.jpg"
  },
  {
@@ -2158,7 +2158,7 @@
    "2,5 cl limesaft",
    "Knust is"
   ],
-  "m": "Ryst med is og hæld over knust is. Pynt med mynte og lime.",
+  "m": "Hæld lys rom, mørk rom, triple sec, orgeat og limesaft i en shaker. Ryst hårdt med is. Fyld et glas med knust is. Si drinken over isen. Pynt med mynte og lime.",
   "g": "billeder/mai-tai.jpg"
  },
  {
@@ -2175,7 +2175,7 @@
    "1 stænk angostura",
    "Knust is"
   ],
-  "m": "Ryst med is og hæld over knust is i et højt glas.",
+  "m": "Hæld lys rom, mørk rom, overproof rom, limesaft, grenadine, ananasjuice og angostura i en shaker. Ryst hårdt med is. Fyld et højt glas med knust is. Si drinken over isen.",
   "g": "billeder/zombie.jpg"
  },
  {
@@ -2191,7 +2191,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og si over is i et højt glas.",
+  "m": "Hæld lys rom, mørk rom, passionsfrugtjuice, appelsinjuice, limesaft og grenadine i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen.",
   "g": "billeder/hurricane.jpg"
  },
  {
@@ -2207,7 +2207,7 @@
    "1 stænk angostura",
    "Isterninger"
   ],
-  "m": "Ryst med is og si over is i et højt glas.",
+  "m": "Hæld mørk rom, appelsinjuice, ananasjuice, limesaft, grenadine og angostura i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen.",
   "g": "billeder/planter-s-punch.jpg"
  },
  {
@@ -2222,7 +2222,7 @@
    "Revet muskatnød",
    "Isterninger"
   ],
-  "m": "Ryst med is, hæld over is og riv muskat ovenpå.",
+  "m": "Hæld mørk rom, ananasjuice, appelsinjuice og kokosfløde i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Riv muskatnød ovenpå.",
   "g": "billeder/painkiller.jpg"
  },
  {
@@ -2237,7 +2237,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og hæld over is. Gang op til en bowle.",
+  "m": "Hæld rom, ananasjuice, appelsinjuice, limesaft og grenadine i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Gang op til en bowle.",
   "g": "billeder/rum-punch.jpg"
  },
  {
@@ -2253,7 +2253,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og hæld over is.",
+  "m": "Hæld lys rom, mørk rom, bananlikør, brombærlikør, ananasjuice og grenadine i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/rum-runner.jpg"
  },
  {
@@ -2267,7 +2267,7 @@
    "0,5 cl grenadine",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas.",
+  "m": "Hæld hvid rom, tør vermouth, triple sec og grenadine i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/el-presidente.jpg"
  },
  {
@@ -2281,7 +2281,7 @@
    "1,5 cl grapejuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld hvid rom, maraschino, limesaft og grapejuice i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/hemingway-daiquiri.jpg"
  },
  {
@@ -2296,7 +2296,7 @@
    "1,5 cl sukkersirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og hæld over is i et lavt glas.",
+  "m": "Hæld mørk rom, campari, ananasjuice, limesaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/jungle-bird.jpg"
  },
  {
@@ -2309,7 +2309,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld hvid rom, limesaft og grenadine i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/bacardi-cocktail.jpg"
  },
  {
@@ -2337,7 +2337,7 @@
    "0,5 cl maraschino",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld hvid rom, ananasjuice, grenadine og maraschino i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/mary-pickford.jpg"
  },
  {
@@ -2353,7 +2353,7 @@
    "3 cl danskvand",
    "Knust is"
   ],
-  "m": "Ryst alt undtagen danskvand med is, hæld over knust is og top med danskvand.",
+  "m": "Kom lys rom, mørk rom, limesaft, grapejuice og honningsirup i en shaker. Ryst hårdt med is. Fyld et glas med knust is. Si drinken over isen. Top med danskvand.",
   "g": "billeder/navy-grog.jpg"
  },
  {
@@ -2368,7 +2368,7 @@
    "6 cl danskvand",
    "Knust is"
   ],
-  "m": "Mos mynte, lime og sukker, fyld med knust is, tilføj rom og top med danskvand.",
+  "m": "Mos mynteblade, limesaft og rørsukker let i et glas. Fyld glasset med knust is. Hæld kokosrom over. Top med danskvand. Rør let.",
   "g": "billeder/kokos-mojito.jpg"
  },
  {
@@ -2424,7 +2424,7 @@
    "1 moden banan",
    "Knust is"
   ],
-  "m": "Skær bananen i skiver. Kom den i en blender med rom, limesaft, sukkersirup og knust is. Blend til en glat masse. Hæld op i et koldt glas.",
+  "m": "Skær bananen i skiver. Kom den i en blender med rom, limesaft, sukkersirup og knust is. Blend til en glat masse. Hæld op i et koldt cocktailglas.",
   "g": "billeder/banana-daiquiri.jpg"
  },
  {
@@ -2437,7 +2437,7 @@
    "Limebåd",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og pynt med lime.",
+  "m": "Fyld et lavt glas med is. Hæld krydret rom over. Fyld op med ginger ale. Rør let. Pynt med lime.",
   "g": "billeder/rom-ginger.jpg"
  },
  {
@@ -2451,7 +2451,7 @@
    "1 dl mango i tern",
    "Knust is"
   ],
-  "m": "Kom mango, rom, limesaft og sukkersirup i en blender. Tilsæt knust is. Blend til en glat masse. Hæld op i et koldt glas.",
+  "m": "Kom mango, rom, limesaft og sukkersirup i en blender. Tilsæt knust is. Blend til en glat masse. Hæld op i et højt glas.",
   "g": "billeder/mango-daiquiri.jpg"
  },
  {
@@ -2465,7 +2465,7 @@
    "3 cl kokosfløde",
    "Knust is"
   ],
-  "m": "Blend eller ryst med is og hæld over knust is.",
+  "m": "Hæld hvid rom, blue curaçao, ananasjuice og kokosfløde i en shaker. Ryst hårdt med is. Fyld et glas med knust is. Si drinken over isen.",
   "g": "billeder/blue-hawaiian.jpg"
  },
  {
@@ -2480,7 +2480,7 @@
    "6 cl danskvand",
    "Isterninger"
   ],
-  "m": "Ryst rom, passionsfrugt, lime og sirup med is, si over is og top med danskvand.",
+  "m": "Kom hvid rom, passionsfrugt, limesaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Top med danskvand.",
   "g": "billeder/passion-rum-fizz.jpg"
  },
  {
@@ -2493,7 +2493,7 @@
    "1,5 cl agavesirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og si over is i et lavt glas.",
+  "m": "Hæld tequila, limesaft og agavesirup i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/tommy-s-margarita.jpg"
  },
  {
@@ -2507,7 +2507,7 @@
    "Saltkant",
    "Isterninger"
   ],
-  "m": "Lav evt. saltkant. Byg i et højt glas med is og rør.",
+  "m": "Giv evt. et højt glas en saltkant. Fyld glasset med is. Hæld tequila og limesaft over. Fyld op med grapesodavand. Rør let.",
   "g": "billeder/paloma.jpg"
  },
  {
@@ -2535,7 +2535,7 @@
    "5 jordbær",
    "Isterninger"
   ],
-  "m": "Mos jordbærrene, ryst med resten og is, og si op.",
+  "m": "Mos jordbær i en shaker. Tilsæt tequila, triple sec og limesaft. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/strawberry-margarita.jpg"
  },
  {
@@ -2549,7 +2549,7 @@
    "4 cl mangojuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op over is.",
+  "m": "Hæld tequila, triple sec, limesaft og mangojuice i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/mango-margarita.jpg"
  },
  {
@@ -2564,7 +2564,7 @@
    "2 skiver chili",
    "Isterninger"
   ],
-  "m": "Mos chilien let, ryst med resten og is, og si op.",
+  "m": "Mos chili let i en shaker. Tilsæt tequila, triple sec, limesaft og agavesirup. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/spicy-margarita.jpg"
  },
  {
@@ -2578,7 +2578,7 @@
    "10 cl ginger beer",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld tequila, crème de cassis og limesaft over. Fyld op med ginger beer. Rør let.",
   "g": "billeder/el-diablo.jpg"
  },
  {
@@ -2592,7 +2592,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over is.",
+  "m": "Kom tequila, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/tequila-sour.jpg"
  },
  {
@@ -2605,7 +2605,7 @@
    "12 cl ginger beer",
    "Isterninger"
   ],
-  "m": "Byg i et krus med is og pynt med lime.",
+  "m": "Fyld et højt glas med is. Hæld tequila og limesaft over. Fyld op med ginger beer. Rør let. Pynt med lime.",
   "g": "billeder/mexican-mule.jpg"
  },
  {
@@ -2632,7 +2632,7 @@
    "Saltkant",
    "Isterninger"
   ],
-  "m": "Lav saltkant, fyld med is, hæld tequila og lime i og top med cola.",
+  "m": "Giv et højt glas en saltkant. Fyld glasset med is. Hæld tequila og limesaft over. Fyld op med cola. Rør let.",
   "g": "billeder/batanga.jpg"
  },
  {
@@ -2645,7 +2645,7 @@
    "1,5 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld tequila, ananasjuice og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/matador.jpg"
  },
  {
@@ -2657,7 +2657,7 @@
    "3 cl kaffelikør",
    "Isterninger"
   ],
-  "m": "Byg over is i et lavt glas og rør.",
+  "m": "Fyld et lavt glas med is. Hæld tequila og kaffelikør over. Rør let.",
   "g": "billeder/brave-bull.jpg"
  },
  {
@@ -2672,7 +2672,7 @@
    "Appelsinskal",
    "Isterninger"
   ],
-  "m": "Rør med is og si over en stor isterning. Pynt med appelsinskal.",
+  "m": "Hæld tequila, mezcal, agavesirup og angostura i et røreglas. Rør med is, til glasset er koldt. Læg en stor isterning i et lavt glas. Si drinken over isen. Pynt med appelsinskal.",
   "g": "billeder/oaxaca-old-fashioned.jpg"
  },
  {
@@ -2686,7 +2686,7 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Rør med is og si over en stor isterning.",
+  "m": "Hæld mezcal, campari og sød vermouth i et røreglas. Rør med is, til glasset er koldt. Læg en stor isterning i et lavt glas. Si drinken over isen. Pynt med en appelsinskive.",
   "g": "billeder/mezcal-negroni.jpg"
  },
  {
@@ -2700,7 +2700,7 @@
    "6 cl vandmelonjuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op over is.",
+  "m": "Hæld tequila, triple sec, limesaft og vandmelonjuice i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/vandmelon-margarita.jpg"
  },
  {
@@ -2714,7 +2714,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld tequila, limesaft og sukkersirup over. Fyld op med danskvand. Rør let.",
   "g": "billeder/tequila-fizz.jpg"
  },
  {
@@ -2744,7 +2744,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over is. Et par dråber Angostura på skummet.",
+  "m": "Kom bourbon, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et glas med is. Si drinken over isen. Et par dråber Angostura på skummet.",
   "g": "billeder/whiskey-sour.jpg"
  },
  {
@@ -2758,7 +2758,7 @@
    "Cocktailbær",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas. Pynt med et kirsebær.",
+  "m": "Hæld rugwhisky, sød vermouth og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med et kirsebær.",
   "g": "billeder/manhattan.jpg"
  },
  {
@@ -2771,7 +2771,7 @@
    "3 cl sød vermouth",
    "Isterninger"
   ],
-  "m": "Rør med is og si over is. Pynt med appelsinskal.",
+  "m": "Hæld bourbon, campari og sød vermouth i et røreglas. Rør med is, til glasset er koldt. Fyld et glas med is. Si drinken over isen. Pynt med appelsinskal.",
   "g": "billeder/boulevardier.jpg"
  },
  {
@@ -2784,7 +2784,7 @@
    "8 mynteblade",
    "Knust is"
   ],
-  "m": "Mos mynten let med sirup, fyld med knust is, hæld bourbon over og rør, til glasset dugger.",
+  "m": "Mos mynteblade let med sukkersirup i et glas. Fyld glasset med knust is. Hæld bourbon over. Rør, til glasset dugger.",
   "g": "billeder/mint-julep.jpg"
  },
  {
@@ -2797,7 +2797,7 @@
    "10 cl varm kaffe",
    "3 cl let pisket fløde"
   ],
-  "m": "Rør sukker ud i kaffe og whiskey i et varmt glas, og lad fløden flyde ovenpå.",
+  "m": "Hæld varm kaffe og whiskey i et varmt glas. Tilsæt brun farin. Rør, til sukkeret er opløst. Flyd fløden ovenpå hen over bagsiden af en ske.",
   "g": "billeder/irish-coffee.jpg"
  },
  {
@@ -2811,7 +2811,7 @@
    "0,5 cl røget islay whisky",
    "Isterninger"
   ],
-  "m": "Ryst alt undtagen islay med is, si over is og dryp islay ovenpå.",
+  "m": "Kom blended whisky, citronsaft og honning-ingefærsirup i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Dryp islay whisky ovenpå.",
   "g": "billeder/penicillin.jpg"
  },
  {
@@ -2824,7 +2824,7 @@
    "1 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas.",
+  "m": "Hæld skotsk whisky, sød vermouth og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/rob-roy.jpg"
  },
  {
@@ -2889,7 +2889,7 @@
    "2 cl honningsirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og si over is.",
+  "m": "Kom bourbon, citronsaft og honningsirup i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/gold-rush.jpg"
  },
  {
@@ -2903,7 +2903,7 @@
    "2,25 cl citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld bourbon, Aperol, Amaro Nonino og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/paper-plane.jpg"
  },
  {
@@ -2917,7 +2917,7 @@
    "6 mynteblade",
    "Knust is"
   ],
-  "m": "Mos citron og mynte med sirup, tilføj bourbon og is, ryst og si over knust is.",
+  "m": "Mos citron og mynteblade med sukkersirup i en shaker. Tilsæt bourbon. Ryst hårdt med is. Fyld et lavt glas med knust is. Si drinken over isen.",
   "g": "billeder/whiskey-smash.jpg"
  },
  {
@@ -2931,7 +2931,7 @@
    "2,25 cl appelsinjuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld skotsk whisky, kirsebærlikør, sød vermouth og appelsinjuice i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/blood-and-sand.jpg"
  },
  {
@@ -2944,7 +2944,7 @@
    "Citronskive",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et lavt glas med is. Hæld whiskey over. Fyld op med cola. Rør let. Pynt med en citronskive.",
   "g": "billeder/jack-cola.jpg"
  },
  {
@@ -2957,7 +2957,7 @@
    "Limebåd",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld whisky over. Fyld op med ginger ale. Rør let. Pynt med en limebåd.",
   "g": "billeder/whisky-ginger.jpg"
  },
  {
@@ -2971,7 +2971,7 @@
    "1,5 cl rødvin",
    "Isterninger"
   ],
-  "m": "Ryst bourbon, citron og sirup med is, si over is og hæld rødvinen forsigtigt over en ske, så den ligger øverst.",
+  "m": "Hæld bourbon, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Flyd rødvin ovenpå hen over bagsiden af en ske.",
   "g": "billeder/new-york-sour.jpg"
  },
  {
@@ -2985,7 +2985,7 @@
    "10 cl kogende vand",
    "Kanelstang"
   ],
-  "m": "Rør honning ud i vandet i et krus, tilføj whisky og citron og pynt med kanel.",
+  "m": "Hæld kogende vand i et krus. Tilsæt honning, og rør, til den er opløst. Tilsæt whisky og citronsaft. Pynt med en kanelstang.",
   "g": "billeder/hot-toddy.jpg"
  },
  {
@@ -2998,7 +2998,7 @@
    "1,5 cl honningsirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Kom bourbon, grapejuice og honningsirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/brown-derby.jpg"
  },
  {
@@ -3012,7 +3012,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld rugwhisky, citronsaft, appelsinjuice og grenadine i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/ward-eight.jpg"
  },
  {
@@ -3027,7 +3027,7 @@
    "Mynteblade",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld bourbon, citronsaft og sukkersirup over. Fyld op med danskvand. Rør let. Pynt med mynteblade.",
   "g": "billeder/bourbon-lemonade.jpg"
  },
  {
@@ -3041,7 +3041,7 @@
    "Kanelstang",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og pynt med kanel.",
+  "m": "Fyld et højt glas med is. Hæld whisky og æblejuice over. Fyld op med danskvand. Rør let. Pynt med kanel.",
   "g": "billeder/aeble-whisky-highball.jpg"
  },
  {
@@ -3055,7 +3055,7 @@
    "Sukkerkant",
    "Isterninger"
   ],
-  "m": "Lav sukkerkant. Ryst resten med is og si op.",
+  "m": "Giv et koldt glas en sukkerkant. Hæld cognac, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i glasset.",
   "g": "billeder/sidecar.jpg"
  },
  {
@@ -3069,7 +3069,7 @@
    "Revet muskatnød",
    "Isterninger"
   ],
-  "m": "Ryst med is, si op og riv muskat ovenpå.",
+  "m": "Hæld cognac, mørk kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt glas. Riv muskatnød ovenpå.",
   "g": "billeder/brandy-alexander.jpg"
  },
  {
@@ -3084,7 +3084,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si over is.",
+  "m": "Hæld rugwhisky, cognac, sød vermouth, Bénédictine og angostura i et røreglas. Rør med is, til glasset er koldt. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/vieux-carre.jpg"
  },
  {
@@ -3098,7 +3098,7 @@
    "2 cl citronsaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld cognac, hvid rom, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/between-the-sheets.jpg"
  },
  {
@@ -3110,7 +3110,7 @@
    "2 cl hvid crème de menthe",
    "Isterninger"
   ],
-  "m": "Ryst eller rør med is og si op.",
+  "m": "Hæld cognac og hvid crème de menthe i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/stinger.jpg"
  },
  {
@@ -3136,7 +3136,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over is.",
+  "m": "Kom cognac, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/brandy-sour.jpg"
  },
  {
@@ -3149,7 +3149,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op.",
+  "m": "Hæld cognac, orgeat og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/japanese-cocktail.jpg"
  },
  {
@@ -3163,7 +3163,7 @@
    "1 cl sukkersirup",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld cognac, grøn Chartreuse, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/champs-elysees.jpg"
  },
  {
@@ -3205,7 +3205,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op i et kølet glas.",
+  "m": "Hæld cognac, sød vermouth, sukkersirup og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/metropolitan.jpg"
  },
  {
@@ -3219,7 +3219,7 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Byg i et vinglas med is og rør forsigtigt.",
+  "m": "Fyld et vinglas med is. Hæld campari over. Hæld prosecco i. Top med danskvand. Rør forsigtigt. Pynt med en appelsinskive.",
   "g": "billeder/campari-spritz.jpg"
  },
  {
@@ -3248,7 +3248,7 @@
    "Citronskive",
    "Isterninger"
   ],
-  "m": "Byg i et vinglas med is og rør forsigtigt.",
+  "m": "Fyld et højt glas med is. Hæld limoncello over. Hæld prosecco i. Top med danskvand. Rør forsigtigt. Pynt med en citronskive.",
   "g": "billeder/limoncello-spritz.jpg"
  },
  {
@@ -3261,7 +3261,7 @@
    "Agurk og jordbær",
    "Isterninger"
   ],
-  "m": "Byg i et vinglas med is og pynt med agurk eller jordbær.",
+  "m": "Fyld et højt glas med is. Hæld Lillet Blanc over. Fyld op med tonic. Rør let. Pynt med agurk eller jordbær.",
   "g": "billeder/lillet-tonic.jpg"
  },
  {
@@ -3272,7 +3272,7 @@
    "1,5 cl crème de cassis",
    "12 cl hvidvin"
   ],
-  "m": "Hæld cassis i et vinglas og top med kold hvidvin.",
+  "m": "Hæld crème de cassis i et vinglas. Fyld op med kold hvidvin.",
   "g": "billeder/kir.jpg"
  },
  {
@@ -3283,7 +3283,7 @@
    "5 cl ferskenpuré",
    "10 cl prosecco"
   ],
-  "m": "Hæld ferskenpuré i et champagneglas og top langsomt med prosecco.",
+  "m": "Hæld ferskenpuré i et champagneglas. Top langsomt med prosecco. Rør forsigtigt.",
   "g": "billeder/bellini.jpg"
  },
  {
@@ -3294,7 +3294,7 @@
    "5 cl jordbærpuré",
    "10 cl prosecco"
   ],
-  "m": "Hæld jordbærpuré i et champagneglas og top langsomt med prosecco.",
+  "m": "Hæld jordbærpuré i et vinglas. Top langsomt med prosecco. Rør forsigtigt.",
   "g": "billeder/rossini.jpg"
  },
  {
@@ -3305,7 +3305,7 @@
    "7 cl appelsinjuice",
    "7 cl prosecco"
   ],
-  "m": "Hæld juice i et champagneglas og top med prosecco.",
+  "m": "Hæld appelsinjuice i et champagneglas. Top langsomt med prosecco.",
   "g": "billeder/mimosa.jpg"
  },
  {
@@ -3319,7 +3319,7 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Byg i et glas med is og rør.",
+  "m": "Fyld et glas med is. Hæld campari og sød vermouth over. Fyld op med danskvand. Rør let. Pynt med en appelsinskive.",
   "g": "billeder/americano.jpg"
  },
  {
@@ -3333,7 +3333,7 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Byg Campari og vermouth over is, og top med prosecco.",
+  "m": "Fyld et glas med is. Hæld campari og sød vermouth over. Fyld op med prosecco. Rør let. Pynt med en appelsinskive.",
   "g": "billeder/negroni-sbagliato.jpg"
  },
  {
@@ -3347,7 +3347,7 @@
    "Citronskive",
    "Isterninger"
   ],
-  "m": "Fyld et vinglas med is. Hæld hyldeblomstlikør og prosecco over. Top med danskvand. Rør let. Pynt med en citronskive.",
+  "m": "Fyld et højt glas med is. Hæld hyldeblomstlikør og prosecco over. Top med danskvand. Rør let. Pynt med en citronskive.",
   "g": "billeder/st-germain-spritz.jpg"
  },
  {
@@ -3406,7 +3406,7 @@
    "Jordbær",
    "Isterninger"
   ],
-  "m": "Fyld et vinglas med is. Hæld rosévin og hyldeblomstsaft over. Top med danskvand. Rør let. Pynt med jordbær.",
+  "m": "Fyld et højt glas med is. Hæld rosévin og hyldeblomstsaft over. Top med danskvand. Rør let. Pynt med jordbær.",
   "g": "billeder/rose-spritz.jpg"
  },
  {
@@ -3432,7 +3432,7 @@
    "3 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et vinglas med is og rør forsigtigt.",
+  "m": "Fyld et højt glas med is. Hæld rabarberlikør over. Hæld prosecco i. Top med danskvand. Rør forsigtigt.",
   "g": "billeder/rabarberspritz.jpg"
  },
  {
@@ -3462,7 +3462,7 @@
    "6 cl danskvand",
    "Isterninger"
   ],
-  "m": "Ryst likør, citron og sirup med is, si over is og top med danskvand.",
+  "m": "Hæld melonlikør, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Top med danskvand.",
   "g": "billeder/midori-sour.jpg"
  },
  {
@@ -3475,7 +3475,7 @@
    "3 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld grøn crème de menthe, hvid kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/grasshopper.jpg"
  },
  {
@@ -3487,7 +3487,7 @@
    "12 cl appelsinjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld ferskenlikør over. Fyld op med appelsinjuice. Rør let.",
   "g": "billeder/fuzzy-navel.jpg"
  },
  {
@@ -3499,7 +3499,7 @@
    "12 cl ananasjuice",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld kokoslikør over. Fyld op med ananasjuice. Rør let.",
   "g": "billeder/malibu-ananas.jpg"
  },
  {
@@ -3521,7 +3521,7 @@
    "4 cl Jägermeister",
    "10 cl energidrik"
   ],
-  "m": "Hæld energidrik i et glas og slip shotglasset med Jägermeister ned i.",
+  "m": "Hæld energidrik i et glas. Hæld Jägermeister i et shotglas. Slip shotglasset ned i glasset.",
   "g": "billeder/jagerbomb.jpg"
  },
  {
@@ -3571,7 +3571,7 @@
    "3 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld crème de noyaux, hvid kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/pink-squirrel.jpg"
  },
  {
@@ -3584,7 +3584,7 @@
    "3 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld Galliano, hvid kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/golden-cadillac.jpg"
  },
  {
@@ -3621,7 +3621,7 @@
    "2 cl hindbærlikør",
    "12 cl prosecco"
   ],
-  "m": "Hæld likøren i et champagneglas og top med prosecco.",
+  "m": "Hæld hindbærlikør i et cocktailglas. Top langsomt med prosecco. Rør forsigtigt.",
   "g": "billeder/chambord-royale.jpg"
  },
  {
@@ -3633,7 +3633,7 @@
    "8 cl koldt vand",
    "Isterninger"
   ],
-  "m": "Hæld ouzo i et glas, tilføj vand og is.",
+  "m": "Hæld ouzo i et glas. Tilsæt koldt vand. Kom isterninger i til sidst.",
   "g": "billeder/ouzo-og-vand.jpg"
  },
  {
@@ -3658,7 +3658,7 @@
    "12 cl mælk",
    "Isterninger"
   ],
-  "m": "Byg over is og rør.",
+  "m": "Fyld et højt glas med is. Hæld kaffelikør over. Fyld op med mælk. Rør let.",
   "g": "billeder/kahlua-med-maelk.jpg"
  },
  {
@@ -3669,7 +3669,7 @@
    "3 cl sambuca",
    "3 kaffebønner"
   ],
-  "m": "Hæld sambuca i et lille glas og læg tre kaffebønner i.",
+  "m": "Hæld sambuca i et lille glas. Læg tre kaffebønner i.",
   "g": "billeder/sambuca-con-la-mosca.jpg"
  },
  {
@@ -3734,7 +3734,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst først uden is, så med is, og si over is.",
+  "m": "Kom Aperol, citronsaft, sukkersirup og æggehvide i en shaker. Ryst hårdt uden is, så det skummer. Ryst igen med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/aperol-sour.jpg"
  },
  {
@@ -3769,7 +3769,7 @@
    "2 cl tequila",
    "2 cl lemon sodavand"
   ],
-  "m": "Hæld i et shotglas med låg eller hånd over, slå glasset ned i bordet og drik med det samme.",
+  "m": "Hæld tequila i et shotglas. Fyld op med lemon sodavand. Læg hånden over glasset, og slå det let ned i bordet. Drik med det samme.",
   "g": "billeder/tequila-slammer.jpg"
  },
  {
@@ -3806,7 +3806,7 @@
    "1,5 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i shotglas.",
+  "m": "Hæld vodka, triple sec og limesaft i en shaker. Ryst hårdt med is. Si op i et shotglas.",
   "g": "billeder/kamikaze-shot.jpg"
  },
  {
@@ -3839,7 +3839,7 @@
    "3 cl Fisk",
    "Citronbåd"
   ],
-  "m": "Drik og bid i citron.",
+  "m": "Hæld Fisk i et shotglas. Drik den. Bid i citronbåden lige efter.",
   "g": "billeder/fisk-med-citron.jpg"
  },
  {
@@ -3853,7 +3853,7 @@
    "1 cl lemon sodavand",
    "Isterninger"
   ],
-  "m": "Ryst whiskey, fersken og sour mix med is, si op og top med sodavand.",
+  "m": "Hæld whiskey, ferskenlikør og sour mix i en shaker. Ryst hårdt med is. Si op i et shotglas. Top med lemon sodavand.",
   "g": "billeder/green-tea-shot.jpg"
  },
  {
@@ -3889,7 +3889,7 @@
    "1 cl Baileys",
    "0,5 cl grenadine"
   ],
-  "m": "Hæld ferskenlikør i glasset, dryp Baileys og til sidst grenadine.",
+  "m": "Hæld ferskenlikør i et shotglas. Dryp Baileys langsomt i. Dryp til sidst grenadine i.",
   "g": "billeder/brain-hemorrhage.jpg"
  },
  {
@@ -3902,7 +3902,7 @@
    "1 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i shotglas.",
+  "m": "Hæld vodka, blue curaçao og limesaft i en shaker. Ryst hårdt med is. Si op i et shotglas.",
   "g": "billeder/snyder.jpg"
  },
  {
@@ -3913,7 +3913,7 @@
    "2 cl vodka",
    "2 cl kaffelikør"
   ],
-  "m": "Hæld i et shotglas og drik koldt.",
+  "m": "Hæld vodka i et shotglas. Tilsæt kaffelikør. Drik den kold.",
   "g": "billeder/kaffeshot.jpg"
  },
  {
@@ -3948,7 +3948,7 @@
    "12 cl varm kaffe",
    "Flødeskum"
   ],
-  "m": "Hæld Baileys i et varmt glas, top med kaffe og flødeskum.",
+  "m": "Hæld Baileys i et varmt glas. Fyld op med varm kaffe. Top med flødeskum.",
   "g": "billeder/baileys-kaffe.jpg"
  },
  {
@@ -3961,7 +3961,7 @@
    "1 tsk sukker",
    "Flødeskum"
   ],
-  "m": "Rør sukker ud i kaffe og cognac, og top med flødeskum.",
+  "m": "Hæld varm kaffe og cognac i et krus. Tilsæt sukker. Rør, til sukkeret er opløst. Top med flødeskum.",
   "g": "billeder/kaffe-karlsson.jpg"
  },
  {
@@ -4016,7 +4016,7 @@
    "Salt",
    "Isterninger"
   ],
-  "m": "Byg vodka, kaffelikør og sirup over is, og lad fløden flyde ovenpå med et nip salt.",
+  "m": "Fyld et glas med is. Hæld vodka, kaffelikør og karamelsirup over. Rør let. Flyd fløden ovenpå hen over bagsiden af en ske. Drys med et nip salt.",
   "g": "billeder/salted-caramel-white-russian.jpg"
  },
  {
@@ -4028,7 +4028,7 @@
    "20 cl varm kakaomælk",
    "Flødeskum"
   ],
-  "m": "Hæld rom i en kop varm kakao og top med flødeskum.",
+  "m": "Hæld rom i et krus. Fyld op med varm kakaomælk. Rør rundt. Top med flødeskum.",
   "g": "billeder/varm-kakao-med-rom.jpg"
  },
  {
@@ -4044,7 +4044,7 @@
    "Revet muskatnød",
    "Isterninger"
   ],
-  "m": "Ryst hårdt med is, si op og riv muskat ovenpå.",
+  "m": "Kom cognac, mælk, fløde, æggeblomme og sukkersirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Riv muskatnød ovenpå.",
   "g": "billeder/eggnog.jpg"
  },
  {
@@ -4056,7 +4056,7 @@
    "3 cl espresso",
    "2 cl Baileys"
   ],
-  "m": "Læg isen i et glas og hæld varm espresso og Baileys over.",
+  "m": "Læg vaniljeis i et lavt glas. Hæld Baileys over. Hæld varm espresso over.",
   "g": "billeder/affogato-al-baileys.jpg"
  },
  {
@@ -4069,7 +4069,7 @@
    "2 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et lille glas.",
+  "m": "Hæld grøn crème de menthe, mørk kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/after-eight.jpg"
  },
  {
@@ -4084,7 +4084,7 @@
    "3 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst hårdt med is og si op.",
+  "m": "Kom Baileys, kaffelikør, Frangelico, honning og fløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/toblerone.jpg"
  },
  {
@@ -4098,7 +4098,7 @@
    "Kakaopulver",
    "Isterninger"
   ],
-  "m": "Ryst med is, si op og drys kakao ovenpå.",
+  "m": "Hæld vodka, mørk kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Drys med kakaopulver.",
   "g": "billeder/chokolademartini.jpg"
  },
  {
@@ -4111,7 +4111,7 @@
    "Cocktailbær",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og pynt med et kirsebær.",
+  "m": "Fyld et højt glas med is. Hæld grenadine over. Fyld op med ginger ale. Rør let. Pynt med et kirsebær.",
   "g": "billeder/shirley-temple.jpg"
  },
  {
@@ -4179,7 +4179,7 @@
    "Saltkant",
    "Isterninger"
   ],
-  "m": "Lav saltkant. Ryst resten med is og si op.",
+  "m": "Giv et koldt cocktailglas en saltkant. Hæld limesaft, appelsinjuice og agavesirup i en shaker. Ryst hårdt med is. Si op i glasset.",
   "g": "billeder/virgin-margarita.jpg"
  },
  {
@@ -4207,7 +4207,7 @@
    "Citronskive",
    "Isterninger"
   ],
-  "m": "Rør citron og sirup sammen i et glas med is og top med danskvand.",
+  "m": "Fyld et glas med is. Hæld citronsaft og sukkersirup over. Rør rundt. Fyld op med danskvand. Pynt med en citronskive.",
   "g": "billeder/hjemmelavet-lemonade.jpg"
  },
  {
@@ -4221,7 +4221,7 @@
    "12 cl danskvand",
    "Isterninger"
   ],
-  "m": "Mos jordbær med sirup, tilføj citron og is og top med danskvand.",
+  "m": "Mos jordbær med sukkersirup i et højt glas. Fyld glasset med is. Hæld citronsaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/jordbaerlemonade.jpg"
  },
  {
@@ -4260,7 +4260,7 @@
    "12 cl tonic",
    "Isterninger"
   ],
-  "m": "Læg agurk og is i et glas, tilføj lime og top med tonic.",
+  "m": "Læg agurk i et højt glas. Fyld glasset med is. Hæld limesaft over. Fyld op med tonic. Rør let.",
   "g": "billeder/agurketonic.jpg"
  },
  {
@@ -4274,7 +4274,7 @@
    "1 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og hæld over is.",
+  "m": "Hæld ananasjuice, appelsinjuice, passionsfrugtjuice og grenadine i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/tropisk-punch.jpg"
  },
  {
@@ -4288,7 +4288,7 @@
    "Kanelstang",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med is. Hæld æblejuice og citronsaft over. Top med danskvand. Rør let. Pynt med en kanelstang.",
+  "m": "Fyld et vinglas med is. Hæld æblejuice og citronsaft over. Top med danskvand. Rør let. Pynt med en kanelstang.",
   "g": "billeder/aeble-fizz.jpg"
  },
  {
@@ -4302,7 +4302,7 @@
    "12 cl alkoholfri mousserende vin",
    "Isterninger"
   ],
-  "m": "Rør passionsfrugt, sirup og lime sammen i et vinglas med is og top med bobler.",
+  "m": "Kom passionsfrugt, sukkersirup og limesaft i et højt glas. Rør rundt. Fyld glasset med is. Top med alkoholfri mousserende vin.",
   "g": "billeder/passion-spritz-uden-alkohol.jpg"
  },
  {
@@ -4329,7 +4329,7 @@
    "Friske hindbær",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld citronsaft og hindbærsirup over. Fyld op med danskvand. Rør let. Pynt med hindbær.",
   "g": "billeder/hindbaer-lemonade.jpg"
  },
  {
@@ -4354,7 +4354,7 @@
    "10 cl kakaomælk",
    "Flødeskum"
   ],
-  "m": "Blend is og kakaomælk og top med flødeskum.",
+  "m": "Kom vaniljeis og kakaomælk i en blender. Blend, til den er glat. Hæld op i et højt glas. Top med flødeskum.",
   "g": "billeder/chokolademilkshake.jpg"
  },
  {
@@ -4379,7 +4379,7 @@
    "Limeskive",
    "Isterninger"
   ],
-  "m": "Fyld et ballonglas med is. Hæld alkoholfri gin over. Fyld op med tonic. Rør let. Pynt med en limeskive.",
+  "m": "Fyld et højt glas med is. Hæld alkoholfri gin over. Fyld op med tonic. Rør let. Pynt med en limeskive.",
   "g": "billeder/gin-tonic-uden-gin.jpg"
  },
  {
@@ -4393,7 +4393,7 @@
    "Appelsinskive",
    "Isterninger"
   ],
-  "m": "Fyld et vinglas med is. Hæld alkoholfri aperitif og alkoholfri mousserende vin over. Top med danskvand. Rør let. Pynt med en appelsinskive.",
+  "m": "Fyld et højt glas med is. Hæld alkoholfri aperitif og alkoholfri mousserende vin over. Top med danskvand. Rør let. Pynt med en appelsinskive.",
   "g": "billeder/alkoholfri-spritz.jpg"
  },
  {
@@ -4406,7 +4406,7 @@
    "12 cl lemon sodavand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld BARMIX Blue Curaçao Sirup og limesaft over. Fyld op med lemon sodavand. Rør let.",
   "g": "billeder/blue-lagoon-uden-alkohol.jpg"
  },
  {
@@ -4436,7 +4436,7 @@
    "Cola",
    "Isterninger"
   ],
-  "m": "Ryst alt undtagen cola med is, hæld over is i et højt glas og top med en sjat cola.",
+  "m": "Hæld vodka, gin, hvid rom, tequila, triple sec, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Top med en sjat cola.",
   "g": "billeder/long-island-iced-tea.jpg"
  },
  {
@@ -4453,7 +4453,7 @@
    "Sprite",
    "Isterninger"
   ],
-  "m": "Byg over is i et højt glas og top med Sprite.",
+  "m": "Fyld et højt glas med is. Hæld vodka, gin, hvid rom, tequila, blue curaçao og citronsaft over. Fyld op med Sprite. Rør let.",
   "g": "billeder/adios.jpg"
  },
  {
@@ -4470,7 +4470,7 @@
    "Tranebærjuice",
    "Isterninger"
   ],
-  "m": "Byg over is i et højt glas og top med tranebær.",
+  "m": "Fyld et højt glas med is. Hæld vodka, gin, hvid rom, tequila, triple sec og citronsaft over. Fyld op med tranebærjuice. Rør let.",
   "g": "billeder/long-beach-iced-tea.jpg"
  },
  {
@@ -4485,7 +4485,7 @@
    "Sprite",
    "Isterninger"
   ],
-  "m": "Ryst alt undtagen Sprite med is, hæld over is og top med Sprite.",
+  "m": "Hæld vodka, blue curaçao, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Fyld op med Sprite.",
   "g": "billeder/electric-lemonade.jpg"
  },
  {
@@ -4498,7 +4498,7 @@
    "2 tsk rørsukker",
    "Knust is"
   ],
-  "m": "Mos lime og sukker i glasset, fyld med knust is, hæld cachaça over og rør.",
+  "m": "Mos lime og rørsukker i et glas. Fyld glasset med knust is. Hæld cachaça over. Rør rundt.",
   "g": "billeder/caipirinha.jpg"
  },
  {
@@ -4511,7 +4511,7 @@
    "3 cl kondenseret mælk",
    "Knust is"
   ],
-  "m": "Kom cachaça, kokosfløde og kondenseret mælk i en blender. Tilsæt knust is. Blend, til den er glat. Hæld op i et koldt glas.",
+  "m": "Kom cachaça, kokosfløde og kondenseret mælk i en blender. Tilsæt knust is. Blend, til den er glat. Hæld op i et lavt glas.",
   "g": "billeder/batida-de-coco.jpg"
  },
  {
@@ -4527,7 +4527,7 @@
    "6 cl champagne eller prosecco",
    "Isterninger"
   ],
-  "m": "Ryst alt undtagen bobler med is, si op i et coupeglas og top med bobler.",
+  "m": "Kom mørk rom, limesaft, sukkersirup, mynteblade og angostura i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Top med champagne eller prosecco.",
   "g": "billeder/old-cuban.jpg"
  },
  {
@@ -4541,7 +4541,7 @@
    "6 cl champagne eller prosecco",
    "Isterninger"
   ],
-  "m": "Ryst rom, lime og honning med is, si op og top med bobler.",
+  "m": "Kom mørk rom, limesaft og honningsirup i en shaker. Ryst hårdt med is. Si op i et koldt glas. Top med champagne eller prosecco.",
   "g": "billeder/air-mail.jpg"
  },
  {
@@ -4556,7 +4556,7 @@
    "4 stænk angostura",
    "Knust is"
   ],
-  "m": "Mos mynte i et højt glas, tilføj rom, lime, sirup og knust is, rør og dryp bitter ovenpå.",
+  "m": "Mos mynteblade let i et højt glas. Hæld mørk rom, limesaft og sukkersirup i. Fyld glasset med knust is. Rør, til glasset dugger. Dryp angostura ovenpå.",
   "g": "billeder/queen-s-park-swizzle.jpg"
  },
  {
@@ -4585,7 +4585,7 @@
    "1,5 cl rugwhisky",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld angostura, orgeat, citronsaft og rugwhisky i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/trinidad-sour.jpg"
  },
  {
@@ -4599,7 +4599,7 @@
    "1 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op.",
+  "m": "Hæld rugwhisky, tør vermouth, maraschino og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/brooklyn.jpg"
  },
  {
@@ -4613,7 +4613,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Rør med is og si op.",
+  "m": "Hæld rugwhisky, Fernet-Branca, sukkersirup og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/toronto.jpg"
  },
  {
@@ -4627,7 +4627,7 @@
    "2,25 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op i et kølet glas.",
+  "m": "Hæld mezcal, Aperol, gul Chartreuse og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/naked-famous.jpg"
  },
  {
@@ -4639,7 +4639,7 @@
    "12 cl friskpresset appelsinjuice",
    "Isterninger"
   ],
-  "m": "Pisk eller blend appelsinjuicen, til den skummer, og hæld over Campari og is.",
+  "m": "Pisk eller blend appelsinjuicen, til den skummer. Fyld et glas med is. Hæld campari over. Fyld op med appelsinjuice.",
   "g": "billeder/garibaldi.jpg"
  },
  {
@@ -4653,7 +4653,7 @@
    "3 cl appelsinjuice",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld gin, sød vermouth, tør vermouth og appelsinjuice i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/bronx.jpg"
  },
  {
@@ -4668,7 +4668,7 @@
    "2 stænk orange bitter",
    "Isterninger"
   ],
-  "m": "Rør med is og si op. Pynt med et kirsebær.",
+  "m": "Hæld gin, tør vermouth, maraschino, absint og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pynt med et kirsebær.",
   "g": "billeder/tuxedo.jpg"
  },
  {
@@ -4683,7 +4683,7 @@
    "1 stænk orange bitter",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld gin, triple sec, limesaft, angostura og orange bitter i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/pegu-club.jpg"
  },
  {
@@ -4698,7 +4698,7 @@
    "6 cl ginger beer",
    "Isterninger"
   ],
-  "m": "Ryst gin, lime, sirup og mynte med is, si over is og top med ginger beer.",
+  "m": "Kom gin, limesaft, sukkersirup og mynteblade i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Top med ginger beer.",
   "g": "billeder/gin-gin-mule.jpg"
  },
  {
@@ -4712,7 +4712,7 @@
    "2 stænk angostura",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld gin, citronsaft, orgeat og angostura i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/army-navy.jpg"
  },
  {
@@ -4725,7 +4725,7 @@
    "3 cl limesaft",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld abrikoslikør, sloe gin og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/charlie-chaplin.jpg"
  },
  {
@@ -4738,7 +4738,7 @@
    "1,5 cl grenadine",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld calvados, citronsaft og grenadine i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/jack-rose.jpg"
  },
  {
@@ -4751,7 +4751,7 @@
    "2 stænk orange bitter",
    "Isterninger"
   ],
-  "m": "Rør med is og si op.",
+  "m": "Hæld fino sherry, sød vermouth og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/adonis.jpg"
  },
  {
@@ -4765,7 +4765,7 @@
    "1 stænk orange bitter",
    "Isterninger"
   ],
-  "m": "Rør med is og si op.",
+  "m": "Hæld fino sherry, tør vermouth, angostura og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/bamboo.jpg"
  },
  {
@@ -4779,7 +4779,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Ryst sloe gin, citron og sirup med is, si op og top med danskvand.",
+  "m": "Hæld sloe gin, citronsaft og sukkersirup i en shaker. Ryst hårdt med is. Si op i et højt glas. Top med danskvand.",
   "g": "billeder/sloe-gin-fizz.jpg"
  },
  {
@@ -4792,7 +4792,7 @@
    "1 cl blue curaçao",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld vodka, triple sec og blue curaçao i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/blue-monday.jpg"
  },
  {
@@ -4805,7 +4805,7 @@
    "2 cl fløde",
    "Isterninger"
   ],
-  "m": "Ryst med is og si op.",
+  "m": "Hæld vaniljevodka, hvid kakaolikør og fløde i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/godiva-martini.jpg"
  },
  {
@@ -4819,7 +4819,7 @@
    "8 cl danskvand",
    "Isterninger"
   ],
-  "m": "Byg i et højt glas med is og rør.",
+  "m": "Fyld et højt glas med is. Hæld gin, rabarbersirup og citronsaft over. Fyld op med danskvand. Rør let.",
   "g": "billeder/rhubarb-collins.jpg"
  },
  {
@@ -4848,7 +4848,7 @@
    "6 cl ginger beer",
    "Knust is"
   ],
-  "m": "Mos mynte, lime og sukker, fyld med knust is, tilføj rom og top med ginger beer.",
+  "m": "Mos mynteblade, limesaft og rørsukker let i et højt glas. Fyld glasset med knust is. Hæld mørk rom over. Top med ginger beer. Rør let.",
   "g": "billeder/dark-mojito.jpg"
  },
  {
@@ -4860,7 +4860,7 @@
    "1 cl citronsaft",
    "0,5 cl grenadine"
   ],
-  "m": "Ryst alle ingredienser med is i en shaker, og si over i et afkølet glas med is.",
+  "m": "Hæld gin, Grand Marnier, citronsaft og grenadine i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen.",
   "g": "billeder/a1.jpg"
  },
  {
@@ -4884,7 +4884,7 @@
    "2 cl mælk",
    "½ æggehvide"
   ],
-  "m": "Ryst alle ingredienser godt med is, og si over i et koldt glas.",
+  "m": "Kom gin, grenadine, piskefløde, mælk og æggehvide i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/ace.jpg"
  },
  {
@@ -4895,7 +4895,7 @@
    "3 cl gin",
    "12 cl tonic"
   ],
-  "m": "Hæld vodka og gin over is, tilsæt tonic, og rør rundt.",
+  "m": "Fyld et glas med is. Hæld vodka og gin over. Fyld op med tonic. Rør let.",
   "g": "billeder/at-t.jpg"
  },
  {
@@ -4906,7 +4906,7 @@
    "3 cl citronsaft",
    "1 tsk grenadine"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld mørk rom, citronsaft og grenadine i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/adam.jpg"
  },
  {
@@ -4916,7 +4916,7 @@
    "4,5 cl calvados",
    "3 cl grapejuice"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld calvados og grapejuice i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/a-j.jpg"
  },
  {
@@ -4928,7 +4928,7 @@
    "6 cl tranebærjuice",
    "Danskvand"
   ],
-  "m": "Hæld likør, appelsinjuice og tranebærjuice over is i et højt glas. Top med danskvand.",
+  "m": "Fyld et højt glas med is. Hæld jordbærlikør, appelsinjuice og tranebærjuice over. Top med danskvand. Rør let.",
   "g": "billeder/affair.jpg"
  },
  {
@@ -4953,7 +4953,7 @@
    "1 cl æblejuice",
    "1 cocktailbær"
   ],
-  "m": "Rør med is, og pynt med et cocktailbær.",
+  "m": "Fyld et glas med is. Hæld appelsinjuice, grapejuice og æblejuice over. Rør rundt. Pynt med et cocktailbær.",
   "g": "billeder/apello.jpg"
  },
  {
@@ -4964,7 +4964,7 @@
    "3 cl kaffelikør",
    "1 æggehvide"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Kom mørk rom, kaffelikør og æggehvide i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/almeria.jpg"
  },
  {
@@ -4975,7 +4975,7 @@
    "6 cl ferskenjuice",
    "9 cl appelsinjuice"
   ],
-  "m": "Hæld det hele i et højt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et højt glas med is. Hæld mørk rom, ferskenjuice og appelsinjuice over. Rør godt.",
   "g": "billeder/abilene.jpg"
  },
  {
@@ -4985,7 +4985,7 @@
    "6 cl gin",
    "6 cl tør vermouth"
   ],
-  "m": "Ryst med is, og si over i et koldt glas.",
+  "m": "Hæld gin og tør vermouth i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/addison.jpg"
  },
  {
@@ -4996,7 +4996,7 @@
    "3 cl triple sec",
    "3 cl citronsaft"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld calvados, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/applecar.jpg"
  },
  {
@@ -5008,7 +5008,7 @@
    "3 cl tør vermouth",
    "2 stænk orange bitter"
   ],
-  "m": "Rør alle ingredienser med is i et røreglas, og si over i et cocktailglas.",
+  "m": "Hæld skotsk whisky, sød vermouth, tør vermouth og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/affinity.jpg"
  },
  {
@@ -5022,7 +5022,7 @@
    "1 æggehvide",
    "1 mynteblad"
   ],
-  "m": "Ryst det hele undtagen mynten med is, og si over i et lavt glas med is. Pynt med en mynteskud.",
+  "m": "Kom hvid rom, triple sec, limesaft, sukker og æggehvide i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Pynt med et mynteblad.",
   "g": "billeder/acapulco.jpg"
  },
  {
@@ -5034,7 +5034,7 @@
    "6 cl kaffefløde",
    "Revet muskatnød"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas. Drys muskatnød på toppen.",
+  "m": "Hæld gin, hvid kakaolikør og kaffefløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Drys muskatnød på toppen.",
   "g": "billeder/alexander.jpg"
  },
  {
@@ -5045,7 +5045,7 @@
    "4 cl kaffelikør",
    "Fyld op med fløde"
   ],
-  "m": "Hæld whisky og kaffelikør over is i et højt glas, fyld op med fløde, og rør godt.",
+  "m": "Hæld whisky og kaffelikør over is i et lavt glas, fyld op med fløde, og rør godt.",
   "g": "billeder/avalanche.jpg"
  },
  {
@@ -5058,7 +5058,7 @@
    "1½ tsk citronsaft",
    "1 citronskal"
   ],
-  "m": "Ryst det hele undtagen citronskallen med is, og si over i et cocktailglas. Pynt med citronskal.",
+  "m": "Hæld tør vermouth, bourbon, brombærlikør og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Pynt med citronskal.",
   "g": "billeder/allegheny.jpg"
  },
  {
@@ -5069,7 +5069,7 @@
    "3 cl tør vermouth",
    "3 cl ananasjuice"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld blended whisky, tør vermouth og ananasjuice i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/algonquin.jpg"
  },
  {
@@ -5080,7 +5080,7 @@
    "4,5 cl gin",
    "2 stænk angostura"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld sød vermouth, gin og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/artillery.jpg"
  },
  {
@@ -5091,7 +5091,7 @@
    "4 dele appelsinjuice",
    "4 dele ananasjuice"
   ],
-  "m": "Bland det hele, og server over is.",
+  "m": "Fyld et glas med is. Hæld grenadine, appelsinjuice og ananasjuice over. Rør rundt.",
   "g": "billeder/afterglow.jpg"
  },
  {
@@ -5126,7 +5126,7 @@
    "½ tsk grenadine",
    "1 æggehvide"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et sourglas.",
+  "m": "Kom gin, triple sec, citronsaft, grenadine og æggehvide i en shaker. Ryst hårdt med is. Si op i et sourglas.",
   "g": "billeder/boxcar.jpg"
  },
  {
@@ -5162,7 +5162,7 @@
    "1,5 cl tør vermouth",
    "2 stænk angostura"
   ],
-  "m": "Rør alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld skotsk whisky, sød vermouth, tør vermouth og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et lavt glas.",
   "g": "billeder/balmoral.jpg"
  },
  {
@@ -5186,7 +5186,7 @@
    "1 stænk limesaft",
    "Top op med prosecco"
   ],
-  "m": "Ryst med is, si over i et glas, og top med mousserende vin.",
+  "m": "Hæld rom, Galliano, ananasjuice og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt glas. Top med prosecco.",
   "g": "billeder/barracuda.jpg"
  },
  {
@@ -5210,7 +5210,7 @@
    "3 cl grøn Chartreuse",
    "3 cl kirsebærlikør"
   ],
-  "m": "Bland i et varmt krus, og rør rundt.",
+  "m": "Hæld varm kakaomælk i et varmt krus. Tilsæt grøn Chartreuse og kirsebærlikør. Rør rundt.",
   "g": "billeder/brigadier.jpg"
  },
  {
@@ -5257,7 +5257,7 @@
    "2 både lime",
    "6 cl sour mix"
   ],
-  "m": "Bland det hele, og hæld over is.",
+  "m": "Fyld et glas med is. Hæld Southern Comfort, triple sec og sour mix over. Pres limebådene over, og læg dem i. Rør rundt.",
   "g": "billeder/bible-belt.jpg"
  },
  {
@@ -5302,7 +5302,7 @@
    "1 cl kaffelikør",
    "1 cl sambuca"
   ],
-  "m": "Hæld baileys i et shotglas. Lag forsigtigt kaffelikør ovenpå over bagsiden af en ske, og derefter sambuca.",
+  "m": "Hæld Baileys i et shotglas. Flyd kaffelikør ovenpå hen over bagsiden af en ske. Flyd til sidst sambuca ovenpå på samme måde.",
   "g": "billeder/bumble-bee.jpg"
  },
  {
@@ -5316,7 +5316,7 @@
    "1 skive citron",
    "1 cocktailbær"
   ],
-  "m": "Ryst citronsaft, flormelis, whisky og æggehvide med is, og si over i et sourglas. Pynt med citronskive og et cocktailbær.",
+  "m": "Ryst citronsaft, flormelis, whisky og æggehvide med is, og si over i et lavt glas. Pynt med citronskive og et cocktailbær.",
   "g": "billeder/boston-sour.jpg"
  },
  {
@@ -5331,7 +5331,7 @@
    "2 dele appelsinjuice",
    "1 del sour mix"
   ],
-  "m": "Bland det hele, hæld over rigeligt is, og top med danskvand efter smag. Drik med sugerør.",
+  "m": "Fyld et glas med rigeligt is. Hæld rom, mørk rom, bananlikør, grenadine, ananasjuice, appelsinjuice og sour mix over. Rør rundt. Top med danskvand efter smag. Drik med sugerør.",
   "g": "billeder/bahama-mama.jpg"
  },
  {
@@ -5344,7 +5344,7 @@
    "2 stænk orange bitter",
    "1 cocktailbær"
   ],
-  "m": "Ryst med is, og si over i et afkølet cocktailglas. Pynt med citronskal og et cocktailbær.",
+  "m": "Hæld gin, maraschino, citronsaft og orange bitter i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas. Pynt med citronskal og et cocktailbær.",
   "g": "billeder/casino.jpg"
  },
  {
@@ -5356,7 +5356,7 @@
    "1,5 cl triple sec",
    "Cognac"
   ],
-  "m": "Fyld et krus næsten op med kaffe. Tilsæt mælk, triple sec og cognac, og rør rundt.",
+  "m": "Fyld et varmefast glas næsten op med kaffe. Tilsæt mælk, triple sec og cognac, og rør rundt.",
   "g": "billeder/cafe-savoy.jpg"
  },
  {
@@ -5366,7 +5366,7 @@
    "3 cl krydret rom",
    "Ginger ale"
   ],
-  "m": "Hæld krydret rom over is i et højt glas, og fyld op med ginger ale.",
+  "m": "Fyld et højt glas med is. Hæld krydret rom over. Fyld op med ginger ale. Rør let.",
   "g": "billeder/cream-soda.jpg"
  },
  {
@@ -5389,7 +5389,7 @@
    "1½ tsk kirsebærlikør",
    "1 spsk kaffefløde"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld hvid rom, kirsebærlikør og kaffefløde i en shaker. Ryst hårdt med is. Si op i et lavt glas.",
   "g": "billeder/cherry-rum.jpg"
  },
  {
@@ -5424,7 +5424,7 @@
    "1½ tsk limesaft",
    "1½ tsk maraschino"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld hvid rom, triple sec, limesaft og maraschino i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/casa-blanca.jpg"
  },
  {
@@ -5436,7 +5436,7 @@
    "6 cl hvid rom",
    "Knust is"
   ],
-  "m": "Mos lime og sukker i et lavt glas, fyld med knust is, hæld hvid rom i, og rør godt.",
+  "m": "Mos lime og sukker i et lavt glas. Fyld glasset med knust is. Hæld hvid rom over. Rør godt.",
   "g": "billeder/caipirissima.jpg"
  },
  {
@@ -5447,7 +5447,7 @@
    "1,5 cl triple sec",
    "1 spsk citronsaft"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld cognac, triple sec og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/city-slicker.jpg"
  },
  {
@@ -5461,7 +5461,7 @@
    "1 æggehvide",
    "Danskvand"
   ],
-  "m": "Ryst det hele undtagen danskvandet med is, og si over i et højt glas med is. Fyld op med danskvand.",
+  "m": "Kom hvid rom, portvin, citronsaft, flormelis og æggehvide i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Fyld op med danskvand.",
   "g": "billeder/chicago-fizz.jpg"
  },
  {
@@ -5474,7 +5474,7 @@
    "1 stænk orange bitter",
    "1 æggeblomme"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et sourglas.",
+  "m": "Kom gin, citronsaft, maraschino, orange bitter og æggeblomme i en shaker. Ryst hårdt med is. Si op i et lavt glas.",
   "g": "billeder/casino-royale.jpg"
  },
  {
@@ -5509,7 +5509,7 @@
    "1,5 cl sloe gin",
    "1,5 cl hvidvin"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld sød vermouth, sloe gin og hvidvin i et røreglas. Rør med is, til glasset er koldt. Si op i et lavt glas.",
   "g": "billeder/clove-cocktail.jpg"
  },
  {
@@ -5531,7 +5531,7 @@
    "2 stænk ferskenbitter",
    "2 mynteblade"
   ],
-  "m": "Rør med is, og si over i et cocktailglas. Pynt med et skud frisk mynte.",
+  "m": "Hæld gin og ferskenbitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med et skud frisk mynte.",
   "g": "billeder/derby.jpg"
  },
  {
@@ -5543,7 +5543,7 @@
    "8 cl tequila",
    "Overproof rom"
   ],
-  "m": "Hæld sprite i glasset, derefter tequila og frugtpunch. Flyd overproof rom ovenpå.",
+  "m": "Hæld Sprite i et glas. Hæld tequila i. Hæld frugtpunch i. Flyd overproof rom ovenpå hen over bagsiden af en ske.",
   "g": "billeder/downshift.jpg"
  },
  {
@@ -5601,7 +5601,7 @@
    "1 del appelsinjuice",
    "Isterninger"
   ],
-  "m": "Hæld kirsebærlikør og danskvand i et glas med is, og fyld op med appelsinjuice.",
+  "m": "Fyld et glas med is. Hæld kirsebærlikør og danskvand over. Fyld op med appelsinjuice. Rør let.",
   "g": "billeder/darkwood-sling.jpg"
  },
  {
@@ -5627,7 +5627,7 @@
    "En knivspids peber",
    "2 kviste lavendel"
   ],
-  "m": "Ryst med is, og si over i et lavt glas med en stor isterning. Pynt med lavendel.",
+  "m": "Kom pisco, limesaft, ananassirup, hyldeblomstlikør, angostura og peber i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Pynt med lavendel.",
   "g": "billeder/duchamp-s-punch.jpg"
  },
  {
@@ -5639,7 +5639,7 @@
    "1 stænk angostura",
    "1 citronskal"
   ],
-  "m": "Rør det hele undtagen citronskallen med is, og si over i et cocktailglas. Pynt med citronskal.",
+  "m": "Hæld Dubonnet, gin og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med citronskal.",
   "g": "billeder/dubonnet-cocktail.jpg"
  },
  {
@@ -5706,7 +5706,7 @@
    "Danskvand",
    "Citronskal"
   ],
-  "m": "Hæld cognac, gin og sød vermouth over is i et højt glas. Fyld op med danskvand, rør, og pynt med citronskal.",
+  "m": "Hæld cognac, gin og sød vermouth over is i et lavt glas. Fyld op med danskvand, rør, og pynt med citronskal.",
   "g": "billeder/english-highball.jpg"
  },
  {
@@ -5718,7 +5718,7 @@
    "4 cl espresso",
    "4 cl kaffe"
   ],
-  "m": "Rør sammen i et cocktailglas, og pynt med kakao og kaffebønner.",
+  "m": "Hæld rom, vaniljesirup, espresso og kaffe i et cocktailglas. Rør rundt. Pynt med kakao og kaffebønner.",
   "g": "billeder/espresso-rumtini.jpg"
  },
  {
@@ -5747,7 +5747,7 @@
    "¼ tsk citronsaft",
    "1 cocktailbær"
   ],
-  "m": "Giv glasset en sukkerkant. Ryst det hele undtagen bærret med is, si over i glasset, og pynt med et cocktailbær.",
+  "m": "Giv et cocktailglas en sukkerkant. Hæld abrikoslikør, gin, tør vermouth, grenadine og citronsaft i en shaker. Ryst hårdt med is. Si op i glasset. Pynt med et cocktailbær.",
   "g": "billeder/english-rose-cocktail.jpg"
  },
  {
@@ -5758,7 +5758,7 @@
    "1 lime",
    "3 cl koncentreret hyldeblomstsaft"
   ],
-  "m": "Mos lime i glasset, fyld med knust is, og hæld cachaça og hyldeblomst i. Rør godt, og pynt med lime.",
+  "m": "Mos lime i et glas. Fyld glasset med knust is. Hæld cachaça og hyldeblomstsaft over. Rør godt. Pynt med lime.",
   "g": "billeder/elderflower-caipirinha.jpg"
  },
  {
@@ -5781,7 +5781,7 @@
    "1 dl mælk",
    "1 tsk sukker"
   ],
-  "m": "Blend det hele på højeste hastighed i et minut, til det skummer. Server med sugerør.",
+  "m": "Kom kaffe, mælk og sukker i en blender. Blend på højeste hastighed i et minut, til det skummer. Hæld op i et højt glas. Server med sugerør.",
   "g": "billeder/frappe.jpg"
  },
  {
@@ -5792,7 +5792,7 @@
    "1,5 cl hvid kakaolikør",
    "6 cl kaffefløde"
   ],
-  "m": "Ryst med is, og si over i et afkølet cocktailglas.",
+  "m": "Hæld amaretto, hvid kakaolikør og kaffefløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/foxy-lady.jpg"
  },
  {
@@ -5820,7 +5820,7 @@
    "1 skive citron",
    "1 skive lime"
   ],
-  "m": "Ryst det hele med is, og si over i et sourglas. Pynt med citron- og limeskiver.",
+  "m": "Hæld blended whisky, Bénédictine, citronsaft og limesaft i en shaker. Ryst hårdt med is. Si op i et lavt glas. Pynt med citron- og limeskiver.",
   "g": "billeder/frisco-sour.jpg"
  },
  {
@@ -5872,7 +5872,7 @@
    "Saft fra ½ citron",
    "Top op med danskvand"
   ],
-  "m": "Rør alle ingredienser med is, og si over i et højt glas.",
+  "m": "Hæld rom, abrikosjuice, granatæblejuice og citronsaft i et røreglas. Rør med is, til glasset er koldt. Si op i et lavt glas. Top med danskvand.",
   "g": "billeder/funk-and-soul.jpg"
  },
  {
@@ -5884,7 +5884,7 @@
    "3 cl sød vermouth",
    "1 appelsinskal"
   ],
-  "m": "Rør det hele med is, til det er godt koldt. Si over i et martiniglas eller et lavt glas med is, og pynt med appelsinskal.",
+  "m": "Hæld gin, Lillet Blanc og sød vermouth i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med appelsinskal.",
   "g": "billeder/french-negroni.jpg"
  },
  {
@@ -5895,7 +5895,7 @@
    "1,5 cl pebervodka",
    "1 stænk tabasco"
   ],
-  "m": "Dæk bunden af et shotglas med tabasco, og fyld op med halvt kanelsnaps og halvt pebervodka.",
+  "m": "Dæk bunden af et shotglas med tabasco. Hæld kanelsnaps i. Fyld op med pebervodka.",
   "g": "billeder/fahrenheit-5000.jpg"
  },
  {
@@ -5905,7 +5905,7 @@
    "6 cl gin",
    "1,5 cl triple sec"
   ],
-  "m": "Hæld gin og triple sec i et lavt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et lavt glas med is. Hæld gin og triple sec over. Rør godt.",
   "g": "billeder/flying-dutchman.jpg"
  },
  {
@@ -5919,7 +5919,7 @@
    "1 cocktailbær",
    "2,5 dl isterninger"
   ],
-  "m": "Blend det hele undtagen bærret, først langsomt og så hurtigt, til det er fast. Hæld i et champagneglas, og pynt med et cocktailbær.",
+  "m": "Kom hvid rom, triple sec, limesaft og sukker i en blender. Tilsæt isterninger. Blend først langsomt og så hurtigt, til den er tyk. Hæld op i et cocktailglas. Pynt med et cocktailbær.",
   "g": "billeder/frozen-daiquiri.jpg"
  },
  {
@@ -5929,7 +5929,7 @@
    "2,5 dl yoghurt",
    "2,5 dl frugtjuice"
   ],
-  "m": "Blend det hele, til det er glat, og hæld i høje glas.",
+  "m": "Kom yoghurt og frugtjuice i en blender. Blend, til det er glat. Hæld op i høje glas.",
   "g": "billeder/fruit-flip-flop.jpg"
  },
  {
@@ -5941,7 +5941,7 @@
    "1 stænk angostura",
    "¼ tsk sukkersirup"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld skotsk whisky, sød vermouth, angostura og sukkersirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/flying-scotchman.jpg"
  },
  {
@@ -5954,7 +5954,7 @@
    "3 cl dr pepper",
    "3 cl øl"
   ],
-  "m": "Hæld amaretto, rom og vodka i et glas, og bland med Dr Pepper og øl.",
+  "m": "Hæld amaretto, vodka og overproof rom i et glas. Tilsæt Dr Pepper. Fyld op med øl.",
   "g": "billeder/flaming-dr-pepper.jpg"
  },
  {
@@ -5988,7 +5988,7 @@
    "6 mynteblade",
    "1 tsk sukker"
   ],
-  "m": "Blend det hele med en god håndfuld knust is på lav hastighed, og hæld i et lavt glas.",
+  "m": "Kom hvid rom, limesaft, mynteblade og sukker i en blender. Tilsæt en god håndfuld knust is. Blend på lav hastighed, til den er glat. Hæld op i et cocktailglas.",
   "g": "billeder/frozen-mint-daiquiri.jpg"
  },
  {
@@ -6000,7 +6000,7 @@
    "1 spsk limesaft",
    "½ tsk sukker"
   ],
-  "m": "Blend det hele med en god håndfuld knust is på lav hastighed, og hæld i et cocktailglas.",
+  "m": "Kom hvid rom, ananas, limesaft og sukker i en blender. Tilsæt en god håndfuld knust is. Blend på lav hastighed, til den er glat. Hæld op i et cocktailglas.",
   "g": "billeder/frozen-pineapple-daiquiri.jpg"
  },
  {
@@ -6011,7 +6011,7 @@
    "Ginger ale",
    "Isterninger"
   ],
-  "m": "Hæld galliano over is, og fyld op med ginger ale.",
+  "m": "Fyld et glas med is. Hæld galliano over. Fyld op med ginger ale. Rør let.",
   "g": "billeder/gg.jpg"
  },
  {
@@ -6022,7 +6022,7 @@
    "3 cl amaretto",
    "3 cl piskefløde"
   ],
-  "m": "Ryst godt med knust is, og si over i et champagneglas.",
+  "m": "Hæld vodka, amaretto og piskefløde i en shaker. Ryst hårdt med is. Si op i et champagneglas.",
   "g": "billeder/godchild.jpg"
  },
  {
@@ -6034,7 +6034,7 @@
    "1 del galliano",
    "1 del rosensirup"
   ],
-  "m": "Ryst godt med is, og si over i et cocktailglas.",
+  "m": "Hæld ferskenvodka, citronsaft, Galliano og rosensirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/gagliardo.jpg"
  },
  {
@@ -6109,7 +6109,7 @@
    "4,5 cl vodka",
    "9 cl grapejuice"
   ],
-  "m": "Hæld vodka i et højt glas med is, top med grapejuice, og rør.",
+  "m": "Hæld vodka i et lavt glas med is, top med grapejuice, og rør.",
   "g": "billeder/greyhound.jpg"
  },
  {
@@ -6123,7 +6123,7 @@
    "2 jordbær",
    "Danskvand"
   ],
-  "m": "Rør gin, grenadine og flormelis med is, og si over i et højt glas med is. Fyld op med danskvand, rør, og pynt med ananas og jordbær.",
+  "m": "Hæld gin, grenadine og flormelis i et røreglas. Rør med is, til glasset er koldt. Fyld et vinglas med is. Si drinken over isen. Fyld op med danskvand. Rør let. Pynt med ananas og jordbær.",
   "g": "billeder/gin-squirt.jpg"
  },
  {
@@ -6174,7 +6174,7 @@
    "½ tsk grenadine",
    "1 stykke ananas"
   ],
-  "m": "Ryst gin, triple sec, ananasjuice og grenadine med is. Hæld i et lavt glas, og pynt med ananas.",
+  "m": "Ryst gin, triple sec, ananasjuice og grenadine med is. Hæld i et cocktailglas, og pynt med ananas.",
   "g": "billeder/grass-skirt.jpg"
  },
  {
@@ -6196,7 +6196,7 @@
    "15 cl danskvand",
    "¼ lime"
   ],
-  "m": "Hæld gin og danskvand i et højt glas næsten fyldt med is, rør godt, og pynt med limebåd.",
+  "m": "Hæld gin og danskvand i et ballonglas næsten fyldt med is, rør godt, og pynt med limebåd.",
   "g": "billeder/gin-and-soda.jpg"
  },
  {
@@ -6207,7 +6207,7 @@
    "8 cl Baileys",
    "Kaffe"
   ],
-  "m": "Bland whisky og baileys i et stort glas, og fyld op med kaffe.",
+  "m": "Hæld whisky og Baileys i et stort glas. Rør rundt. Fyld op med kaffe.",
   "g": "billeder/h-d.jpg"
  },
  {
@@ -6218,7 +6218,7 @@
    "2 cl honning",
    "2 cl citronsaft"
   ],
-  "m": "Ryst med knust is, og si over i et cocktailglas.",
+  "m": "Kom hvid rom, honning og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/honey-bee.jpg"
  },
  {
@@ -6252,7 +6252,7 @@
    "Lime",
    "Isterninger"
   ],
-  "m": "Hæld krydret rom over is, fyld op med ginger ale, og pynt med lime.",
+  "m": "Fyld et glas med is. Hæld krydret rom over. Fyld op med ginger ale. Rør let. Pynt med lime.",
   "g": "billeder/happy-skipper.jpg"
  },
  {
@@ -6276,7 +6276,7 @@
    "3 cl ananasjuice",
    "1 tsk citronsaft"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld hvid rom, ananasjuice og citronsaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/havana-cocktail.jpg"
  },
  {
@@ -6298,7 +6298,7 @@
    "1,5 cl triple sec",
    "1 spsk ananasjuice"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld gin, triple sec og ananasjuice i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/hawaiian-cocktail.jpg"
  },
  {
@@ -6310,7 +6310,7 @@
    "3 dele maraschino",
    "3 dele limesaft"
   ],
-  "m": "Ryst det hele med is, og si over i et cocktailglas.",
+  "m": "Hæld rom, grapejuice, maraschino og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/hemingway-special.jpg"
  },
  {
@@ -6322,7 +6322,7 @@
    "2 stænk orange bitter",
    "1 oliven"
   ],
-  "m": "Rør det hele undtagen oliven med is, og si over i et cocktailglas. Pynt med en oliven.",
+  "m": "Hæld skotsk whisky, sød vermouth og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med en oliven.",
   "g": "billeder/highland-fling-cocktail.jpg"
  },
  {
@@ -6335,7 +6335,7 @@
    "2,5 dl kaffefløde",
    "Skumfiduser"
   ],
-  "m": "Smelt chokolade, smør og vanilje i vandbad. Rør fløden i, når det er glat.",
+  "m": "Kom chokolade, smør og vaniljeekstrakt i en skål over vandbad. Rør, til det er smeltet og glat. Rør kaffefløden i. Hæld op i krus. Top med skumfiduser.",
   "g": "billeder/hot-chocolate-to-die-for.jpg"
  },
  {
@@ -6385,7 +6385,7 @@
    "1 skive appelsin",
    "1 cocktailbær"
   ],
-  "m": "Hæld det hele i et højt glas med is, og pynt med appelsinskive og et cocktailbær.",
+  "m": "Fyld et højt glas med is. Hæld irsk whiskey, ferskenlikør, appelsinjuice og sour mix over. Rør godt. Pynt med appelsinskive og et cocktailbær.",
   "g": "billeder/irish-spring.jpg"
  },
  {
@@ -6398,7 +6398,7 @@
    "1 tsk flormelis",
    "Danskvand"
   ],
-  "m": "Ryst det hele undtagen danskvandet med is, og si over i et højt glas med to isterninger. Fyld op med danskvand, og rør.",
+  "m": "Kom hvid rom, blended whisky, citronsaft og flormelis i en shaker. Ryst hårdt med is. Læg to isterninger i et højt glas. Si drinken over isen. Fyld op med danskvand. Rør let.",
   "g": "billeder/imperial-fizz.jpg"
  },
  {
@@ -6410,7 +6410,7 @@
    "1 stænk cola",
    "Fyld op med guinness"
   ],
-  "m": "Hæld ingredienserne i glasset i den viste rækkefølge. Hæld guinness langsomt i, så det ikke skummer over. Ingen is.",
+  "m": "Hæld vodka i et højt glas uden is. Hæld kaffelikør i. Tilsæt cola. Hæld guinness langsomt i, så det ikke skummer over.",
   "g": "billeder/irish-russian.jpg"
  },
  {
@@ -6421,7 +6421,7 @@
    "2 cl gin",
    "4 cl aperol"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld limesaft, gin og Aperol i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/imperial-cocktail.jpg"
  },
  {
@@ -6431,7 +6431,7 @@
    "2 tsk kaffelikør",
    "Kaffe"
   ],
-  "m": "Bland i et krus, og stil koldt før servering.",
+  "m": "Hæld kaffe i et højt glas. Tilsæt kaffelikør. Rør rundt. Stil glasset koldt før servering.",
   "g": "billeder/iced-coffee-fillip.jpg"
  },
  {
@@ -6516,7 +6516,7 @@
    "1 cocktailbær",
    "1 appelsin"
   ],
-  "m": "Hæld det hele i et højt glas med is, rør let, og pynt med citron og et cocktailbær. Tilsæt evt. et stænk angostura.",
+  "m": "Fyld et højt glas med is. Kom bourbon, citronsaft og sukker i. Rør, til sukkeret er opløst. Fyld op med danskvand. Rør let. Pynt med appelsin og et cocktailbær. Tilsæt evt. et stænk angostura.",
   "g": "billeder/john-collins.jpg"
  },
  {
@@ -6530,7 +6530,7 @@
    "1 æggehvide",
    "Danskvand"
   ],
-  "m": "Ryst det hele undtagen danskvandet med is, og si over i et højt glas med to isterninger. Fyld op med danskvand, og rør.",
+  "m": "Kom blended whisky, citronsaft, flormelis, portvin og æggehvide i en shaker. Ryst hårdt med is. Læg to isterninger i et højt glas. Si drinken over isen. Fyld op med danskvand. Rør let.",
   "g": "billeder/japanese-fizz.jpg"
  },
  {
@@ -6542,7 +6542,7 @@
    "½ glas koldt vand",
    "Flødeskum"
   ],
-  "m": "Rør rom og kaffe sammen, top med flødeskum, og drys med lidt malet kaffe.",
+  "m": "Hæld rom, kaffe og vand i et glas. Rør rundt. Top med flødeskum. Drys med lidt malet kaffe.",
   "g": "billeder/jamaican-coffee.jpg"
  },
  {
@@ -6553,7 +6553,7 @@
    "Chokoladesirup",
    "Myntesirup"
   ],
-  "m": "Blend det hele, til det er glat, og hæld i høje glas.",
+  "m": "Kom mælk, chokoladesirup og myntesirup i en blender. Blend, til det er glat. Hæld op i høje glas.",
   "g": "billeder/just-a-moonmint.jpg"
  },
  {
@@ -6564,7 +6564,7 @@
    "1,5 cl grøn Chartreuse",
    "1,5 cl gul Chartreuse"
   ],
-  "m": "Rør alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld gin, grøn Chartreuse og gul Chartreuse i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/jewel-of-the-nile.jpg"
  },
  {
@@ -6576,7 +6576,7 @@
    "1 tsk vaniljeekstrakt",
    "30 cl cola"
   ],
-  "m": "Hæld ingredienserne i et glas med 3-5 isterninger, og rør godt, så vaniljen ikke bliver i bunden.",
+  "m": "Læg isterninger i et glas. Hæld whiskey og vaniljeekstrakt over. Fyld op med cola. Rør godt, så vaniljen ikke bliver i bunden.",
   "g": "billeder/jack-s-vanilla-coke.jpg"
  },
  {
@@ -6607,7 +6607,7 @@
    "2 dele bitter lemon",
    "Isterninger"
   ],
-  "m": "Bland i et højt glas med is, og pynt med en kiwiskive.",
+  "m": "Fyld et højt glas med is. Hæld kiwilikør over. Fyld op med bitter lemon. Rør let. Pynt med en kiwiskive.",
   "g": "billeder/kiwi-lemon.jpg"
  },
  {
@@ -6618,7 +6618,7 @@
    "Te",
    "Sukker"
   ],
-  "m": "Hæld solbærvodka i en stor tekop, og fyld op med lun æblete. Tilsæt evt. sukker.",
+  "m": "Hæld solbærvodka i et varmefast glas, og fyld op med lun æblete. Tilsæt evt. sukker.",
   "g": "billeder/kurant-tea.jpg"
  },
  {
@@ -6629,7 +6629,7 @@
    "1,5 cl cognac",
    "Kaffe"
   ],
-  "m": "Rør rundt, og top med flødeskum.",
+  "m": "Hæld kaffelikør og cognac i et varmefast glas. Fyld op med varm kaffe. Rør rundt. Top med flødeskum.",
   "g": "billeder/kioki-coffee.jpg"
  },
  {
@@ -6641,7 +6641,7 @@
    "4,5 cl vodka",
    "Kiwi"
   ],
-  "m": "Mos kiwiskiver med sukkersirup i en shaker. Tilsæt vodka og is, ryst godt, og si over i et martiniglas. Pynt med en kiwiskive.",
+  "m": "Mos kiwi med sukkersirup i en shaker. Tilsæt vodka. Ryst hårdt med is. Si op i et martiniglas. Pynt med en kiwiskive.",
   "g": "billeder/kiwi-martini.jpg"
  },
  {
@@ -6685,7 +6685,7 @@
    "3 kiwi",
    "½ papaya"
   ],
-  "m": "Kom det hele i en blender, og blend det glat.",
+  "m": "Skræl kiwi og papaya, og fjern kernerne fra papayaen. Kom frugten i en blender. Blend, til det er glat. Hæld op i et glas.",
   "g": "billeder/kiwi-papaya-smoothie.jpg"
  },
  {
@@ -6746,7 +6746,7 @@
    "1,5 cl maraschino",
    "2 stænk orange bitter"
   ],
-  "m": "Rør alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld gin, maraschino og orange bitter i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/london-town.jpg"
  },
  {
@@ -6758,7 +6758,7 @@
    "1 dl sukker",
    "2,5 dl vand"
   ],
-  "m": "Blend det hele, og hæld over knust is.",
+  "m": "Skær mango i stykker. Kom mango, yoghurt, sukker og vand i en blender. Blend, til det er glat. Fyld glassene med knust is. Hæld lassien over.",
   "g": "billeder/lassi-mango.jpg"
  },
  {
@@ -6771,7 +6771,7 @@
    "En knivspids salt",
    "2 spsk citronsaft"
   ],
-  "m": "Blend det hele, til det skummer. Server koldt.",
+  "m": "Kom yoghurt, vand, sukker, salt og citronsaft i en blender. Blend, til det skummer. Hæld op i glas, og server koldt.",
   "g": "billeder/lassi-sweet.jpg"
  },
  {
@@ -6781,7 +6781,7 @@
    "4,5 cl mørk rom",
    "1,5 cl kaffelikør"
   ],
-  "m": "Hæld rom og kaffelikør i et lavt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et højt glas med is. Hæld rom og kaffelikør over. Rør godt.",
   "g": "billeder/lord-and-lady.jpg"
  },
  {
@@ -6795,7 +6795,7 @@
    "1 æggehvide",
    "Danskvand"
   ],
-  "m": "Ryst det hele undtagen danskvandet med is, og si over i et glas med to isterninger. Fyld op med danskvand, og rør.",
+  "m": "Kom gin, kaffefløde, flormelis, citronsaft og æggehvide i en shaker. Ryst hårdt med is. Læg to isterninger i et glas. Si drinken over isen. Fyld op med danskvand. Rør let.",
   "g": "billeder/lady-love-fizz.jpg"
  },
  {
@@ -6809,7 +6809,7 @@
    "Saft fra ½ citron",
    "Et skvæt cola"
   ],
-  "m": "Hæld det hele undtagen colaen over is i et højt glas. Top med et skvæt cola for farvens skyld, og pynt med en citronskive.",
+  "m": "Fyld et højt glas med is. Hæld vodka, hvid rom, gin, tequila og citronsaft over. Rør rundt. Top med et skvæt cola. Pynt med en citronskive.",
   "g": "billeder/long-island-tea.jpg"
  },
  {
@@ -6833,7 +6833,7 @@
    "2 cl sød vermouth",
    "4,5 cl gin"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld sød vermouth og gin i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/lone-tree-cocktail.jpg"
  },
  {
@@ -6856,7 +6856,7 @@
    "1 dl danskvand",
    "Top op med citronsaft"
   ],
-  "m": "Hæld det hele over is, og rør rundt.",
+  "m": "Fyld et glas med is. Hæld hyldeblomstsaft og vodka over. Fyld op med danskvand. Top med citronsaft. Rør let.",
   "g": "billeder/lemon-elderflower-spritzer.jpg"
  },
  {
@@ -6892,7 +6892,7 @@
    "Et stænk worcestershire sauce",
    "Et stænk sojasovs"
   ],
-  "m": "Giv et koldt glas en saltkant. Bland øl, tomatjuice, limesaft og worcestershire sauce eller chilisauce i glasset.",
+  "m": "Giv et koldt glas en saltkant. Hæld tomatjuice og limesaft i. Tilsæt chilisauce, worcestershire sauce og sojasovs. Rør rundt. Fyld op med øl.",
   "g": "billeder/michelada.jpg"
  },
  {
@@ -6914,7 +6914,7 @@
    "10 dl appelsinjuice",
    "75 cl cola"
   ],
-  "m": "Bland det hele i en stor kande, og rør godt.",
+  "m": "Hæld Southern Comfort og appelsinjuice i en stor kande. Tilsæt cola. Rør let.",
   "g": "billeder/mudslinger.jpg"
  },
  {
@@ -6926,7 +6926,7 @@
    "1 tsk maraschino",
    "2 stænk angostura"
   ],
-  "m": "Rør det hele med is, til det er godt koldt, og si over i et afkølet coupeglas.",
+  "m": "Hæld gin, sød vermouth, maraschino og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et coupeglas.",
   "g": "billeder/martinez-2.jpg"
  },
  {
@@ -6948,7 +6948,7 @@
    "Piña colada-mix",
    "Sour mix"
   ],
-  "m": "Blend piña colada-mix med halvdelen af rommen og is, og daiquiri-mix med resten af rommen og is. Hæld de to lag i samme glas uden at blande dem.",
+  "m": "Blend piña colada-mix med halvdelen af rommen og is. Hæld det op i et glas. Blend sour mix med resten af rommen og is. Hæld det forsigtigt ovenpå, så de to lag ikke blander sig.",
   "g": "billeder/miami-vice.jpg"
  },
  {
@@ -7027,7 +7027,7 @@
    "2 cl hvid crème de menthe",
    "2 cl fløde"
   ],
-  "m": "Giv et cocktailglas en kant af chokoladedrys. Ryst ingredienserne med is, og si over i glasset.",
+  "m": "Giv et cocktailglas en kant af chokoladedrys. Hæld Baileys, hvid crème de menthe og fløde i en shaker. Ryst hårdt med is. Si op i glasset.",
   "g": "billeder/midnight-mint.jpg"
  },
  {
@@ -7038,7 +7038,7 @@
    "9 cl grapejuice",
    "1 stænk angostura"
   ],
-  "m": "Hæld det hele i et lavt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et lavt glas med is. Hæld hvid rom, grapejuice og angostura over. Rør godt.",
   "g": "billeder/monkey-wrench.jpg"
  },
  {
@@ -7063,7 +7063,7 @@
    "6 cl sour mix",
    "Et skvæt sprite"
   ],
-  "m": "Ryst det hele godt med is, og server over is.",
+  "m": "Hæld rom, vodka, gin, blue curaçao og sour mix i en shaker. Ryst hårdt med is. Fyld et glas med is. Si drinken over isen. Top med et skvæt Sprite.",
   "g": "billeder/national-aquarium.jpg"
  },
  {
@@ -7075,7 +7075,7 @@
    "6 cl citronsaft",
    "3 cl danskvand"
   ],
-  "m": "Giv et afkølet cocktailglas en kant af citron og sukker. Rør ingredienserne med is, og si over i glasset.",
+  "m": "Giv et koldt cocktailglas en kant af citron og sukker. Hæld citronvodka, Grand Marnier og citronsaft i et røreglas. Rør med is, til glasset er koldt. Si op i cocktailglasset. Top med danskvand.",
   "g": "billeder/new-york-lemonade.jpg"
  },
  {
@@ -7100,7 +7100,7 @@
    "1,5 cl vodka",
    "3 cl kaffefløde"
   ],
-  "m": "Ryst med is, og si over i et afkølet cocktailglas.",
+  "m": "Hæld hvid kakaolikør, amaretto, triple sec, vodka og kaffefløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/orgasm.jpg"
  },
  {
@@ -7136,7 +7136,7 @@
    "Fløde",
    "Isterninger"
   ],
-  "m": "Hæld over is, og rør.",
+  "m": "Fyld et glas med is. Hæld appelsinjuice, rom og vodka over. Top med fløde. Rør rundt.",
   "g": "billeder/orange-whip.jpg"
  },
  {
@@ -7147,7 +7147,7 @@
    "3 cl triple sec",
    "3 cl appelsinjuice"
   ],
-  "m": "Hæld i et glas, og server som shot.",
+  "m": "Hæld vodka i et glas. Tilsæt triple sec og appelsinjuice. Rør kort. Server som shot.",
   "g": "billeder/orange-crush.jpg"
  },
  {
@@ -7197,7 +7197,7 @@
    "12 cl appelsinjuice",
    "Et skvæt sour mix"
   ],
-  "m": "Blend spiritus og juice med lidt is. Pynt med appelsin og et cocktailbær.",
+  "m": "Kom krydret rom, grenadine, appelsinjuice og sour mix i en blender. Tilsæt lidt is. Blend, til den er glat. Hæld op i et højt glas. Pynt med appelsin og et cocktailbær.",
   "g": "billeder/orange-push-up.jpg"
  },
  {
@@ -7225,7 +7225,7 @@
    "½ tsk espresso",
    "⅛ tsk revet muskatnød"
   ],
-  "m": "Varm det hele op i en gryde under omrøring, til chokoladen er smeltet. Bring det lige i kog, og pisk det skummende.",
+  "m": "Kom mælk, chokolade, appelsinskal, espresso og muskatnød i en gryde. Varm op under omrøring, til chokoladen er smeltet. Bring det lige i kog. Pisk det skummende. Hæld op i krus.",
   "g": "billeder/orange-scented-hot-chocolate.jpg"
  },
  {
@@ -7236,7 +7236,7 @@
    "4 dele abrikoslikør",
    "3 dele appelsinjuice"
   ],
-  "m": "Ryst med is, og si over i et afkølet cocktailglas.",
+  "m": "Hæld gin, abrikoslikør og appelsinjuice i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/paradise.jpg"
  },
  {
@@ -7258,7 +7258,7 @@
    "1 tsk kaffefløde",
    "1 æggehvide"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Kom gin, grenadine, kaffefløde og æggehvide i en shaker. Ryst hårdt med is. Si op i et lavt glas.",
   "g": "billeder/pink-lady.jpg"
  },
  {
@@ -7282,7 +7282,7 @@
    "9 dele portvin",
    "2 dele æggeblomme"
   ],
-  "m": "Ryst med is, og si over i et glas.",
+  "m": "Kom cognac, portvin og æggeblomme i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/porto-flip.jpg"
  },
  {
@@ -7296,7 +7296,7 @@
    "Et stænk ferskenbitter",
    "Mynteblade"
   ],
-  "m": "Rør det hele sammen, og server over knust is med mynte.",
+  "m": "Fyld et glas med knust is. Hæld rom, passionsfrugtlikør, limesaft, passionsfrugtsirup og ferskenbitter over. Rør rundt. Pynt med mynteblade.",
   "g": "billeder/pure-passion.jpg"
  },
  {
@@ -7318,7 +7318,7 @@
    "4,5 cl gin",
    "2 cl hvid kakaolikør"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld gin og hvid kakaolikør i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/poppy-cocktail.jpg"
  },
  {
@@ -7331,7 +7331,7 @@
    "1 æg",
    "Revet muskatnød"
   ],
-  "m": "Ryst det hele undtagen muskatnødden med is, og si over i et glas. Drys muskatnød på toppen.",
+  "m": "Kom portvin, kaffefløde, flormelis og æg i en shaker. Ryst hårdt med is. Si op i et koldt glas. Drys med muskatnød.",
   "g": "billeder/port-wine-flip.jpg"
  },
  {
@@ -7365,7 +7365,7 @@
    "7,5 cl portvin",
    "½ tsk cognac"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld portvin og cognac i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/port-wine-cocktail.jpg"
  },
  {
@@ -7377,7 +7377,7 @@
    "1 del ananasjuice",
    "Isterninger"
   ],
-  "m": "Ryst med is, og si over i et glas.",
+  "m": "Hæld appelsinjuice, æblejuice og ananasjuice i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/pysch-vitamin-light.jpg"
  },
  {
@@ -7388,7 +7388,7 @@
    "2 cl sukkersirup",
    "Fyld op med passionsfrugtjuice"
   ],
-  "m": "Rør det hele sammen i et glas, og pynt med en halv passionsfrugt.",
+  "m": "Hæld vodka og sukkersirup i et glas. Fyld op med passionsfrugtjuice. Rør rundt. Pynt med en halv passionsfrugt.",
   "g": "billeder/passion-fruit-martini.jpg"
  },
  {
@@ -7398,7 +7398,7 @@
    "Et lille stykke ingefær",
    "½ ananas"
   ],
-  "m": "Kom det hele i en blender, og blend det glat.",
+  "m": "Skræl ananas og ingefær, og skær dem i stykker. Kom det i en blender. Blend, til det er glat. Hæld op i et glas.",
   "g": "billeder/pineapple-gingerale-smoothie.jpg"
  },
  {
@@ -7421,7 +7421,7 @@
    "4,5 cl limevodka",
    "1,5 cl sherry"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld kaffelikør, limevodka og sherry i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/queen-bee.jpg"
  },
  {
@@ -7431,7 +7431,7 @@
    "2,5 cl sort sambuca",
    "Appelsinjuice"
   ],
-  "m": "Hæld sambuca i et glas, og hæld appelsinjuice med frugtkød hurtigt i, så det blander sig.",
+  "m": "Hæld sambuca i et glas. Hæld appelsinjuice hurtigt i, så det blander sig. Rør let.",
   "g": "billeder/quick-sand.jpg"
  },
  {
@@ -7442,7 +7442,7 @@
    "3 cl grenadine",
    "Sprite"
   ],
-  "m": "Hæld rødvin og grenadine over is i et højt glas. Fyld op med sprite, og rør.",
+  "m": "Hæld rødvin og grenadine over is i et lavt glas. Fyld op med sprite, og rør.",
   "g": "billeder/queen-charlotte.jpg"
  },
  {
@@ -7453,7 +7453,7 @@
    "4,5 cl gin",
    "1½ tsk bénédictine"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld tør vermouth, gin og Bénédictine i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/queen-elizabeth.jpg"
  },
  {
@@ -7465,7 +7465,7 @@
    "Saft fra ¼ citron",
    "2 tsk hindbærsirup"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld hvid rom, cognac, citronsaft og hindbærsirup i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/quaker-s-cocktail.jpg"
  },
  {
@@ -7476,7 +7476,7 @@
    "1 cl sherry",
    "Saft fra ½ lime"
   ],
-  "m": "Rør med is, og si over i et cocktailglas.",
+  "m": "Hæld hvid rom, sherry og limesaft i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas.",
   "g": "billeder/quarter-deck-cocktail.jpg"
  },
  {
@@ -7490,7 +7490,7 @@
    "1 tsk grenadine",
    "Flormelis"
   ],
-  "m": "Ryst med is, og si over i et afkølet glas.",
+  "m": "Kom tør vermouth, gin, abrikoslikør, citronsaft, grenadine og flormelis i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/rose.jpg"
  },
  {
@@ -7500,7 +7500,7 @@
    "36 cl øl",
    "36 cl sprite"
   ],
-  "m": "Hæld øllen i et stort krus, og tilsæt langsomt sprite.",
+  "m": "Hæld øl i et stort ølglas. Hæld Sprite langsomt i. Rør let.",
   "g": "billeder/radler.jpg"
  },
  {
@@ -7513,7 +7513,7 @@
    "1 appelsin",
    "1 cocktailbær"
   ],
-  "m": "Ryst rom, citronsaft og sukker med is, og si over i et sourglas. Pynt med appelsinskive og et cocktailbær.",
+  "m": "Ryst rom, citronsaft og sukker med is, og si over i et lavt glas. Pynt med appelsinskive og et cocktailbær.",
   "g": "billeder/rum-sour.jpg"
  },
  {
@@ -7525,7 +7525,7 @@
    "1 citronskal",
    "2 tsk vand"
   ],
-  "m": "Rør flormelis ud i vand i et lavt glas. Tilsæt rom og en isterning, rør, og pynt med citronskal.",
+  "m": "Hæld vand i et krus. Tilsæt flormelis, og rør, til det er opløst. Tilsæt rom og en isterning. Rør rundt. Pynt med citronskal.",
   "g": "billeder/rum-toddy.jpg"
  },
  {
@@ -7537,7 +7537,7 @@
    "1 æg",
    "Cola"
   ],
-  "m": "Ryst det hele undtagen colaen med is, og si over i et afkølet højt glas. Fyld op med cola.",
+  "m": "Kom gin, sour mix og æg i en shaker. Ryst hårdt med is. Si op i et lavt glas. Fyld op med cola.",
   "g": "billeder/royal-fizz.jpg"
  },
  {
@@ -7548,7 +7548,7 @@
    "12 cl sprite",
    "1 citron"
   ],
-  "m": "Hæld rom og danskvand i et højt glas næsten fyldt med is, rør, og pynt med en citronbåd.",
+  "m": "Fyld et højt glas med is. Hæld rom over. Fyld op med Sprite. Rør let. Pynt med en citronbåd.",
   "g": "billeder/rum-cooler.jpg"
  },
  {
@@ -7560,7 +7560,7 @@
    "1,5 cl hindbærlikør",
    "3 cl tranebærjuice"
   ],
-  "m": "Hæld det hele over is i et glas, rør, og si over i et nyt glas.",
+  "m": "Hæld canadisk whisky, ferskenlikør, hindbærlikør og tranebærjuice i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas.",
   "g": "billeder/royal-flush.jpg"
  },
  {
@@ -7596,7 +7596,7 @@
    "Citronsaft",
    "Ginger ale"
   ],
-  "m": "Rør sukkersirup og citronsaft sammen i et højt glas med is, og fyld op med ginger ale.",
+  "m": "Fyld et højt glas med is. Hæld sukkersirup og citronsaft over. Rør rundt. Fyld op med ginger ale.",
   "g": "billeder/rail-splitter.jpg"
  },
  {
@@ -7621,7 +7621,7 @@
    "1 æg",
    "Danskvand"
   ],
-  "m": "Ryst det hele undtagen danskvandet med is, og si over i et højt glas med to isterninger. Fyld op med danskvand, og rør.",
+  "m": "Kom gin, citronsaft, flormelis og æg i en shaker. Ryst hårdt med is. Læg to isterninger i et højt glas. Si drinken over isen. Fyld op med danskvand. Rør let.",
   "g": "billeder/royal-gin-fizz.jpg"
  },
  {
@@ -7633,7 +7633,7 @@
    "1 tsk flormelis",
    "Revet muskatnød"
   ],
-  "m": "Ryst det hele undtagen muskatnødden med is, og si over i et højt glas. Drys muskatnød på toppen.",
+  "m": "Kom hvid rom, mælk og flormelis i en shaker. Ryst hårdt med is. Si op i et højt glas. Drys med muskatnød.",
   "g": "billeder/rum-milk-punch.jpg"
  },
  {
@@ -7665,7 +7665,7 @@
    "12 cl sprite",
    "Isterninger"
   ],
-  "m": "Hæld hindbærvodka og danskvand i et højt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et stort glas med is. Hæld hindbærvodka over. Fyld op med Sprite. Rør let.",
   "g": "billeder/raspberry-cooler.jpg"
  },
  {
@@ -7677,7 +7677,7 @@
    "1 cl sukkersirup",
    "2,5 cl citronsaft"
   ],
-  "m": "Hæld ingredienserne i et højt glas med is, og top med mousserende vin.",
+  "m": "Fyld et højt glas med is. Hæld vodka, crème de cassis, sukkersirup og citronsaft over. Rør rundt. Top med mousserende vin.",
   "g": "billeder/russian-spring-punch.jpg"
  },
  {
@@ -7693,7 +7693,7 @@
    "3 cl melonlikør",
    "3 cl kokosrom"
   ],
-  "m": "Hæld det hele over is i et meget højt glas, og rør.",
+  "m": "Fyld et meget højt glas med is. Hæld rom, vodka, tequila, gin og triple sec over. Tilsæt hindbærlikør, melonlikør og kokosrom. Rør rundt.",
   "g": "billeder/radioactive-long-island-iced-tea.jpg"
  },
  {
@@ -7705,7 +7705,7 @@
    "⅓ del cola",
    "⅓ del appelsinjuice"
   ],
-  "m": "Bland det hele, og server iskoldt.",
+  "m": "Hæld rødvin og ferskenlikør i et koldt glas. Tilsæt appelsinjuice. Fyld op med cola. Rør let, og server iskoldt.",
   "g": "billeder/smut.jpg"
  },
  {
@@ -7716,7 +7716,7 @@
    "4 cl campari",
    "Danskvand"
   ],
-  "m": "Byg drinken over is i et vinglas, og pynt med en appelsinskive.",
+  "m": "Fyld et lavt glas med is. Hæld campari over. Hæld prosecco i. Top med danskvand. Rør forsigtigt. Pynt med en appelsinskive.",
   "g": "billeder/spritz.jpg"
  },
  {
@@ -7727,7 +7727,7 @@
    "3 cl amaretto",
    "3 cl kaffefløde"
   ],
-  "m": "Ryst godt med knust is, og si over i et cocktailglas.",
+  "m": "Hæld cognac, amaretto og kaffefløde i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/scooter.jpg"
  },
  {
@@ -7741,7 +7741,7 @@
    "Et stænk angostura",
    "Appelsinskal"
   ],
-  "m": "Rør med is, og si over i et afkølet lavt glas med frisk is. Pres en appelsinskal over drinken.",
+  "m": "Hæld vodka, Amaro Montenegro, portvin, blodappelsin og angostura i et røreglas. Rør med is, til glasset er koldt. Fyld et lavt glas med is. Si drinken over isen. Pres en appelsinskal over drinken.",
   "g": "billeder/snowday.jpg"
  },
  {
@@ -7764,7 +7764,7 @@
    "1 del whiskey",
    "3 cl bourbon"
   ],
-  "m": "Hæld lige dele whiskey og bourbon i et shotglas, og flyd lidt bourbon ovenpå.",
+  "m": "Hæld bourbon og whiskey i et shotglas. Flyd lidt bourbon ovenpå.",
   "g": "billeder/shot-gun.jpg"
  },
  {
@@ -7775,7 +7775,7 @@
    "3 cl appelsinjuice",
    "3 cl sour mix"
   ],
-  "m": "Ryst med is, og si over i et afkølet sourglas.",
+  "m": "Hæld abrikoslikør, appelsinjuice og sour mix i en shaker. Ryst hårdt med is. Si op i et lavt glas.",
   "g": "billeder/stone-sour.jpg"
  },
  {
@@ -7788,7 +7788,7 @@
    "½ skive citron",
    "1 cocktailbær"
   ],
-  "m": "Ryst whisky, limesaft og flormelis med is, og si over i et sourglas. Pynt med en halv citronskive og et cocktailbær.",
+  "m": "Ryst whisky, limesaft og flormelis med is, og si over i et lavt glas. Pynt med en halv citronskive og et cocktailbær.",
   "g": "billeder/scotch-sour.jpg"
  },
  {
@@ -7798,7 +7798,7 @@
    "8 cl chokoladelikør",
    "Mælk"
   ],
-  "m": "Hæld chokoladelikør i et glas, og tilsæt mælk efter smag.",
+  "m": "Hæld chokoladelikør i et glas. Fyld op med mælk efter smag. Rør rundt.",
   "g": "billeder/sweet-tooth.jpg"
  },
  {
@@ -7811,7 +7811,7 @@
    "1 æg",
    "Revet muskatnød"
   ],
-  "m": "Ryst det hele undtagen muskatnødden med is, og si over i et glas. Drys muskatnød på toppen.",
+  "m": "Kom sherry, kaffefløde, flormelis og æg i en shaker. Ryst hårdt med is. Si op i et koldt glas. Drys med muskatnød.",
   "g": "billeder/sherry-flip.jpg"
  },
  {
@@ -7821,7 +7821,7 @@
    "4,5 cl cognac",
    "4,5 cl anislikør"
   ],
-  "m": "Ryst med is, og si over i et cognacglas.",
+  "m": "Hæld cognac og anislikør i en shaker. Ryst hårdt med is. Si op i et cognacglas.",
   "g": "billeder/sol-y-sombra.jpg"
  },
  {
@@ -7833,7 +7833,7 @@
    "Grenadine",
    "Appelsinjuice"
   ],
-  "m": "Hæld vodka over is i et højt glas, og fyld op med juice og fløde. Hæld grenadine forsigtigt ned langs kanten, så den lægger sig i bunden. Pynt med appelsin og jordbær.",
+  "m": "Fyld et højt glas med is. Hæld vodka over. Fyld op med juice og fløde. Rør let. Hæld grenadine forsigtigt ned langs kanten, så den lægger sig i bunden. Pynt med appelsin og jordbær.",
   "g": "billeder/san-francisco.jpg"
  },
  {
@@ -7860,7 +7860,7 @@
    "Mælk",
    "Revet muskatnød"
   ],
-  "m": "Ryst sherry, flormelis og æg med is, og si over i et højt glas. Fyld op med mælk, rør, og drys muskatnød på toppen.",
+  "m": "Ryst sherry, flormelis og æg med is, og si over i et vinglas. Fyld op med mælk, rør, og drys muskatnød på toppen.",
   "g": "billeder/sherry-eggnog.jpg"
  },
  {
@@ -7871,7 +7871,7 @@
    "1 banan",
    "1 spsk honning"
   ],
-  "m": "Blend det hele, til det er glat, og hæld i høje glas.",
+  "m": "Skær banan i stykker. Kom banan, mælk og honning i en blender. Blend, til det er glat. Hæld op i høje glas.",
   "g": "billeder/sweet-bananas.jpg"
  },
  {
@@ -7898,7 +7898,7 @@
    "3 cl hvidvin",
    "3 cl appelsinjuice"
   ],
-  "m": "Ryst alle ingredienser med is, og si over i et cocktailglas.",
+  "m": "Hæld skotsk whisky, hvidvin og appelsinjuice i en shaker. Ryst hårdt med is. Si op i et lavt glas.",
   "g": "billeder/thriller.jpg"
  },
  {
@@ -7911,7 +7911,7 @@
    "Top op med ananasjuice",
    "Top op med limesaft"
   ],
-  "m": "Bland spiritussen, og top med ananas- og limesaft.",
+  "m": "Hæld mørk rom, campari og bananlikør i et glas. Rør rundt. Top med ananasjuice og limesaft.",
   "g": "billeder/the-galah.jpg"
  },
  {
@@ -7922,7 +7922,7 @@
    "3 cl sød vermouth",
    "1,5 cl grøn Chartreuse"
   ],
-  "m": "Rør med is, og si over i et afkølet glas. Pres en appelsinskal over drinken.",
+  "m": "Hæld irsk whiskey, sød vermouth og grøn Chartreuse i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt glas. Pres en appelsinskal over drinken.",
   "g": "billeder/tipperary.jpg"
  },
  {
@@ -7933,7 +7933,7 @@
    "2 cl amaretto",
    "Et skvæt ananasjuice"
   ],
-  "m": "Ryst med is, og si over i et shotglas.",
+  "m": "Hæld bourbon, amaretto og ananasjuice i en shaker. Ryst hårdt med is. Si op i et shotglas.",
   "g": "billeder/turkeyball.jpg"
  },
  {
@@ -7957,7 +7957,7 @@
    "1 spsk citronsaft",
    "1 stænk selleri-salt"
   ],
-  "m": "Blend det hele, til det er glat, og hæld i høje glas.",
+  "m": "Kom tomatjuice, citronsaft og selleri-salt i en blender. Blend, til det er glat. Hæld op i høje glas.",
   "g": "billeder/tomato-tang.jpg"
  },
  {
@@ -7967,7 +7967,7 @@
    "3 dele Grand Marnier",
    "1 del kaffe"
   ],
-  "m": "Hæld Grand Marnier i en kop, og fyld op med kaffe.",
+  "m": "Hæld Grand Marnier i en kop. Fyld op med kaffe. Rør rundt.",
   "g": "billeder/talos-coffee.jpg"
  },
  {
@@ -7979,7 +7979,7 @@
    "12 cl amaretto",
    "Flødeskum"
   ],
-  "m": "Bland kaffe, whiskey og amaretto, og top med fløde.",
+  "m": "Hæld whiskey og amaretto i to krus. Fyld op med kaffe. Rør rundt. Top med flødeskum.",
   "g": "billeder/tennesee-mud.jpg"
  },
  {
@@ -7992,7 +7992,7 @@
    "2 stænk angostura",
    "Appelsinskal"
   ],
-  "m": "Rør det hele undtagen appelsinskallen med is, og si over i et cocktailglas. Pynt med appelsinskal.",
+  "m": "Hæld tør vermouth, gin, anis og angostura i et røreglas. Rør med is, til glasset er koldt. Si op i et lavt glas. Pynt med appelsinskal.",
   "g": "billeder/turf-cocktail.jpg"
  },
  {
@@ -8042,7 +8042,7 @@
    "Fløde",
    "Kardemomme"
   ],
-  "m": "Bryg stærk kaffe med lidt kardemomme, søde den, mens den er varm, og afkøl den hurtigt. Server over is i et højt glas med fløde på toppen.",
+  "m": "Bryg stærk kaffe med lidt kardemomme. Rør sukker i, mens kaffen er varm. Køl kaffen hurtigt ned. Fyld et højt glas med is. Hæld kaffen over. Top med fløde.",
   "g": "billeder/thai-iced-coffee.jpg"
  },
  {
@@ -8065,7 +8065,7 @@
    "1 del southern comfort",
    "Et skvæt sour mix"
   ],
-  "m": "Ryst det hele godt med is, og si over i et glas.",
+  "m": "Hæld whiskylikør, kirsebærlikør, Southern Comfort og sour mix i en shaker. Ryst hårdt med is. Si op i et koldt glas.",
   "g": "billeder/texas-rattlesnake.jpg"
  },
  {
@@ -8076,7 +8076,7 @@
    "1,5 cl sød vermouth",
    "1,5 cl cognac"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld gin, sød vermouth og cognac i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/victor.jpg"
  },
  {
@@ -8089,7 +8089,7 @@
    "1 tsk flormelis",
    "1 æggehvide"
   ],
-  "m": "Ryst med is, og si over i et lavt glas med is.",
+  "m": "Kom hvid rom, sød vermouth, citronsaft, flormelis og æggehvide i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/vesuvio.jpg"
  },
  {
@@ -8099,7 +8099,7 @@
    "6 cl mørk rom",
    "1,5 cl kirsebærlikør"
   ],
-  "m": "Hæld rom og kirsebærlikør i et lavt glas næsten fyldt med is, og rør godt.",
+  "m": "Fyld et lavt glas med is. Hæld rom og kirsebærlikør over. Rør godt.",
   "g": "billeder/veteran.jpg"
  },
  {
@@ -8110,7 +8110,7 @@
    "3 cl ahornsirup",
    "3 cl citronsaft"
   ],
-  "m": "Ryst med is, og si over i et lavt glas med is.",
+  "m": "Hæld hvid rom, ahornsirup og citronsaft i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen.",
   "g": "billeder/van-vleet.jpg"
  },
  {
@@ -8123,7 +8123,7 @@
    "Isterninger",
    "Revet muskatnød"
   ],
-  "m": "Blend det hele undtagen muskatnødden. Hæld i et stort vinglas, og drys muskatnød på toppen.",
+  "m": "Kom vodka, kaffefløde og limonade i en blender. Tilsæt isterninger. Blend, til den er glat. Hæld op i et højt glas. Drys med muskatnød.",
   "g": "billeder/vodka-fizz.jpg"
  },
  {
@@ -8135,7 +8135,7 @@
    "1 skive citronskal",
    "Isterninger"
   ],
-  "m": "Kom 6-7 isterninger i et højt glas, hæld vodka og lemonade i, og rør. Pynt med en citronskive og evt. mynte.",
+  "m": "Kom 6-7 isterninger i et lavt glas, hæld vodka og lemonade i, og rør. Pynt med en citronskive og evt. mynte.",
   "g": "billeder/vodka-lemon.jpg"
  },
  {
@@ -8167,7 +8167,7 @@
    "2 cl crème de cassis",
    "Danskvand"
   ],
-  "m": "Rør vermouth og crème de cassis med is i et højt glas. Fyld op med danskvand, og rør igen.",
+  "m": "Rør vermouth og crème de cassis med is i et lavt glas. Fyld op med danskvand, og rør igen.",
   "g": "billeder/vermouth-cassis.jpg"
  },
  {
@@ -8180,7 +8180,7 @@
    "1 tsk flormelis",
    "1 skive appelsin"
   ],
-  "m": "Ryst det hele undtagen appelsinskiven med is, og si over i et højt glas med is. Pynt med appelsinskive.",
+  "m": "Kom vodka, citronsaft, druejuice og flormelis i en shaker. Ryst hårdt med is. Fyld et højt glas med is. Si drinken over isen. Pynt med appelsinskive.",
   "g": "billeder/victory-collins.jpg"
  },
  {
@@ -8191,7 +8191,7 @@
    "1 spsk appelsinjuice",
    "2 stænk orange bitter"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld abrikoslikør, appelsinjuice og orange bitter i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/valencia-cocktail.jpg"
  },
  {
@@ -8201,7 +8201,7 @@
    "4,5 cl skotsk whisky",
    "3 cl hvidvin"
   ],
-  "m": "Hæld whisky i et vinglas uden is. Tilsæt hvidvin. Rør kort.",
+  "m": "Hæld whisky i et lavt glas uden is. Tilsæt hvidvin. Rør kort.",
   "g": "billeder/whisky-mac.jpg"
  },
  {
@@ -8226,7 +8226,7 @@
    "1,5 cl rosmarinsirup",
    "Et stænk salt"
   ],
-  "m": "Giv glasset en saltkant. Ryst ingredienserne med is, og si over frisk is.",
+  "m": "Giv et glas en kant af salt. Hæld tequila, campari, limesaft, appelsinjuice og rosmarinsirup i en shaker. Ryst hårdt med is. Fyld glasset med frisk is. Si drinken over isen.",
   "g": "billeder/winter-rita.jpg"
  },
  {
@@ -8264,7 +8264,7 @@
    "2 cl gin",
    "1 spsk ananasjuice"
   ],
-  "m": "Ryst med is, og si over i et cocktailglas.",
+  "m": "Hæld triple sec, gin og ananasjuice i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/waikiki-beachcomber.jpg"
  },
  {
@@ -8276,7 +8276,7 @@
    "1,5 cl triple sec",
    "1,5 cl limesaft"
   ],
-  "m": "Ryst med is, og si over i et afkølet cocktailglas.",
+  "m": "Hæld hvid rom, Galliano, triple sec og limesaft i en shaker. Ryst hårdt med is. Si op i et koldt cocktailglas.",
   "g": "billeder/yellow-bird.jpg"
  },
  {
@@ -8287,7 +8287,7 @@
    "2,5 dl frugt",
    "Isterninger"
   ],
-  "m": "Blend det hele med rigeligt is, til det er glat, og hæld i høje glas.",
+  "m": "Kom yoghurt og frugt i en blender. Tilsæt rigeligt isterninger. Blend, til det er glat. Hæld op i høje glas.",
   "g": "billeder/yoghurt-cooler.jpg"
  },
  {
@@ -8324,7 +8324,7 @@
    "Root beer",
    "Isterninger"
   ],
-  "m": "Rør sambuca og root beer sammen, og tilsæt is.",
+  "m": "Hæld sambuca i et glas. Tilsæt isterninger. Fyld op med root beer. Rør let.",
   "g": "billeder/zambeer.jpg"
  },
  {
@@ -8344,7 +8344,7 @@
    "1,5 cl Jägermeister",
    "1,5 cl root beer"
   ],
-  "m": "Bland sammen, og nyd.",
+  "m": "Hæld Jägermeister i et shotglas. Fyld op med root beer. Rør kort.",
   "g": "billeder/zenmeister.jpg"
  },
  {
@@ -8355,7 +8355,7 @@
    "4 cl vodka",
    "Fyld op med danskvand"
   ],
-  "m": "Fyld et glas med is, og sæt et sugerør i. Lag hindbærlikør i bunden, så vodka og til sidst danskvand.",
+  "m": "Fyld et glas med is, og sæt et sugerør i. Hæld hindbærlikør i bunden. Hæld vodka forsigtigt ovenpå. Fyld op med danskvand.",
   "g": "billeder/zipperhead.jpg"
  },
  {
@@ -8367,7 +8367,7 @@
    "Isterninger",
    "Citron"
   ],
-  "m": "Hæld cointreau over is, tilsæt citron- eller limesaft, rør let, og kom citron- eller limeskiver i.",
+  "m": "Fyld et glas med is. Hæld Cointreau og citronsaft over. Rør let. Skær citron i skiver, og kom dem i.",
   "g": "billeder/zizi-coin-coin.jpg"
  },
  {
@@ -8389,7 +8389,7 @@
    "4 cl vodka",
    "4 cl appelsinjuice"
   ],
-  "m": "Blend med is, og server i et vinglas.",
+  "m": "Kom mørk rom, hvid rom, vodka og appelsinjuice i en blender. Tilsæt is. Blend, til den er glat. Hæld op i et højt glas.",
   "g": "billeder/155-belmont.jpg"
  },
  {
@@ -8399,7 +8399,7 @@
    "48 cl pilsner",
    "4,5 cl tequila"
   ],
-  "m": "Kom shotglasset med tequila i et ølglas, og fyld op med øl.",
+  "m": "Hæld tequila i et shotglas. Sæt shotglasset ned i et stort ølglas. Fyld op med pilsner.",
   "g": "billeder/110-in-the-shade.jpg"
  },
  {
@@ -8415,7 +8415,7 @@
    "3 cl kokoslikør",
    "2,5 dl vaniljeis"
   ],
-  "m": "Blend det hele, til det er glat. Pynt evt. med chokoladespåner.",
+  "m": "Kom kokosrom, hvid rom, overproof rom, mørk kakaolikør, Cointreau, mælk, kokoslikør og vaniljeis i en blender. Blend, til det er glat. Hæld op i et højt glas. Pynt evt. med chokoladespåner.",
   "g": "billeder/151-florida-bushwacker.jpg"
  },
  {
@@ -8427,7 +8427,7 @@
    "1,5 cl pebermyntesnaps",
    "1,5 cl overproof rom"
   ],
-  "m": "Ryst med is, og hæld i et glas.",
+  "m": "Hæld kanelsnaps, Jägermeister, pebermyntesnaps og overproof rom i en shaker. Ryst hårdt med is. Si op i et glas.",
   "g": "billeder/24k-nightmare.jpg"
  },
  {
@@ -8465,7 +8465,7 @@
    "6 cl ferskenvodka",
    "Cola"
   ],
-  "m": "Bland sammen, og nyd.",
+  "m": "Fyld et glas med is. Hæld ferskenvodka over. Fyld op med cola. Rør let.",
   "g": "billeder/410-gone.jpg"
  },
  {
@@ -8510,7 +8510,7 @@
    "12 cl sprite",
    "2 cl citronsaft"
   ],
-  "m": "Hæld gin og sprite i et glas med is, og smag til med citronsaft.",
+  "m": "Fyld et glas med is. Hæld gin over. Fyld op med Sprite. Smag til med citronsaft. Rør let.",
   "g": "billeder/69-special.jpg"
  },
  {
@@ -8533,7 +8533,7 @@
    "3 cl tranebærjuice",
    "Top op med sprite"
   ],
-  "m": "Fyld et højt glas med is. Hæld vodka, limesirup og tranebærjuice i, og fyld op med sprite. Pynt med lime.",
+  "m": "Fyld et lavt glas med is. Hæld vodka, limesirup og tranebærjuice i, og fyld op med sprite. Pynt med lime.",
   "g": "billeder/747-drink.jpg"
  },
  {
@@ -8545,7 +8545,7 @@
    "Et skvæt jordbærlikør",
    "3 cl appelsinjuice"
   ],
-  "m": "Rør det hele med is, og si over i et cocktailglas. Pynt med en jordbærskive.",
+  "m": "Hæld citronvodka, orange curaçao, jordbærlikør og appelsinjuice i et røreglas. Rør med is, til glasset er koldt. Si op i et koldt cocktailglas. Pynt med en jordbærskive.",
   "g": "billeder/9-1-2-weeks.jpg"
  },
  {
@@ -8643,7 +8643,7 @@
    "Faxe Kondi",
    "Big Lick"
   ],
-  "m": "Frys Faxe Kondi til isterninger dagen før. Blend isterningerne af Faxe Kondi med vodka og Big Lick. Server med det samme.",
+  "m": "Frys Faxe Kondi til isterninger dagen før. Kom isterningerne af Faxe Kondi i en blender med vodka og Big Lick. Blend til slush. Hæld op i et højt glas. Server med det samme.",
   "g": "billeder/big-lick-slush-ice.jpg"
  },
  {
@@ -8672,7 +8672,7 @@
    "Isterninger",
    "evt. blåt surt slik"
   ],
-  "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et glas med frisk is. Pynt med blåt surt slik.",
+  "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et lavt glas med frisk is. Pynt med blåt surt slik.",
   "g": "billeder/lyseroed-bamse.jpg"
  },
  {
@@ -8687,7 +8687,7 @@
    "4,5 cl tequila eller hvid rom",
    "Isterninger"
   ],
-  "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et glas med frisk is.",
+  "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et lavt glas med frisk is.",
   "g": "billeder/ildraeven.jpg"
  },
  {
@@ -8748,7 +8748,7 @@
    "Ginger beer",
    "Isterninger"
   ],
-  "m": "Fyld et glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss sirup i, og rør. Top med ginger beer.",
+  "m": "Fyld et højt glas med is. Hæld yuzujuice, limesaft, habanero-bitter og candyfloss sirup i, og rør. Top med ginger beer.",
   "g": "billeder/blaa-habanero.jpg"
  },
  {
@@ -8778,7 +8778,7 @@
    "Candyfloss-sodavand",
    "Isterninger"
   ],
-  "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et glas. Top med candyfloss-sodavand.",
+  "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et højt glas. Top med candyfloss-sodavand.",
   "g": "billeder/candyfloss-spiren.jpg"
  },
  {
@@ -8793,7 +8793,7 @@
    "Grøn æblelikør",
    "Isterninger"
   ],
-  "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst.",
+  "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et lavt glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst.",
   "g": "billeder/junglekongen.jpg"
  },
  {
@@ -8835,7 +8835,7 @@
    "Isterninger",
    "evt. ananasskive"
   ],
-  "m": "Blend ananasjuice og kokoscreme med rigeligt is. Hæld op i et glas. Pynt med en ananasskive.",
+  "m": "Blend ananasjuice og kokoscreme med rigeligt is. Hæld op i et højt glas. Pynt med en ananasskive.",
   "g": "billeder/pina-colada-uden-rom.jpg"
  },
  {
@@ -8850,7 +8850,7 @@
    "Isterninger",
    "evt. ananasskive"
   ],
-  "m": "Blend ananasjuice, kokoscreme, bananpuré og citronsaft med is. Hæld op i et glas. Pynt med en ananasskive.",
+  "m": "Blend ananasjuice, kokoscreme, bananpuré og citronsaft med is. Hæld op i et højt glas. Pynt med en ananasskive.",
   "g": "billeder/bananacolada.jpg"
  },
  {
@@ -8863,7 +8863,7 @@
    "Isterninger",
    "evt. tørret limeskive"
   ],
-  "m": "Fyld et glas med is. Hæld alkoholfri gin i, og top med tonic. Pynt med en limeskive.",
+  "m": "Fyld et højt glas med is. Hæld alkoholfri gin i, og top med tonic. Pynt med en limeskive.",
   "g": "billeder/alkoholfri-gin-tonic.jpg"
  },
  {
@@ -8893,7 +8893,7 @@
    "Ginger beer",
    "evt. tørret citronskive"
   ],
-  "m": "Ryst karamel-æblesirup, citronsaft, æblemost og angostura med is. Brug også bourbon eller krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med en citronskive.",
+  "m": "Ryst karamel-æblesirup, citronsaft, æblemost og angostura med is. Brug også bourbon eller krydret rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med ginger beer. Pynt med en citronskive.",
   "g": "billeder/efteraarsaeble.jpg"
  },
  {
@@ -8908,7 +8908,7 @@
    "Sprite eller Faxe Kondi",
    "evt. cocktailbær"
   ],
-  "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær.",
+  "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et vandglas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær.",
   "g": "billeder/blaa-pigge.jpg"
  },
  {
@@ -8924,7 +8924,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let i en shaker sammen med alkoholfri bourbon. Tilsæt daddelsirup, citronsaft, ferskenpuré og is. Ryst godt. Hæld over i et lavt glas. Top med danskvand.",
+  "m": "Mos mynte let i en shaker sammen med alkoholfri bourbon. Tilsæt daddelsirup, citronsaft, ferskenpuré og is. Ryst godt. Hæld over i et højt glas. Top med danskvand.",
   "g": "billeder/alkoholfri-peach-bourbon-smash.jpg"
  },
  {
@@ -8970,7 +8970,7 @@
    "2 kugler vaniljeis",
    "evt. mandler"
   ],
-  "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et glas. Pynt med mandler.",
+  "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et højt glas. Pynt med mandler.",
   "g": "billeder/vaniljepindsvin.jpg"
  },
  {
@@ -9031,7 +9031,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med hyldeblomstsirup i et vinglas. Fyld glasset med is. Top med lige dele alkoholfri prosecco og danskvand.",
+  "m": "Mos mynte let med hyldeblomstsirup i et højt glas. Fyld glasset med is. Top med lige dele alkoholfri prosecco og danskvand.",
   "g": "billeder/alkoholfri-hugo.jpg"
  },
  {
@@ -9075,7 +9075,7 @@
    "Gul energidrik",
    "evt. cocktailbær"
   ],
-  "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med gul energidrik. Pynt med et cocktailbær.",
+  "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med gul energidrik. Pynt med et cocktailbær.",
   "g": "billeder/lynmusen.jpg"
  },
  {
@@ -9106,7 +9106,7 @@
    "Sprite eller Faxe Kondi",
    "evt. tørret ananas"
   ],
-  "m": "Ryst ananasjuice, blue Curaçao sirup, grøn æblesirup og citronsaft med is. Brug også citronvodka eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med Sprite eller Faxe Kondi. Pynt med tørret ananas.",
+  "m": "Ryst ananasjuice, blue Curaçao sirup, grøn æblesirup og citronsaft med is. Brug også citronvodka eller vodka, hvis den skal have alkohol. Hæld over i et vandglas. Top med Sprite eller Faxe Kondi. Pynt med tørret ananas.",
   "g": "billeder/groen-helt.jpg"
  },
  {
@@ -9164,7 +9164,7 @@
    "Isterninger",
    "Sprite eller Faxe Kondi"
   ],
-  "m": "Ryst ananaspuré, citronsaft og honningsirup med is. Si over i et glas. Top med Sprite eller Faxe Kondi.",
+  "m": "Ryst ananaspuré, citronsaft og honningsirup med is. Si over i et højt glas. Top med Sprite eller Faxe Kondi.",
   "g": "billeder/paaskekylling.jpg"
  },
  {
@@ -9178,7 +9178,7 @@
    "Isterninger",
    "evt. tørret blodappelsin"
   ],
-  "m": "Fyld et vinglas med is. Hæld alkoholfri campari i. Top med lige dele alkoholfri prosecco og danskvand. Pynt med tørret blodappelsin.",
+  "m": "Fyld et højt glas med is. Hæld alkoholfri campari i. Top med lige dele alkoholfri prosecco og danskvand. Pynt med tørret blodappelsin.",
   "g": "billeder/alkoholfri-campari-spritz.jpg"
  },
  {
@@ -9190,7 +9190,7 @@
    "1 sukkerknald",
    "Angostura"
   ],
-  "m": "Fyld et champagneglas næsten op med alkoholfri prosecco. Gennemblød en sukkerknald med angostura. Læg sukkerknalden i glasset.",
+  "m": "Læg en sukkerknald i et cocktailglas. Dryp angostura på den. Fyld langsomt op med alkoholfri prosecco.",
   "g": "billeder/alkoholfri-champagnecocktail.jpg"
  },
  {
@@ -9235,7 +9235,7 @@
    "Ginger beer",
    "evt. appelsinskal"
   ],
-  "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ginger beer. Pynt med appelsinskal.",
+  "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med ginger beer. Pynt med appelsinskal.",
   "g": "billeder/ildhalen.jpg"
  },
  {
@@ -9280,7 +9280,7 @@
    "Tonic",
    "evt. kiwi"
   ],
-  "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med en halv kiwi.",
+  "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med en halv kiwi.",
   "g": "billeder/blaa-skildpadde.jpg"
  },
  {
@@ -9296,7 +9296,7 @@
    "Candyfloss-sodavand",
    "evt. kiwi"
   ],
-  "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med candyfloss-sodavand. Pynt med en halv kiwi.",
+  "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med candyfloss-sodavand. Pynt med en halv kiwi.",
   "g": "billeder/baerskildpadden.jpg"
  },
  {
@@ -9311,7 +9311,7 @@
    "Isterninger",
    "evt. kiwi"
   ],
-  "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et stort glas. Pynt med kiwi.",
+  "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et højt glas. Pynt med kiwi.",
   "g": "billeder/skildpaddeshake.jpg"
  },
  {
@@ -9403,7 +9403,7 @@
    "Ferskensodavand",
    "evt. cocktailbær"
   ],
-  "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ferskensodavand. Pynt med cocktailbær.",
+  "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med ferskensodavand. Pynt med cocktailbær.",
   "g": "billeder/bistikket.jpg"
  },
  {
@@ -9507,7 +9507,7 @@
    "Tonic",
    "evt. candyfloss"
   ],
-  "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med candyfloss.",
+  "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med candyfloss.",
   "g": "billeder/lilla-pigge.jpg"
  },
  {
@@ -9538,7 +9538,7 @@
    "Tonic",
    "evt. æblestykker"
   ],
-  "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et lavt glas. Top med tonic. Pynt med æblestykker.",
+  "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med æblestykker.",
   "g": "billeder/lilla-konge.jpg"
  },
  {
@@ -9583,7 +9583,7 @@
    "Lemonade med brus",
    "evt. appelsinskal"
   ],
-  "m": "Ryst hvid tranebærjuice, blå candyfloss sirup, blåbærsirup og citronsaft med is. Hæld over i et lavt glas. Top med lemonade med brus. Pynt med appelsinskal.",
+  "m": "Ryst hvid tranebærjuice, blå candyfloss sirup, blåbærsirup og citronsaft med is. Hæld over i et vandglas. Top med lemonade med brus. Pynt med appelsinskal.",
   "g": "billeder/blaabaernaebdyret.jpg"
  },
  {
@@ -9692,7 +9692,7 @@
    "Knust is",
    "evt. brombær"
   ],
-  "m": "Ryst alkoholfri gin, citronsaft og sukkersirup med is. Si over i et glas med knust is. Hæld brombærsirup ovenpå. Pynt med brombær.",
+  "m": "Ryst alkoholfri gin, citronsaft og sukkersirup med is. Si over i et lavt glas med knust is. Hæld brombærsirup ovenpå. Pynt med brombær.",
   "g": "billeder/alkoholfri-bramble.jpg"
  },
  {
@@ -9749,7 +9749,7 @@
    "Ferskenpuré",
    "Alkoholfri prosecco"
   ],
-  "m": "Kom ferskenpuré i et champagneglas. Top med alkoholfri prosecco. Rør forsigtigt fra bunden.",
+  "m": "Kom ferskenpuré i et cocktailglas. Top med alkoholfri prosecco. Rør forsigtigt fra bunden.",
   "g": "billeder/alkoholfri-bellini.jpg"
  },
  {
@@ -9783,7 +9783,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med limesaft i et glas. Tilsæt hvid te, falernum-sirup, ananaspuré, angostura og sukkersirup. Fyld op med is. Top med danskvand, og rør.",
+  "m": "Mos mynte let med limesaft i et højt glas. Tilsæt hvid te, falernum-sirup, ananaspuré, angostura og sukkersirup. Fyld op med is. Top med danskvand, og rør.",
   "g": "billeder/mojito-uden-rom.jpg"
  },
  {
@@ -9799,7 +9799,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Ryst pæremarmelade, hyldeblomstsirup, ingefærpuré og yuzujuice med is. Si over i et vinglas. Top med alkoholfri prosecco og danskvand.",
+  "m": "Ryst pæremarmelade, hyldeblomstsirup, ingefærpuré og yuzujuice med is. Si over i et højt glas. Top med alkoholfri prosecco og danskvand.",
   "g": "billeder/paerespritz.jpg"
  },
  {
@@ -9813,7 +9813,7 @@
    "Karamelsauce",
    "evt. muskatnød"
   ],
-  "m": "Hæld karamelsirup i et ølkrus. Fyld næsten op med vaniljesodavand. Pisk fløde let med karamelsauce. Hæld fløden langsomt ovenpå over en ske. Drys med muskatnød.",
+  "m": "Hæld karamelsirup i et vandglas. Fyld næsten op med vaniljesodavand. Pisk fløde let med karamelsauce. Hæld fløden langsomt ovenpå over en ske. Drys med muskatnød.",
   "g": "billeder/karameloel-uden-alkohol.jpg"
  },
  {
@@ -9890,7 +9890,7 @@
    "Mangosodavand",
    "evt. chilisaltkant"
   ],
-  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst alkoholfri mezcal, mangopuré, agavesirup, ingefær og limesaft med is. Brug almindelig mezcal, hvis den skal have alkohol. Si over i et lavt glas med is. Top med mangosodavand.",
+  "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst alkoholfri mezcal, mangopuré, agavesirup, ingefær og limesaft med is. Brug almindelig mezcal, hvis den skal have alkohol. Si over i et vandglas med is. Top med mangosodavand.",
   "g": "billeder/mango-mezcal.jpg"
  },
  {
@@ -9925,7 +9925,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Mos mynte let med limesaft i et glas. Tilsæt lige meget vandmelonsirup og alkoholfri tequila. Brug 6 cl tequila eller hvid rom, hvis den skal have alkohol. Fyld op med is. Top med danskvand, og rør.",
+  "m": "Mos mynte let med limesaft i et højt glas. Tilsæt lige meget vandmelonsirup og alkoholfri tequila. Brug 6 cl tequila eller hvid rom, hvis den skal have alkohol. Fyld op med is. Top med danskvand, og rør.",
   "g": "billeder/vandmelonmojito.jpg"
  },
  {
@@ -9990,7 +9990,7 @@
    "evt. orangeblomstvand",
    "evt. muskatnød"
   ],
-  "m": "Pisk fløde og flormelis let. Tilsæt citronsaft, appelsinjuice, alkoholfri moscato, citronskal og orangeblomstvand. Pisk det sammen. Hæld op i et glas. Drys med muskatnød.",
+  "m": "Pisk fløde og flormelis let. Tilsæt citronsaft, appelsinjuice, alkoholfri moscato, citronskal og orangeblomstvand. Pisk det sammen. Hæld op i et cocktailglas. Drys med muskatnød.",
   "g": "billeder/alkoholfri-syllabub.jpg"
  },
  {
@@ -10289,7 +10289,7 @@
    "Kakaomælk",
    "Flødeskum"
   ],
-  "m": "Hæld Råstoff Coffee Liqueur i et glas. Fyld op med kakaomælk. Slut med flødeskum. Kan også laves med varm kakaomælk.",
+  "m": "Hæld Råstoff Coffee Liqueur i et højt glas. Fyld op med kakaomælk. Slut med flødeskum. Kan også laves med varm kakaomælk.",
   "g": "billeder/coffio.jpg"
  },
  {
@@ -10343,7 +10343,7 @@
    "Saft fra ½ lime",
    "3 håndfulde isterninger"
   ],
-  "m": "Blend Sprite og limesaft med isterninger. Hæld op i et glas. Hæld Råstoff Salty Caramel over.",
+  "m": "Blend Sprite og limesaft med isterninger. Hæld op i et højt glas. Hæld Råstoff Salty Caramel over.",
   "g": "billeder/frozen-hvid-laeske.jpg"
  },
  {
@@ -10356,7 +10356,7 @@
    "Saft fra ½ lime",
    "3 håndfulde isterninger"
   ],
-  "m": "Blend Råstoff Pure Liquorice, Sprite og limesaft med isterninger. Hæld op i et glas.",
+  "m": "Blend Råstoff Pure Liquorice, Sprite og limesaft med isterninger. Hæld op i et højt glas.",
   "g": "billeder/frozen-kung-fu.jpg"
  },
  {
@@ -10370,7 +10370,7 @@
    "2 cl BARMIX Lime Sirup",
    "2 håndfulde isterninger"
   ],
-  "m": "Hæld Råstoff Strawberry-Rhubarb i et glas. Blend appelsinsodavand, jordbærsirup og limesirup med isterninger. Hæld isblandingen ovenpå.",
+  "m": "Hæld Råstoff Strawberry-Rhubarb i et højt glas. Blend appelsinsodavand, jordbærsirup og limesirup med isterninger. Hæld isblandingen ovenpå.",
   "g": "billeder/frozen-filur.jpg"
  },
  {
@@ -10384,7 +10384,7 @@
    "Lidt limesaft",
    "2 håndfulde isterninger"
   ],
-  "m": "Blend Råstoff Strawberry-Rhubarb, lemon sodavand, sukkersirup og limesaft med isterninger. Hæld op i et glas.",
+  "m": "Blend Råstoff Strawberry-Rhubarb, lemon sodavand, sukkersirup og limesaft med isterninger. Hæld op i et højt glas.",
   "g": "billeder/frozen-astronaut.jpg"
  },
  {
@@ -10399,7 +10399,7 @@
    "1 spsk kogende vand",
    "Isterninger"
   ],
-  "m": "Pisk instant kaffe, rørsukker og kogende vand, til det er halvstift. Kom lidt af kaffeskummet i et glas. Fyld op med is. Hæld Råstoff Salty Caramel og mælk over. Rør rundt. Læg resten af kaffeskummet på toppen.",
+  "m": "Pisk instant kaffe, rørsukker og kogende vand, til det er halvstift. Kom lidt af kaffeskummet i et højt glas. Fyld op med is. Hæld Råstoff Salty Caramel og mælk over. Rør rundt. Læg resten af kaffeskummet på toppen.",
   "g": "billeder/raw-dalgona-caramel.jpg"
  },
  {
@@ -10411,7 +10411,7 @@
    "6 cl mælk",
    "2 kugler vaniljeis"
   ],
-  "m": "Ryst Råstoff Strawberry-Rhubarb og mælk med is. Si over i et stort glas. Læg vaniljeis i.",
+  "m": "Ryst Råstoff Strawberry-Rhubarb og mælk med is. Si over i et højt glas. Læg vaniljeis i.",
   "g": "billeder/strawberry-delight.jpg"
  },
  {
@@ -10436,7 +10436,7 @@
    "2 kugler vaniljeis",
    "evt. jordbær"
   ],
-  "m": "Blend Råstoff Strawberry-Rhubarb og vaniljeis. Hæld op i et glas. Pynt med jordbær.",
+  "m": "Blend Råstoff Strawberry-Rhubarb og vaniljeis. Hæld op i et højt glas. Pynt med jordbær.",
   "g": "billeder/fruity-ice-blend.jpg"
  },
  {
@@ -10513,7 +10513,7 @@
    "Flødeskum",
    "evt. karamelsauce"
   ],
-  "m": "Blend Råstoff Salty Caramel, espresso og mælk med isterninger. Hæld op i et stort glas. Slut med flødeskum. Pynt med karamelsauce.",
+  "m": "Blend Råstoff Salty Caramel, espresso og mælk med isterninger. Hæld op i et højt glas. Slut med flødeskum. Pynt med karamelsauce.",
   "g": "billeder/caramel-frappuccino.jpg"
  },
  {
@@ -10551,7 +10551,7 @@
    "3 kugler chokoladeis",
    "evt. karamelknas"
   ],
-  "m": "Blend Råstoff Salty Caramel og chokoladeis. Hæld op i et stort glas. Pynt med karamelknas.",
+  "m": "Blend Råstoff Salty Caramel og chokoladeis. Hæld op i et højt glas. Pynt med karamelknas.",
   "g": "billeder/raw-caramel-milkshake.jpg"
  },
  {
@@ -10566,7 +10566,7 @@
    "evt. rosmarin",
    "Isterninger"
   ],
-  "m": "Ryst Råstoff Salty Caramel, vodka, mælk og fløde med is. Si over i et højt glas med is. Pynt med rosmarin.",
+  "m": "Ryst Råstoff Salty Caramel, vodka, mælk og fløde med is. Si over i et lavt glas med is. Pynt med rosmarin.",
   "g": "billeder/nordic-white-russian.jpg"
  },
  {
@@ -10579,7 +10579,7 @@
    "evt. karamelknas",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld Råstoff Salty Caramel over. Top med ginger beer. Rør let. Pynt med karamelknas.",
+  "m": "Fyld et vandglas med isterninger. Hæld Råstoff Salty Caramel over. Top med ginger beer. Rør let. Pynt med karamelknas.",
   "g": "billeder/ginger-caramel.jpg"
  },
  {
@@ -10706,7 +10706,7 @@
    "10 cl Danskvand",
    "Isterninger"
   ],
-  "m": "Fyld et stort vinglas med isterninger. Hæld Pure Lemonade over. Top med danskvand. Rør let.",
+  "m": "Fyld et højt glas med isterninger. Hæld Pure Lemonade over. Top med danskvand. Rør let.",
   "g": "billeder/lemon-spritz.jpg"
  },
  {
@@ -10770,7 +10770,7 @@
    "2 cl CUBA Raspberry",
    "Prosecco"
   ],
-  "m": "Hæld Cuba Raspberry i et champagneglas. Top med prosecco.",
+  "m": "Hæld Cuba Raspberry i et cocktailglas. Top med prosecco.",
   "g": "billeder/raspberry-spritzer.jpg"
  },
  {
@@ -11407,7 +11407,7 @@
    "2 cl whisky",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld Cuba Caramel og whisky over.",
+  "m": "Fyld et lavt glas med isterninger. Hæld CUBA Caramel og whisky over. Rør let.",
   "g": "billeder/epo.jpg"
  },
  {
@@ -11513,7 +11513,7 @@
    "6 cl mælk",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld rom, kaffelikør og mælk over.",
+  "m": "Fyld et lavt glas med isterninger. Hæld rom og kaffelikør over. Top med mælk. Rør let.",
   "g": "billeder/white-cuban.jpg"
  },
  {
@@ -11741,7 +11741,7 @@
    "1 æggehvide",
    "Isterninger"
   ],
-  "m": "Ryst gin, lavendelsirup, citronsaft og æggehvide uden is, så det skummer. Ryst igen med is. Si op i et koldt cocktailglas.",
+  "m": "Ryst gin, lavendelsirup, citronsaft og æggehvide uden is, så det skummer. Ryst igen med is. Si op i et lavt glas.",
   "g": "billeder/purple-royal.jpg"
  },
  {
@@ -11849,7 +11849,7 @@
    "evt. appelsinskive",
    "Isterninger"
   ],
-  "m": "Fyld et stort vinglas med isterninger. Hæld kirsebærvermouth over. Top med tonic. Rør let. Pynt med en appelsinskive.",
+  "m": "Fyld et højt glas med isterninger. Hæld kirsebærvermouth over. Top med tonic. Rør let. Pynt med en appelsinskive.",
   "g": "billeder/cherry-spritz.jpg"
  },
  {
@@ -12083,7 +12083,7 @@
    "5 cl Hyldeblomstsodavand",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld hyldeblomstginlikør over. Top med hyldeblomstsodavand. Rør let.",
+  "m": "Fyld et vandglas med isterninger. Hæld hyldeblomstginlikør over. Top med hyldeblomstsodavand. Rør let.",
   "g": "billeder/hyldeblomst-gin-juice.jpg"
  },
  {
@@ -12109,7 +12109,7 @@
    "5 cl Bitter lemon",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld jordbærginlikør over. Top med bitter lemon. Rør let.",
+  "m": "Fyld et vandglas med isterninger. Hæld jordbærginlikør over. Top med bitter lemon. Rør let.",
   "g": "billeder/jordbaerdrink.jpg"
  },
  {
@@ -12161,7 +12161,7 @@
    "evt. limeskal",
    "evt. mynte"
   ],
-  "m": "Frys tonic i en isterningbakke dagen før. Fyld et glas med tonicisterningerne. Hæld gin over. Pynt med limeskal og mynte.",
+  "m": "Frys tonic i en isterningbakke dagen før. Fyld et lavt glas med tonicisterningerne. Hæld gin over. Pynt med limeskal og mynte.",
   "g": "billeder/frozen-mint-gin-tonic.jpg"
  },
  {
@@ -12190,7 +12190,7 @@
    "Salt til kanten",
    "Isterninger"
   ],
-  "m": "Fugt kanten af et glas med lime, og dyp den i salt. Ryst akvavit, triple sec og limesaft med is. Si op i glasset.",
+  "m": "Fugt kanten af et cocktailglas med lime, og dyp den i salt. Ryst akvavit, triple sec og limesaft med is. Si op i glasset.",
   "g": "billeder/vargarita.jpg"
  },
  {
@@ -12230,7 +12230,7 @@
    "evt. mynte og brombær",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld vodka og brombærlikør over. Top med Sprite. Rør let. Pynt med mynte og brombær.",
+  "m": "Fyld et vandglas med isterninger. Hæld vodka og brombærlikør over. Top med Sprite. Rør let. Pynt med mynte og brombær.",
   "g": "billeder/zipper.jpg"
  },
  {
@@ -12425,7 +12425,7 @@
    "1 cl vand",
    "Lidt sukker"
   ],
-  "m": "Bryg espresso, og rør sukker i, mens den er varm. Tilsæt akvavit og vand. Rør rundt.",
+  "m": "Bryg espresso, og hæld den i et krus. Rør sukker i, mens den er varm. Tilsæt akvavit og vand. Rør rundt.",
   "g": "billeder/kaffesnaps.jpg"
  },
  {
@@ -12438,7 +12438,7 @@
    "Danskvand",
    "Isterninger"
   ],
-  "m": "Fyld et stort vinglas med isterninger. Hæld akvavit over. Top med citrussodavand og danskvand. Rør let.",
+  "m": "Fyld et højt glas med isterninger. Hæld akvavit over. Top med citrussodavand og danskvand. Rør let.",
   "g": "billeder/akvavit-spritz.jpg"
  },
  {
@@ -12466,7 +12466,7 @@
    "2 cl akvavit",
    "Lidt sukker"
   ],
-  "m": "Kom sukker i en kop. Hæld varm kaffe over, og rør. Hæld akvavit i.",
+  "m": "Kom sukker i et krus. Hæld varm kaffe over, og rør. Hæld akvavit i.",
   "g": "billeder/kaffepunch.jpg"
  },
  {
@@ -12503,7 +12503,7 @@
    "20 cl Cocio",
    "2 kugler vaniljeis"
   ],
-  "m": "Blend Cocio og vaniljeis. Hæld op i et stort glas.",
+  "m": "Blend Cocio og vaniljeis. Hæld op i et højt glas.",
   "g": "billeder/cocio-milkshake.jpg"
  },
  {
@@ -12516,7 +12516,7 @@
    "1 cl Vaniljesirup",
    "Isterninger"
   ],
-  "m": "Fyld et højt glas med isterninger. Hæld Cocio, 1 espresso og vaniljesirup over.",
+  "m": "Fyld et højt glas med isterninger. Hæld Cocio, espresso og vaniljesirup over. Rør rundt.",
   "g": "billeder/iskaffe-med-cocio.jpg"
  },
  {
@@ -12528,7 +12528,7 @@
    "2 cl Karamelsirup",
    "Isterninger"
   ],
-  "m": "Fyld et lavt glas med isterninger. Hæld Cocio og karamelsirup over.",
+  "m": "Fyld et lavt glas med isterninger. Hæld karamelsirup over. Fyld op med Cocio. Rør rundt.",
   "g": "billeder/karamel-cocio.jpg"
  },
  {
@@ -12547,7 +12547,7 @@
    "½ appelsin",
    "1 flaske Hvidvin"
   ],
-  "m": "Kog æblemost, sukker, kanelstang, kardemommekapsler, ingefær, nelliker, stjerneanis, citron og appelsin op i en gryde. Sluk, og lad det trække. Si krydderierne fra. Tilsæt hvidvin. Varm op uden at koge.",
+  "m": "Kog æblemost, sukker, kanelstang, kardemommekapsler, ingefær, nelliker, stjerneanis, citron og appelsin op i en gryde. Sluk, og lad det trække. Si krydderierne fra. Tilsæt hvidvin. Varm op uden at koge. Hæld op i krus.",
   "g": "billeder/hvid-gloegg.jpg"
  },
  {
@@ -12572,7 +12572,7 @@
    "4 cl Mørk rom",
    "1 tsk brun farin"
   ],
-  "m": "Hæld solbærsaft i et varmefast glas. Hæld kogende vand over. Tilsæt mørk rom og brun farin. Rør, til sukkeret er opløst.",
+  "m": "Hæld solbærsaft i et krus. Hæld kogende vand over. Tilsæt mørk rom og brun farin. Rør, til sukkeret er opløst.",
   "g": "billeder/varm-solbaerrom.jpg"
  },
  {
@@ -12613,7 +12613,7 @@
    "1 vaniljestang",
    "½ flaske Danskvand"
   ],
-  "m": "Skær appelsiner i skiver, og flæk vaniljestang. Bring tranebærjuice, appelsiner, sukker og vaniljestang i kog. Fyld glassene halvt. Top med danskvand lige før servering.",
+  "m": "Skær appelsiner i skiver, og flæk vaniljestang. Bring tranebærjuice, appelsiner, sukker og vaniljestang i kog. Fyld krusene halvt. Top med danskvand lige før servering.",
   "g": "billeder/varm-tranebaertoddy.jpg"
  }
 ]
