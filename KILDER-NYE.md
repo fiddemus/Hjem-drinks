@@ -37,7 +37,7 @@ Mængderne står hos kilderne (1 oz = 3 cl). Beskrivelse og fremgangsmåde er sk
 | Elder Fashioned | [The Educated Barfly på YouTube](https://www.youtube.com/watch?v=73Aqrn6wWrg) |
 | Joy Division | [The Educated Barfly på YouTube](https://www.youtube.com/watch?v=73Aqrn6wWrg) |
 | Dawa | [SLB Drinks på YouTube](https://www.youtube.com/watch?v=UNz1ym6Qg5w) |
-| Spirefrø med vodka | [Jack The Bartender på YouTube](https://www.youtube.com/watch?v=1O16XzHpFWE) |
+| Bulbasaur med vodka | [Jack The Bartender på YouTube](https://www.youtube.com/watch?v=1O16XzHpFWE) |
 
 ## Byttet om, så flaskerne er til at få fat i
 

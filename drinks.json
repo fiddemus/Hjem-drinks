@@ -8661,9 +8661,9 @@
   "g": "billeder/faxe-kondi-punch.jpg"
  },
  {
-  "n": "Lyserød Bamse",
+  "n": "Wigglytuff",
   "c": "Vodka",
-  "d": "Lyserød, sød og syrlig med kirsebær. Efter Jack The Bartender. Pokemon: Wigglytuff.",
+  "d": "Lyserød, sød og syrlig med kirsebær. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl hvid tranebærjuice",
    "3 cl grenadine",
@@ -8673,12 +8673,12 @@
    "evt. blåt surt slik"
   ],
   "m": "Ryst tranebærjuice, grenadine, citronsaft og kirsebærvodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et lavt glas med frisk is. Pynt med blåt surt slik.",
-  "g": "billeder/lyseroed-bamse.jpg"
+  "g": "billeder/wigglytuff.jpg"
  },
  {
-  "n": "Ildræven",
+  "n": "Ninetales",
   "c": "Tequila",
-  "d": "Gylden med passionsfrugt og ingefær. Efter Jack The Bartender. Pokemon: Ninetales.",
+  "d": "Gylden med passionsfrugt og ingefær. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl appelsinjuice",
    "2 cl passionsfrugtpuré",
@@ -8688,12 +8688,12 @@
    "Isterninger"
   ],
   "m": "Ryst appelsinjuice, passionsfrugtpuré, ingefærpuré, citronsaft og tequila med is. Udelad tequilaen, hvis den skal være alkoholfri. Si over i et lavt glas med frisk is.",
-  "g": "billeder/ildraeven.jpg"
+  "g": "billeder/ninetales.jpg"
  },
  {
-  "n": "Blå Flagermus",
+  "n": "Zubat",
   "c": "Vodka",
-  "d": "Knaldblå og syrlig. Efter Jack The Bartender. Pokemon: Zubat.",
+  "d": "Knaldblå og syrlig. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl hvid tranebærjuice",
    "3 cl blue Curaçao-sirup",
@@ -8702,7 +8702,7 @@
    "Isterninger"
   ],
   "m": "Ryst tranebærjuice, blue curaçao sirup, limesaft og vodka med is. Udelad vodkaen, hvis den skal være alkoholfri. Si over i et koldt cocktailglas.",
-  "g": "billeder/blaa-flagermus.jpg"
+  "g": "billeder/zubat.jpg"
  },
  {
   "n": "Hvid Cosmopolitan",
@@ -8767,9 +8767,9 @@
   "g": "billeder/alkoholfri-espresso-martini.jpg"
  },
  {
-  "n": "Candyfloss-spiren",
+  "n": "Ivysaur",
   "c": "Vodka",
-  "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender. Pokemon: Ivysaur.",
+  "d": "Blå, sød og frugtig med hindbær. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl hindbærvodka",
    "3 cl blå candyfloss-sirup",
@@ -8779,12 +8779,12 @@
    "Isterninger"
   ],
   "m": "Ryst hindbærvodka, candyfloss sirup, limesaft og litchipuré med is. Hæld over i et højt glas. Top med candyfloss-sodavand.",
-  "g": "billeder/candyfloss-spiren.jpg"
+  "g": "billeder/ivysaur.jpg"
  },
  {
-  "n": "Junglekongen",
+  "n": "Venusaur",
   "c": "Gin",
-  "d": "Syrlig og lagdelt med grønt æble. Efter Jack The Bartender. Pokemon: Venusaur.",
+  "d": "Syrlig og lagdelt med grønt æble. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "3 cl gin",
    "2 cl blue curaçao",
@@ -8794,12 +8794,12 @@
    "Isterninger"
   ],
   "m": "Ryst gin, blue curaçao, yuzujuice og tranebærjuice med is. Brug citronvodka i stedet for gin, hvis den skal være sødere. Hæld over i et lavt glas. Hæld æblelikør langsomt over bagsiden af en ske, så den lægger sig øverst.",
-  "g": "billeder/junglekongen.jpg"
+  "g": "billeder/venusaur.jpg"
  },
  {
-  "n": "Kobraen",
+  "n": "Arbok",
   "c": "Alkoholfri",
-  "d": "Litchi og citrus med blå te på toppen. Efter Jack The Bartender. Pokemon: Arbok.",
+  "d": "Litchi og citrus med blå te på toppen. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl lemonade",
    "1,5 cl limesaft",
@@ -8809,12 +8809,12 @@
    "evt. tørret blodappelsin"
   ],
   "m": "Ryst lemonade, limesaft og litchisirup med is. Brug også 6 cl gin eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Top med ærteblomst-te. Pynt med tørret blodappelsin.",
-  "g": "billeder/kobraen.jpg"
+  "g": "billeder/arbok.jpg"
  },
  {
-  "n": "Rævekilling",
+  "n": "Vulpix",
   "c": "Alkoholfri",
-  "d": "Røget te med fersken og citron. Efter Jack The Bartender. Pokemon: Vulpix.",
+  "d": "Røget te med fersken og citron. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl røget lapsang souchong-te",
    "3 cl ferskenpuré",
@@ -8823,7 +8823,7 @@
    "evt. tørret appelsin"
   ],
   "m": "Ryst røget lapsang souchong-te, ferskenpuré og citronsaft med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret appelsin.",
-  "g": "billeder/raevekilling.jpg"
+  "g": "billeder/vulpix.jpg"
  },
  {
   "n": "Piña Colada uden rom",
@@ -8867,9 +8867,9 @@
   "g": "billeder/alkoholfri-gin-tonic.jpg"
  },
  {
-  "n": "Blå Dronning",
+  "n": "Nidoqueen",
   "c": "Alkoholfri",
-  "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender. Pokemon: Nidoqueen.",
+  "d": "Æble og appelsin, let syrlig. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl æblejuice",
    "1,5 cl blue Curaçao-sirup",
@@ -8878,7 +8878,7 @@
    "evt. tørret ananas"
   ],
   "m": "Ryst æblejuice, blue Curaçao sirup og citronsaft med is. Brug også vodka, tequila eller hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med tørret ananas.",
-  "g": "billeder/blaa-dronning.jpg"
+  "g": "billeder/nidoqueen.jpg"
  },
  {
   "n": "Efterårsæble",
@@ -8897,9 +8897,9 @@
   "g": "billeder/efteraarsaeble.jpg"
  },
  {
-  "n": "Blå Pigge",
+  "n": "Nidorina",
   "c": "Alkoholfri",
-  "d": "Sød, blå og med brus. Efter Jack The Bartender. Pokemon: Nidorina.",
+  "d": "Sød, blå og med brus. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "3 cl blå candyfloss-sirup",
    "3 cl limesaft",
@@ -8909,7 +8909,7 @@
    "evt. cocktailbær"
   ],
   "m": "Ryst blå candyfloss sirup, limesaft og lemonade med is. Brug også hindbærvodka eller vodka, hvis den skal have alkohol. Hæld over i et vandglas. Top med Sprite eller Faxe Kondi. Pynt med et cocktailbær.",
-  "g": "billeder/blaa-pigge.jpg"
+  "g": "billeder/nidorina.jpg"
  },
  {
   "n": "Alkoholfri Peach Bourbon Smash",
@@ -8928,9 +8928,9 @@
   "g": "billeder/alkoholfri-peach-bourbon-smash.jpg"
  },
  {
-  "n": "Litchimusen",
+  "n": "Nidoran (hun)",
   "c": "Alkoholfri",
-  "d": "Litchi, lime og te. Efter Jack The Bartender. Pokemon: Nidoran♀.",
+  "d": "Litchi, lime og te. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl kold litchite",
    "2 cl litchisirup",
@@ -8940,7 +8940,7 @@
    "evt. blåt surt slik"
   ],
   "m": "Ryst kold litchite, litchisirup, blue Curaçao sirup og limesaft med is. Brug også hindbærvodka, gin eller hvid rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med blåt surt slik.",
-  "g": "billeder/litchimusen.jpg"
+  "g": "billeder/nidoran-hun.jpg"
  },
  {
   "n": "Alkoholfri Long Island Iced Tea",
@@ -8961,9 +8961,9 @@
   "g": "billeder/alkoholfri-long-island-iced-tea.jpg"
  },
  {
-  "n": "Vaniljepindsvin",
+  "n": "Sandslash",
   "c": "Alkoholfri",
-  "d": "Milkshake med passionsfrugt. Efter Jack The Bartender. Pokemon: Sandslash.",
+  "d": "Milkshake med passionsfrugt. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "7,5 cl lemonade",
    "3 cl passionsfrugtpuré",
@@ -8971,7 +8971,7 @@
    "evt. mandler"
   ],
   "m": "Blend lemonade, passionsfrugtpuré og vaniljeis. Brug også 4,5-6 cl vaniljevodka eller hvid rom, hvis den skal have alkohol. Hæld op i et højt glas. Pynt med mandler.",
-  "g": "billeder/vaniljepindsvin.jpg"
+  "g": "billeder/sandslash.jpg"
  },
  {
   "n": "Alkoholfri Cosmopolitan",
@@ -8991,9 +8991,9 @@
   "g": "billeder/alkoholfri-cosmopolitan.jpg"
  },
  {
-  "n": "Sandmusen",
+  "n": "Sandshrew",
   "c": "Alkoholfri",
-  "d": "Tropisk med appelsin. Efter Jack The Bartender. Pokemon: Sandshrew.",
+  "d": "Tropisk med appelsin. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl appelsinjuice",
    "3 cl passionsfrugtpuré",
@@ -9002,7 +9002,7 @@
    "evt. æbleskiver"
   ],
   "m": "Ryst appelsinjuice, passionsfrugtpuré og citronsaft med is. Brug også lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med æbleskiver.",
-  "g": "billeder/sandmusen.jpg"
+  "g": "billeder/sandshrew.jpg"
  },
  {
   "n": "Alkoholfri Negroni",
@@ -9035,9 +9035,9 @@
   "g": "billeder/alkoholfri-hugo.jpg"
  },
  {
-  "n": "Tordenhale",
+  "n": "Raichu",
   "c": "Alkoholfri",
-  "d": "Ananas og fersken. Efter Jack The Bartender. Pokemon: Raichu.",
+  "d": "Ananas og fersken. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl ananasjuice",
    "3 cl ferskenpuré",
@@ -9046,7 +9046,7 @@
    "evt. citronskal"
   ],
   "m": "Ryst ananasjuice, ferskenpuré og citronsaft med is. Brug også 6 cl lys eller mørk rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med citronskal.",
-  "g": "billeder/tordenhale.jpg"
+  "g": "billeder/raichu.jpg"
  },
  {
   "n": "Alkoholfri French 75",
@@ -9064,9 +9064,9 @@
   "g": "billeder/alkoholfri-french-75.jpg"
  },
  {
-  "n": "Lynmusen",
+  "n": "Pikachu",
   "c": "Alkoholfri",
-  "d": "Mango, ananas og energi. Efter Jack The Bartender. Pokemon: Pikachu.",
+  "d": "Mango, ananas og energi. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "4,5 cl ananasjuice",
    "3 cl mangopuré",
@@ -9076,12 +9076,12 @@
    "evt. cocktailbær"
   ],
   "m": "Ryst ananasjuice, mangopuré og citronsaft med is. Brug også 4,5-6 cl hvid rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med gul energidrik. Pynt med et cocktailbær.",
-  "g": "billeder/lynmusen.jpg"
+  "g": "billeder/pikachu.jpg"
  },
  {
-  "n": "Violslangen",
+  "n": "Ekans",
   "c": "Alkoholfri",
-  "d": "Syrlig med viol og yuzu. Efter Jack The Bartender. Pokemon: Ekans.",
+  "d": "Syrlig med viol og yuzu. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "3 cl tranebærjuice",
    "1,5 cl alkoholfri blue curaçao",
@@ -9091,7 +9091,7 @@
    "evt. citronskal"
   ],
   "m": "Ryst tranebærjuice, alkoholfri blue curaçao, violsirup og yuzujuice med is. Brug også hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med citronskal.",
-  "g": "billeder/violslangen.jpg"
+  "g": "billeder/ekans.jpg"
  },
  {
   "n": "Grøn Helt",
@@ -9126,9 +9126,9 @@
   "g": "billeder/hindbaer-og-enebaer.jpg"
  },
  {
-  "n": "Røghøgen",
+  "n": "Fearow",
   "c": "Alkoholfri",
-  "d": "Røget, bitter og syrlig. Efter Jack The Bartender. Pokemon: Fearow.",
+  "d": "Røget, bitter og syrlig. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "6 cl røget lapsang souchong-te",
    "1,5 cl farinsirup",
@@ -9138,7 +9138,7 @@
    "evt. tørret blodappelsin"
   ],
   "m": "Ryst røget lapsang souchong-te, farinsirup, limesaft og alkoholfri campari med is. Brug whisky i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med tørret blodappelsin.",
-  "g": "billeder/roeghoegen.jpg"
+  "g": "billeder/fearow.jpg"
  },
  {
   "n": "Alkoholfri Honey Deuce",
@@ -9209,9 +9209,9 @@
   "g": "billeder/alkoholfri-whiskey-sour.jpg"
  },
  {
-  "n": "Spirefrø",
+  "n": "Bulbasaur",
   "c": "Alkoholfri",
-  "d": "Ananas og lime, blågrøn. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Bulbasaur.",
+  "d": "Ananas og lime, blågrøn. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Ananasjuice",
    "Alkoholfri blue curaçao",
@@ -9220,12 +9220,12 @@
    "evt. mynte"
   ],
   "m": "Ryst ananasjuice, alkoholfri blue curaçao og limesaft med is. Brug også 3 cl vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med mynte.",
-  "g": "billeder/spirefroe.jpg"
+  "g": "billeder/bulbasaur.jpg"
  },
  {
-  "n": "Ildhalen",
+  "n": "Charmander",
   "c": "Alkoholfri",
-  "d": "Mango, ananas og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charmander.",
+  "d": "Mango, ananas og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Mangopuré",
    "Ananasjuice",
@@ -9236,12 +9236,12 @@
    "evt. appelsinskal"
   ],
   "m": "Ryst mangopuré, ananasjuice, ingefærsirup og citronsaft med is. Brug også 4,5 cl krydret rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med ginger beer. Pynt med appelsinskal.",
-  "g": "billeder/ildhalen.jpg"
+  "g": "billeder/charmander.jpg"
  },
  {
-  "n": "Chiliøglen",
+  "n": "Charmeleon",
   "c": "Alkoholfri",
-  "d": "Passionsfrugt med styrke. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charmeleon.",
+  "d": "Passionsfrugt med styrke. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Passionsfrugtpuré",
    "Citronsaft",
@@ -9250,12 +9250,12 @@
    "Granatæble-appelsinsodavand"
   ],
   "m": "Ryst passionsfrugtpuré, citronsaft og habanerosirup med is. Brug også 4,5 cl hindbærvodka, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med granatæble-appelsinsodavand.",
-  "g": "billeder/chilioeglen.jpg"
+  "g": "billeder/charmeleon.jpg"
  },
  {
-  "n": "Ferskendragen",
+  "n": "Charizard",
   "c": "Alkoholfri",
-  "d": "Fersken, te og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Charizard.",
+  "d": "Fersken, te og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Ferskenpuré",
    "Kold sort te",
@@ -9265,12 +9265,12 @@
    "evt. chilisaltkant"
   ],
   "m": "Fugt kanten af glasset, og dyp den i chilisalt. Ryst ferskenpuré, kold sort te, citronsaft og appelsinjuice med is. Brug bourbon i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas.",
-  "g": "billeder/ferskendragen.jpg"
+  "g": "billeder/charizard.jpg"
  },
  {
-  "n": "Blå Skildpadde",
+  "n": "Squirtle",
   "c": "Alkoholfri",
-  "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Squirtle.",
+  "d": "Urtet med hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Alkoholfri gin",
    "Blue Curaçao-sirup",
@@ -9281,12 +9281,12 @@
    "evt. kiwi"
   ],
   "m": "Ryst alkoholfri gin, blue Curaçao sirup, hyldeblomstsirup og citronsaft med is. Brug almindelig gin, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med en halv kiwi.",
-  "g": "billeder/blaa-skildpadde.jpg"
+  "g": "billeder/squirtle.jpg"
  },
  {
-  "n": "Bærskildpadden",
+  "n": "Wartortle",
   "c": "Alkoholfri",
-  "d": "Blåbær, hindbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Wartortle.",
+  "d": "Blåbær, hindbær og candyfloss. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Alkoholfri hvid rom",
    "Blåbærsirup",
@@ -9297,12 +9297,12 @@
    "evt. kiwi"
   ],
   "m": "Ryst alkoholfri hvid rom, blåbærsirup, hindbærsirup og citronsaft med is. Brug krydret rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med candyfloss-sodavand. Pynt med en halv kiwi.",
-  "g": "billeder/baerskildpadden.jpg"
+  "g": "billeder/wartortle.jpg"
  },
  {
-  "n": "Skildpaddeshake",
+  "n": "Blastoise",
   "c": "Alkoholfri",
-  "d": "Isshake med litchi og kokos. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Blastoise.",
+  "d": "Isshake med litchi og kokos. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Blå is",
    "Kokosvand",
@@ -9312,12 +9312,12 @@
    "evt. kiwi"
   ],
   "m": "Blend blå is, kokosvand, litchipuré og blommebitter med is. Brug også vodka eller hindbærvodka, hvis den skal have alkohol. Hæld op i et tiki-glas. Pynt med kiwi.",
-  "g": "billeder/skildpaddeshake.jpg"
+  "g": "billeder/blastoise.jpg"
  },
  {
-  "n": "Matchalarven",
+  "n": "Caterpie",
   "c": "Alkoholfri",
-  "d": "Matcha, pandan og tamarind. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Caterpie.",
+  "d": "Matcha, pandan og tamarind. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Matcha",
    "Pandansirup",
@@ -9327,12 +9327,12 @@
    "evt. appelsinskal"
   ],
   "m": "Ryst matcha, pandansirup, limesaft og tamarindsirup med is. Brug også rom, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med appelsinskal.",
-  "g": "billeder/matchalarven.jpg"
+  "g": "billeder/caterpie.jpg"
  },
  {
-  "n": "Kiwipuppen",
+  "n": "Metapod",
   "c": "Alkoholfri",
-  "d": "Kiwi, pære og hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Metapod.",
+  "d": "Kiwi, pære og hyldeblomst. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Kiwipuré",
    "Hyldeblomstsirup",
@@ -9344,12 +9344,12 @@
    "evt. limeskal"
   ],
   "m": "Ryst kiwipuré, hyldeblomstsirup, limesaft, pærejuice og mint-bitter med is. Brug også vodka eller gin, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med danskvand. Pynt med limeskal.",
-  "g": "billeder/kiwipuppen.jpg"
+  "g": "billeder/metapod.jpg"
  },
  {
-  "n": "Solbærsommerfugl",
+  "n": "Butterfree",
   "c": "Alkoholfri",
-  "d": "Litchi, solbær og viol. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Butterfree.",
+  "d": "Litchi, solbær og viol. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Litchijuice",
    "Solbærsirup",
@@ -9359,12 +9359,12 @@
    "evt. hindbær og litchi"
   ],
   "m": "Ryst litchijuice, solbærsirup, limesaft og violsirup med is. Brug også hindbærvodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med hindbær og litchi.",
-  "g": "billeder/solbaersommerfugl.jpg"
+  "g": "billeder/butterfree.jpg"
  },
  {
-  "n": "Lavendellarven",
+  "n": "Weedle",
   "c": "Alkoholfri",
-  "d": "Brombær, lavendel og mynte. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Weedle.",
+  "d": "Brombær, lavendel og mynte. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Brombærsirup",
    "Citronsaft",
@@ -9374,12 +9374,12 @@
    "Isterninger"
   ],
   "m": "Mos mynte let i en shaker med brombærsirup, citronsaft og lavendelsirup. Brug også vodka, gin, hvid rom eller tequila, hvis den skal have alkohol. Tilsæt is, og ryst. Si over i et koldt cocktailglas. Top med lemonade med brus.",
-  "g": "billeder/lavendellarven.jpg"
+  "g": "billeder/weedle.jpg"
  },
  {
-  "n": "Tamarindpuppen",
+  "n": "Kakuna",
   "c": "Alkoholfri",
-  "d": "Røget te med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Kakuna.",
+  "d": "Røget te med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Røget lapsang souchong-te",
    "Citronsaft",
@@ -9388,12 +9388,12 @@
    "Isterninger"
   ],
   "m": "Ryst røget lapsang souchong-te, citronsaft, tamarind og ingefærpuré med is. Brug scotch eller mezcal i stedet for te, hvis den skal have alkohol. Hæld over i et lavt glas.",
-  "g": "billeder/tamarindpuppen.jpg"
+  "g": "billeder/kakuna.jpg"
  },
  {
-  "n": "Bistikket",
+  "n": "Beedrill",
   "c": "Alkoholfri",
-  "d": "Ananas, fersken og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Beedrill.",
+  "d": "Ananas, fersken og ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Ananasjuice",
    "Ferskensirup",
@@ -9404,12 +9404,12 @@
    "evt. cocktailbær"
   ],
   "m": "Ryst ananasjuice, ferskensirup, citronsaft og ingefærpuré med is. Brug også tequila eller rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med ferskensodavand. Pynt med cocktailbær.",
-  "g": "billeder/bistikket.jpg"
+  "g": "billeder/beedrill.jpg"
  },
  {
-  "n": "Agurkefuglen",
+  "n": "Pidgey",
   "c": "Alkoholfri",
-  "d": "Kokos, fersken og agurk. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgey.",
+  "d": "Kokos, fersken og agurk. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Kokosekstrakt",
    "Ferskensirup",
@@ -9420,12 +9420,12 @@
    "evt. lavendel"
   ],
   "m": "Ryst kokosekstrakt, ferskensirup, agurkesirup, habanerosirup og limesaft med is. Brug også tequila, lys rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med lavendel.",
-  "g": "billeder/agurkefuglen.jpg"
+  "g": "billeder/pidgey.jpg"
  },
  {
-  "n": "Ferskenfuglen",
+  "n": "Pidgeotto",
   "c": "Alkoholfri",
-  "d": "Ferskente med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgeotto.",
+  "d": "Ferskente med ingefær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Kold ferskente",
    "Ingefærsirup",
@@ -9433,12 +9433,12 @@
    "Isterninger"
   ],
   "m": "Ryst kold ferskente, ingefærsirup og citronsaft med is. Brug også 4,5 cl ferskenvodka og 1,5 cl amaretto, hvis den skal have alkohol. Hæld over i et lavt glas.",
-  "g": "billeder/ferskenfuglen.jpg"
+  "g": "billeder/pidgeotto.jpg"
  },
  {
-  "n": "Jasminfuglen",
+  "n": "Pidgeot",
   "c": "Alkoholfri",
-  "d": "Blomstret med litchi og mandel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Pidgeot.",
+  "d": "Blomstret med litchi og mandel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Kold jasminte",
    "Litchipuré",
@@ -9449,12 +9449,12 @@
    "evt. tørret blodappelsin"
   ],
   "m": "Ryst kold jasminte, litchipuré, orgeat og limesaft med is. Brug lys rom eller gin i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas. Top med litchisodavand. Pynt med tørret blodappelsin.",
-  "g": "billeder/jasminfuglen.jpg"
+  "g": "billeder/pidgeot.jpg"
  },
  {
-  "n": "Lilla Rotte",
+  "n": "Rattata",
   "c": "Alkoholfri",
-  "d": "Viol, brombær og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Rattata.",
+  "d": "Viol, brombær og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Hvid tranebærjuice",
    "Violsirup",
@@ -9463,12 +9463,12 @@
    "Isterninger"
   ],
   "m": "Ryst hvid tranebærjuice, violsirup, brombærsirup og citronsaft med is. Hæld over i et lavt glas.",
-  "g": "billeder/lilla-rotte.jpg"
+  "g": "billeder/rattata.jpg"
  },
  {
-  "n": "Røgrotten",
+  "n": "Raticate",
   "c": "Alkoholfri",
-  "d": "Røget te med dadler. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Raticate.",
+  "d": "Røget te med dadler. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Røget lapsang souchong-te",
    "Daddelsirup",
@@ -9477,12 +9477,12 @@
    "Isterninger"
   ],
   "m": "Ryst røget lapsang souchong-te, daddelsirup, ingefærpuré og citronsaft med is. Brug scotch eller bourbon i stedet for te, hvis den skal have alkohol. Si over i et koldt cocktailglas.",
-  "g": "billeder/roegrotten.jpg"
+  "g": "billeder/raticate.jpg"
  },
  {
-  "n": "Efterårsspurven",
+  "n": "Spearow",
   "c": "Alkoholfri",
-  "d": "Pære, æble og karamel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Spearow.",
+  "d": "Pære, æble og karamel. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Pærejuice",
    "Karamel-æblesirup",
@@ -9492,12 +9492,12 @@
    "evt. æbleskal"
   ],
   "m": "Ryst pærejuice, karamel-æblesirup, citronsaft og angostura med is. Brug også krydret rom, hvis den skal have alkohol. Si over i et koldt cocktailglas. Pynt med æbleskal.",
-  "g": "billeder/efteraarsspurven.jpg"
+  "g": "billeder/spearow.jpg"
  },
  {
-  "n": "Lilla Pigge",
+  "n": "Nidoran (han)",
   "c": "Alkoholfri",
-  "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidoran♂.",
+  "d": "Candyfloss og tranebær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Blå candyfloss-sirup",
    "Tranebærjuice",
@@ -9508,12 +9508,12 @@
    "evt. candyfloss"
   ],
   "m": "Ryst blå candyfloss sirup, tranebærjuice, hvid te og citronsaft med is. Brug 4,5 cl gin i stedet for te, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med candyfloss.",
-  "g": "billeder/lilla-pigge.jpg"
+  "g": "billeder/nidoran-han.jpg"
  },
  {
-  "n": "Violhornet",
+  "n": "Nidorino",
   "c": "Alkoholfri",
-  "d": "Drue, viol og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidorino.",
+  "d": "Drue, viol og appelsin. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Hvid druejuice",
    "Violsirup",
@@ -9523,12 +9523,12 @@
    "evt. blåt surt slik"
   ],
   "m": "Ryst hvid druejuice, violsirup, blue Curaçao sirup og citronsaft med is. Brug også 6 cl gin, tequila, rom eller vodka, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med blåt surt slik.",
-  "g": "billeder/violhornet.jpg"
+  "g": "billeder/nidorino.jpg"
  },
  {
-  "n": "Lilla Konge",
+  "n": "Nidoking",
   "c": "Alkoholfri",
-  "d": "Tyggegummi og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Nidoking.",
+  "d": "Tyggegummi og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Lemonade",
    "Tyggegummisirup",
@@ -9539,12 +9539,12 @@
    "evt. æblestykker"
   ],
   "m": "Ryst lemonade, tyggegummisirup, jordbærsirup og limesaft med is. Brug også vodka, tequila eller hvid rom, hvis den skal have alkohol. Hæld over i et vandglas. Top med tonic. Pynt med æblestykker.",
-  "g": "billeder/lilla-konge.jpg"
+  "g": "billeder/nidoking.jpg"
  },
  {
-  "n": "Månefeen",
+  "n": "Clefairy",
   "c": "Alkoholfri",
-  "d": "Ananas og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Clefairy.",
+  "d": "Ananas og jordbær. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Ananasjuice",
    "Jordbærsirup",
@@ -9553,12 +9553,12 @@
    "evt. cocktailbær"
   ],
   "m": "Ryst ananasjuice, jordbærsirup og citronsaft med is. Brug også 4,5-6 cl lys spiritus, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med cocktailbær.",
-  "g": "billeder/maanefeen.jpg"
+  "g": "billeder/clefairy.jpg"
  },
  {
-  "n": "Brombærfeen",
+  "n": "Clefable",
   "c": "Alkoholfri",
-  "d": "Hindbær, brombær og citrus. Jack The Bartender oplyser ikke mål, så smag til. Pokemon: Clefable.",
+  "d": "Hindbær, brombær og citrus. Jack The Bartender oplyser ikke mål, så smag til. Pokemon-drink.",
   "i": [
    "Lemonade",
    "Limesaft",
@@ -9568,7 +9568,7 @@
    "evt. brombær"
   ],
   "m": "Ryst lemonade, limesaft, hindbærpuré og brombærsirup med is. Brug også vodka, hvid rom, gin eller tequila, hvis den skal have alkohol. Hæld over i et lavt glas. Pynt med brombær.",
-  "g": "billeder/brombaerfeen.jpg"
+  "g": "billeder/clefable.jpg"
  },
  {
   "n": "Blåbærnæbdyret",
@@ -13123,9 +13123,9 @@
   "g": "billeder/dawa.jpg"
  },
  {
-  "n": "Spirefrø med vodka",
+  "n": "Bulbasaur med vodka",
   "c": "Vodka",
-  "d": "Spirefrø med alkohol og fulde mål. Efter Jack The Bartender. Pokemon: Bulbasaur.",
+  "d": "Bulbasaur med alkohol og fulde mål. Efter Jack The Bartender. Pokemon-drink.",
   "i": [
    "3 cl vodka",
    "6 cl ananasjuice",
@@ -13135,6 +13135,6 @@
    "Isterninger"
   ],
   "m": "Hæld vodka, ananasjuice, blue curaçao og limesaft i en shaker. Ryst hårdt med is. Fyld et lavt glas med is. Si drinken over isen. Pynt med evt. mynte.",
-  "g": "billeder/spirefroe-med-vodka.jpg"
+  "g": "billeder/bulbasaur-med-vodka.jpg"
  }
 ]

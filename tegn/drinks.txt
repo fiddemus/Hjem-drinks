@@ -7,67 +7,67 @@ Vodka Exotica | tiki | ffd36b f59a2e | appelsin mynte | is brus
 Click Mix | highball | b5682d 4a1d10 |  | is brus
 Big Lick Slush Ice | highball | f7a6d0 e2559f |  | knust
 Faxe Kondi Punch | tiki | f8ec9a efcf4e | citron agurk | is brus
-Lyserød Bamse | whisky | ff9fc0 ec5a8c | slik | is
-Ildræven | whisky | ffb43c ef6a1c |  | is
-Blå Flagermus | cocktail | 3fb4ff 1450c8 |  |
+Wigglytuff | whisky | ff9fc0 ec5a8c | slik | is
+Ninetales | whisky | ffb43c ef6a1c |  | is
+Zubat | cocktail | 3fb4ff 1450c8 |  |
 Hvid Cosmopolitan | cocktail | fdf3e6 f6dcd0 | tranebaer |
 Vintermojito | highball | ffffff e9f2ea | mynte tranebaer | is brus
 Blå Habanero | highball | 7fd8ff 2a86e0 |  | is brus
 Alkoholfri Espresso Martini | cocktail | 5a3118 1d0d06 | boenner | skum
-Candyfloss-spiren | highball | a9dcff 6f8cf0 |  | is brus
-Junglekongen | whisky | 9be04a 58c89a 2b78d8 |  | is lag
-Kobraen | whisky | 4a4fc8 a58fe0 f4efc4 | blod | is lag
-Rævekilling | cocktail | f2a65a c56a28 | appelsin |
+Ivysaur | highball | a9dcff 6f8cf0 |  | is brus
+Venusaur | whisky | 9be04a 58c89a 2b78d8 |  | is lag
+Arbok | whisky | 4a4fc8 a58fe0 f4efc4 | blod | is lag
+Vulpix | cocktail | f2a65a c56a28 | appelsin |
 Piña Colada uden rom | tiki | fffbe8 fdeeb4 | ananas baer | skum
 Bananacolada | tiki | fff4c0 fbdc78 | ananas | skum
 Alkoholfri Gin & Tonic | highball | f4fbff d5e9f2 | lime | is brus
-Blå Dronning | whisky | 58c8d8 1c7fb8 | ananas | is
+Nidoqueen | whisky | 58c8d8 1c7fb8 | ananas | is
 Efterårsæble | vand | f0b04c b8651f | citron | is brus
-Blå Pigge | vand | 8fdcff 3a9af0 | baer | is brus
+Nidorina | vand | 8fdcff 3a9af0 | baer | is brus
 Alkoholfri Peach Bourbon Smash | highball | f8bd6e d98232 | mynte | is brus
-Litchimusen | cocktail | b5e6f0 5ab6dc | slik |
+Nidoran (hun) | cocktail | b5e6f0 5ab6dc | slik |
 Alkoholfri Long Island Iced Tea | highball | c47a34 6a2d10 | lime | is brus
-Vaniljepindsvin | highball | fff1c4 ffd070 | mandler | skum
+Sandslash | highball | fff1c4 ffd070 | mandler | skum
 Alkoholfri Cosmopolitan | cocktail | f57a90 d42a50 | lime |
-Sandmusen | whisky | ffc84a f59422 | aeble | is
+Sandshrew | whisky | ffc84a f59422 | aeble | is
 Alkoholfri Negroni | whisky | dc3a22 96140f | skalorange | is
 Alkoholfri Hugo | highball | f6f7d2 e4ecae | mynte | is brus
-Tordenhale | whisky | ffe06a fbb240 | skalcitron | is
+Raichu | whisky | ffe06a fbb240 | skalcitron | is
 Alkoholfri French 75 | cocktail | fbf3bc f0dc84 | citron | brus
-Lynmusen | vand | ffe23c fdb813 | baer | is brus
-Violslangen | cocktail | a868d8 5a2a9c | skalcitron |
+Pikachu | vand | ffe23c fdb813 | baer | is brus
+Ekans | cocktail | a868d8 5a2a9c | skalcitron |
 Grøn Helt | vand | 8fdc5c 2f9a4c | ananas | is brus
 Hindbær og enebær | highball | ff9fae dc3a5e | melon | is brus
-Røghøgen | cocktail | e06a3a a02c18 | blod |
+Fearow | cocktail | e06a3a a02c18 | blod |
 Alkoholfri Honey Deuce | highball | e23a62 f6a0a4 f8f0b8 | melon | is
 Påskekylling | highball | fff08a fdd23c |  | is brus
 Alkoholfri Campari Spritz | highball | ff7a3c e23a20 | blod | is brus
 Alkoholfri Champagnecocktail | cocktail | fbe6a0 e8b850 | sukker | brus
 Alkoholfri Whiskey Sour | whisky | f6c868 dd942e | baer | is skum
-Spirefrø | whisky | 6cdcc0 1f9a94 | mynte | is
-Ildhalen | vand | ffbe3a f07a1c | skalorange | is brus
-Chiliøglen | cocktail | ff9a3a e0402c |  | brus
-Ferskendragen | whisky | f4a45c c8642c | chilikant | is
-Blå Skildpadde | vand | 8cd4f4 3490d8 | kiwi | is brus
-Bærskildpadden | vand | b48ae8 6a3cb4 | kiwi | is brus
-Skildpaddeshake | tiki | c8f0fa 72c4ea | kiwi | knust
-Matchalarven | whisky | 9cc458 587f28 | skalorange | is
-Kiwipuppen | cocktail | c4e46c 82b834 | skallime | brus
-Solbærsommerfugl | whisky | 9a3c94 521458 | hindbaer | is
-Lavendellarven | cocktail | c49ae0 8a50b4 |  | brus
-Tamarindpuppen | whisky | b4682c 6c3414 |  | is
-Bistikket | vand | ffd45c f8a83c | baer | is brus
-Agurkefuglen | whisky | e4f4c8 b0d890 | lavendel | is
-Ferskenfuglen | whisky | f8b46c dc8238 |  | is
-Jasminfuglen | cocktail | fbf4dc f0dcb0 | blod | brus
-Lilla Rotte | whisky | b05cc4 6c2488 |  | is
-Røgrotten | cocktail | c07c3c 7c4418 |  |
-Efterårsspurven | cocktail | f0c86c cc8c34 | skalroed |
-Lilla Pigge | vand | c49cf0 8058cc | floss | is brus
-Violhornet | whisky | 9c8cf0 5448c0 | slik | is
-Lilla Konge | vand | e09cdc a454b8 | aeble | is brus
-Månefeen | whisky | ffa49c f0646c | baer | is
-Brombærfeen | whisky | d4487c 84184c | brombaer | is
+Bulbasaur | whisky | 6cdcc0 1f9a94 | mynte | is
+Charmander | vand | ffbe3a f07a1c | skalorange | is brus
+Charmeleon | cocktail | ff9a3a e0402c |  | brus
+Charizard | whisky | f4a45c c8642c | chilikant | is
+Squirtle | vand | 8cd4f4 3490d8 | kiwi | is brus
+Wartortle | vand | b48ae8 6a3cb4 | kiwi | is brus
+Blastoise | tiki | c8f0fa 72c4ea | kiwi | knust
+Caterpie | whisky | 9cc458 587f28 | skalorange | is
+Metapod | cocktail | c4e46c 82b834 | skallime | brus
+Butterfree | whisky | 9a3c94 521458 | hindbaer | is
+Weedle | cocktail | c49ae0 8a50b4 |  | brus
+Kakuna | whisky | b4682c 6c3414 |  | is
+Beedrill | vand | ffd45c f8a83c | baer | is brus
+Pidgey | whisky | e4f4c8 b0d890 | lavendel | is
+Pidgeotto | whisky | f8b46c dc8238 |  | is
+Pidgeot | cocktail | fbf4dc f0dcb0 | blod | brus
+Rattata | whisky | b05cc4 6c2488 |  | is
+Raticate | cocktail | c07c3c 7c4418 |  |
+Spearow | cocktail | f0c86c cc8c34 | skalroed |
+Nidoran (han) | vand | c49cf0 8058cc | floss | is brus
+Nidorino | whisky | 9c8cf0 5448c0 | slik | is
+Nidoking | vand | e09cdc a454b8 | aeble | is brus
+Clefairy | whisky | ffa49c f0646c | baer | is
+Clefable | whisky | d4487c 84184c | brombaer | is
 Blåbærnæbdyret | vand | 8ca4f0 4454b8 | skalorange | is brus
 Lille Grøn | cocktail | d0ec5c 8cc82c | brombaer | brus
 Alkoholfri Dirty Martini | cocktail | eef0d0 d0d4a0 | oliven |
@@ -425,4 +425,4 @@ Mr. Brown | whisky | 94481e 4a1c0a | skalorange | is
 Elder Fashioned | whisky | fbf6d4 f0e2a0 | skalorange | is
 Joy Division | cocktail | f8f4d4 e8deaa | skalorange |
 Dawa | whisky | f2f0b4 d8d46c | lime | is
-Spirefrø med vodka | whisky | 6cdcc0 1f9a94 | mynte | is
+Bulbasaur med vodka | whisky | 6cdcc0 1f9a94 | mynte | is
